@@ -1,0 +1,44 @@
+import Image from "next/image"
+import Link from "next/link";
+import Logo from "./IGC Icon.png"
+
+export default function Footer() {
+  return (
+    <footer className="flex flex-col justify-center bg-primary">
+        <div className="p-10 flex flex-col md:flex-row  justify-between  md:justify-evenly  items-center">
+            <div>
+            <Link href="/" className="p-5">
+                <Image 
+                    src={Logo}
+                    alt="Info Gain Consulting Logo"
+                    width={150}
+                    quality={100}
+                />
+            </Link>
+            </div>
+            <div className="flex flex-col items-center pb-5 md:pb-0">
+                <h3 className="p-2 font-bold text-lg uppercase text-black">Quick Links</h3>
+                <Link href="/" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Home</Link>
+                <Link href="https://infogainconsulting.com/" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">About Us</Link>
+                <Link href="/" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Our Solutions</Link>
+                <Link href="/" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Privacy Policy</Link>
+            </div>
+            <div className="flex flex-col items-center">
+                <h3 className="p-2 font-bold text-lg uppercase text-black">Address</h3>
+                <p>Parkside Villas, No 39</p>
+                <p>Muthaiga North Road</p>
+                <p>Contact: <Link href="tel:+254712345678" className=" hover:text-black hover:border-b-2 hover:border-b-white">+254712345678</Link></p>
+            </div>
+        </div>
+        <div className="flex justify-center relative">
+            <div className="relative z-10">
+                <p className="p-5 text-center"> &copy;2024 Info Gain Consulting. All Rights Reserved </p> 
+            </div>
+            <div className="absolute top-0 left-0 right-0 h-1 z-0">
+                <div className="h-full bg-gradient-to-r from-transparent via-white to-transparent"></div>
+            </div>
+</div>
+
+    </footer>
+  )
+}
