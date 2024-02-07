@@ -16,14 +16,14 @@ export default function Footer() {
                 />
             </Link>
             </div>
-            <div className="flex flex-col items-center pb-5 md:pb-0">
+            <div className="flex flex-col items-center pb-5 md:pb-0 text-white">
                 <h3 className="p-2 font-bold text-lg uppercase text-black">Quick Links</h3>
                 <Link href="/" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Home</Link>
                 <Link href="https://infogainconsulting.com/" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">About Us</Link>
                 <Link href="/" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Our Solutions</Link>
                 <Link href="/" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Privacy Policy</Link>
             </div>
-            <div className="flex flex-col items-center">
+            <div className="flex flex-col items-center text-white">
                 <h3 className="p-2 font-bold text-lg uppercase text-black">Address</h3>
                 <p>Parkside Villas, No 39</p>
                 <p>Muthaiga North Road</p>
