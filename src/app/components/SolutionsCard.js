@@ -15,8 +15,8 @@ export default function SolutionsCard({
             <h3 className="p-1 text-primary group-hover/card:text-white font-semibold">{title}</h3>
             <p className="px-1 py-6 text-black group-hover/card:text-white">{description}</p>
             <div className="group/button">
-                <button className="m-auto flex flex-row justify-center py-2 px-5 bg-transparent hover:bg-white border-2 border-primary group-hover/card:border-white text-primary group-hover/button:text-primary group-hover/card:text-white group-hover/button:font-semibold rounded-md relative">Learn more 
-                <ChevronRight className="absolute right-1 top-1/2 transform -translate-y-1/2 h-4 w-4 rotate-180 transition-transform duration-300 group-hover/button:right-0.5 stroke-primary group-hover/button:stroke-primary group-hover/card:stroke-white" /></button>
+                <button className="m-auto flex flex-row justify-center py-2 px-5 bg-transparent group-hover/button:bg-white border-2 border-primary group-hover/card:border-white text-primary group-hover/button:text-primaryrgb group-hover/card:text-white group-hover/button:font-semibold rounded-md relative">Learn more 
+                <ChevronRight className="absolute right-1 top-1/2 transform -translate-y-1/2 h-4 w-4 rotate-180 transition-transform duration-300 group-hover/button:right-0.5 stroke-primary group-hover/button:stroke-primaryrgb group-hover/card:stroke-white" /></button>
             </div>
         </div>
 

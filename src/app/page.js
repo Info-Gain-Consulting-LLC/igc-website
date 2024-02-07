@@ -11,7 +11,7 @@ import Service from "./assets/Service";
 export default function Home() {
   return (
     <main className="flex flex-col">
-     <div className="overflow-hidden">
+     <div className="relative overflow-hidden">
         <Image
           src={Hero}
           className="w-full"
@@ -20,9 +20,13 @@ export default function Home() {
           alt="Hero Section Image"
           quality={100}
         />
-    </div>
+        <div className="absolute inset-0 bg-gradient-to-tr from-primaryopacity to-transparent"></div>
+        <div className="absolute top-1/2 left-0 transform -translate-y-1/2 text-white z-10 p-4">
+        <SectionHeader text={"Our Solutions"} />
+      </div>
+      </div>
     <div className="py-20 md:px-20 lg:px- flex flex-col justify-center text-center">
-      <div className="px-10 lg:px-80">
+      <div className="px-10 lg:px-40 xl:px-80">
         <h2 className="text-primary text-5xl font-bold">Take a look at the solutions we offer</h2>
         <h4 className="px-2 pt-5 text-black font-semibold">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h4>
       </div>
