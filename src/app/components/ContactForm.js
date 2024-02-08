@@ -5,10 +5,16 @@ import Organization from "../assets/Organization";
 import Phone from "../assets/Phone";
 import Profile from "../assets/Profile";
 
-export default function ContactForm() {
+export default function ContactForm({ onFormSubmit }) {
+    const handleSubmit = (e) => {
+      e.preventDefault();
+      // Perform form submission logic
+      // Call the submit handler function passed from the parent component
+      onFormSubmit();
+    };
   return (
     <div className="flex flex-col">
-        <form className="flex flex-col py-4 px-5 lg:px-32 font-medium text-primary" action="">
+        <form className="flex flex-col py-4 px-5 lg:px-32 font-medium text-primary" onSubmit={handleSubmit} action="">
           <label className="text-black" htmlFor="">First Name</label>
           <div className="relative">
             <input className="border rounded-lg border-primary p-2 pl-8 w-full" type="text" placeholder="Jane" />
@@ -45,7 +51,7 @@ export default function ContactForm() {
             <Message className="absolute left-2 top-5 transform -translate-y-1/2 h-5 w-5 stroke-primary" />
           </div>
           <div className="pt-7 group/button w-12">
-                <button className="flex flex-row justify-center py-2 px-20 bg-primary hover:bg-white border-2 border-primary text-white group-hover/button:text-primary group-hover/button:font-semibold rounded-md relative">Send 
+                <button type="submit" className="flex flex-row justify-center py-2 px-20 bg-primary hover:bg-white border-2 border-primary text-white group-hover/button:text-primary group-hover/button:font-semibold rounded-md relative">Send 
                 <ChevronRight className="absolute right-6 top-1/2 transform -translate-y-1/2 h-4 w-4 rotate-180 transition-transform duration-300 group-hover/button:right-4 stroke-white group-hover/button:stroke-primary" /></button>
             </div>
         </form>

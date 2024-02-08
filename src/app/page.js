@@ -10,10 +10,13 @@ import Bid from "./assets/Bid";
 import Grants from "./assets/Grants";
 import Service from "./assets/Service";
 import solutionsData from "./data/solutions.json"
+import MessageNotification from "./components/MessageNotification";
 
 
 export default function Home() {
   const [solutions, setSolutions] = useState([]);
+  const [showNotification, setShowNotification] = useState(false);
+
   useEffect(() => {
     // Set solutions data from JSON file
     setSolutions(solutionsData.solutions);
@@ -26,9 +29,17 @@ export default function Home() {
     service: Service
   };
 
+  const handleFormSubmit = () => {
+    // Show the notification after form submission
+    setShowNotification(true);
+  };
+
+  const handleCloseClick = () => {
+    setShowNotification(false);
+  }
   return (
     <main className="flex flex-col">
-     <div className="relative overflow-hidden h-[400px]">
+     <div className="relative overflow-hidden md:h-[400px]">
         <Image
           src={Hero}
           className="w-full"
@@ -44,7 +55,7 @@ export default function Home() {
       </div>
     <div className="py-20 md:px-20 lg:px- flex flex-col justify-center text-center">
       <div className="px-10 lg:px-40 xl:px-80">
-        <h2 className="text-primary text-5xl font-bold">Take a look at the solutions we offer</h2>
+        <h2 className="text-primary text-3xl md:text-5xl font-bold">Take a look at the solutions we offer</h2>
         <h4 className="px-2 pt-5 text-black font-semibold">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h4>
       </div>
       <div className="p-10 xl:px-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 lg:gap-8">
@@ -64,8 +75,9 @@ export default function Home() {
     </div>
     <div className="flex flex-col pb-10">
       <SectionHeader text={"Contact Us"} />
-      <ContactForm />
+      <ContactForm onFormSubmit={handleFormSubmit} />
     </div>
+    {showNotification && <MessageNotification handleCloseClick={()=>handleCloseClick()} />}
     </main>
   );
 }
