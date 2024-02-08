@@ -1,0 +1,72 @@
+"use client";
+import { useEffect, useState } from "react";
+import Image from "next/image";
+import SolutionHero from "../../../../../public/Images/solutions.jpg";
+import SolutionSVG from "../../../../../public/Images/solution.svg";
+import SectionHeader from "../../../components/SectionHeader";
+import ChevronRight from "@/app/assets/ChevronRight";
+import { useRouter } from "next/navigation";
+import { usePathname, useSearchParams } from 'next/navigation'
+
+// Import your solutions data JSON file
+import solutionsData from "../../../data/solutions.json";
+
+
+export default function page() {
+  const pathname = usePathname()
+  const parts = pathname.split('/'); // Split the pathname by '/'
+  const solutionId = parts[2];
+
+  // Find the selected solution data from the solutionsData array based on the solutionId
+  const selectedSolution = solutionsData.solutions.find(
+    (solution) => solution.id === parseInt(solutionId)
+  );
+
+  if (!selectedSolution) {
+    // Handle the case when the solution is not found
+    return <div>Solution not found</div>;
+  }
+
+  const { title, content } = selectedSolution;
+  return (
+    <main className="flex flex-col">
+      <div className="relative overflow-hidden md:h-[300px]">
+        <Image
+          src={SolutionHero}
+          className="w-full object-cover object-center"
+          alt="Hero Section Image"
+          quality={100}
+        />
+        <div className="absolute inset-0 bg-gradient-to-tr from-primaryopacity to-transparent"></div>
+        <div className="absolute top-5 right-0 transform -translate-y-1/2 text-white z-10 p-4">
+          <h3 className="uppercase md:text-3xl lg:text-4xl font-extrabold">Our Solutions</h3>
+        </div>
+      </div>
+      <div className="flex flex-col pb-10">
+        <SectionHeader text={title} />
+        <div className="flex flex-col lg:flex-row px-10 lg:px-20">
+          <div className="p-5 text-center md:text-left lg:w-4/5">
+            <h4 className="text-black font-bold">What we Offer:</h4>
+            <p className="text-primary font-medium">{content}</p>
+          </div>
+          <div className="flex flex-col justify-center items-center">
+            <Image
+              src={SolutionSVG}
+              className="lg:w-full"
+              height={360}
+              width={460}
+              alt="Solution Page Svg"
+              quality={100}
+            />
+            <div className="pt-7 group/button">
+              <button className="flex flex-row justify-center py-2 px-10 md:px-20 bg-transparent hover:bg-primary border-2 border-primary text-primary group-hover/button:text-white group-hover/button:font-semibold rounded-md relative">
+                Request a Demo
+                <ChevronRight className="absolute right-6 top-1/2 transform -translate-y-1/2 h-4 w-4 rotate-180 transition-transform duration-300 group-hover/button:right-4 stroke-primary group-hover/button:stroke-white" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  );
+}

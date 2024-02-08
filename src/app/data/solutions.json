@@ -1,0 +1,33 @@
+{
+    "solutions": [
+      {
+        "id": 1,
+        "title": "Case Management",
+        "icon": "case",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed finibus dapibus viverra. Etiam quam elit, fringilla sed tortor et, dictum convallis arcu. Suspendisse scelerisque leo quam, sit amet aliquam velit laoreet id. Morbi accumsan non sapien ut aliquet. Quisque volutpat enim lacus, id rhoncus massa lobortis et. Nunc blandit ligula a quam ullamcorper, ornare sodales urna aliquet. Cras nunc ex, auctor nec tincidunt non, varius nec libero. Fusce lacinia id felis ut mattis. In posuere facilisis nunc, in pharetra sapien faucibus feugiat. Ut pretium ligula eget tellus fringilla, et accumsan est faucibus. Phasellus quis mi suscipit erat semper tincidunt. Quisque condimentum pretium malesuada. Fusce ornare velit urna, sit amet efficitur sapien ultricies vitae. Nulla egestas, felis suscipit aliquet consectetur, libero ligula volutpat enim, ac elementum massa velit a sem. Nullam efficitur purus sit amet urna mattis lacinia. Aliquam erat volutpat."
+      },
+      {
+        "id": 2,
+        "title": "Bid and Contract",
+        "icon": "bid",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed finibus dapibus viverra. Etiam quam elit, fringilla sed tortor et, dictum convallis arcu. Suspendisse scelerisque leo quam, sit amet aliquam velit laoreet id. Morbi accumsan non sapien ut aliquet. Quisque volutpat enim lacus, id rhoncus massa lobortis et. Nunc blandit ligula a quam ullamcorper, ornare sodales urna aliquet. Cras nunc ex, auctor nec tincidunt non, varius nec libero. Fusce lacinia id felis ut mattis. In posuere facilisis nunc, in pharetra sapien faucibus feugiat. Ut pretium ligula eget tellus fringilla, et accumsan est faucibus. Phasellus quis mi suscipit erat semper tincidunt. Quisque condimentum pretium malesuada. Fusce ornare velit urna, sit amet efficitur sapien ultricies vitae. Nulla egestas, felis suscipit aliquet consectetur, libero ligula volutpat enim, ac elementum massa velit a sem. Nullam efficitur purus sit amet urna mattis lacinia. Aliquam erat volutpat."
+      },
+      {
+        "id": 3,
+        "title": "Sub-Delegation and Grants",
+        "icon": "grants",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed finibus dapibus viverra. Etiam quam elit, fringilla sed tortor et, dictum convallis arcu. Suspendisse scelerisque leo quam, sit amet aliquam velit laoreet id. Morbi accumsan non sapien ut aliquet. Quisque volutpat enim lacus, id rhoncus massa lobortis et. Nunc blandit ligula a quam ullamcorper, ornare sodales urna aliquet. Cras nunc ex, auctor nec tincidunt non, varius nec libero. Fusce lacinia id felis ut mattis. In posuere facilisis nunc, in pharetra sapien faucibus feugiat. Ut pretium ligula eget tellus fringilla, et accumsan est faucibus. Phasellus quis mi suscipit erat semper tincidunt. Quisque condimentum pretium malesuada. Fusce ornare velit urna, sit amet efficitur sapien ultricies vitae. Nulla egestas, felis suscipit aliquet consectetur, libero ligula volutpat enim, ac elementum massa velit a sem. Nullam efficitur purus sit amet urna mattis lacinia. Aliquam erat volutpat."
+      },
+      {
+        "id": 4,
+        "title": "Service Request",
+        "icon": "service",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed finibus dapibus viverra. Etiam quam elit, fringilla sed tortor et, dictum convallis arcu. Suspendisse scelerisque leo quam, sit amet aliquam velit laoreet id. Morbi accumsan non sapien ut aliquet. Quisque volutpat enim lacus, id rhoncus massa lobortis et. Nunc blandit ligula a quam ullamcorper, ornare sodales urna aliquet. Cras nunc ex, auctor nec tincidunt non, varius nec libero. Fusce lacinia id felis ut mattis. In posuere facilisis nunc, in pharetra sapien faucibus feugiat. Ut pretium ligula eget tellus fringilla, et accumsan est faucibus. Phasellus quis mi suscipit erat semper tincidunt. Quisque condimentum pretium malesuada. Fusce ornare velit urna, sit amet efficitur sapien ultricies vitae. Nulla egestas, felis suscipit aliquet consectetur, libero ligula volutpat enim, ac elementum massa velit a sem. Nullam efficitur purus sit amet urna mattis lacinia. Aliquam erat volutpat."
+      }
+    ]
+  }
+  
