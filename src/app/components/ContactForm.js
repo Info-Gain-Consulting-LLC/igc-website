@@ -14,7 +14,7 @@ export default function ContactForm({ onFormSubmit }) {
     };
   return (
     <div className="flex flex-col">
-        <form className="flex flex-col py-4 px-5 lg:px-32 font-medium text-primary" onSubmit={handleSubmit} action="">
+        <form id="contact" className="flex flex-col py-4 px-5 lg:px-32 font-medium text-primary" onSubmit={handleSubmit} action="">
           <label className="text-black" htmlFor="">First Name</label>
           <div className="relative">
             <input className="border rounded-lg border-primary p-2 pl-8 w-full" type="text" placeholder="Jane" />

@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { motion } from "framer-motion"
 import Image from "next/image";
 import SolutionHero from "../../../../../public/Images/solutions.jpg";
 import SolutionSVG from "../../../../../public/Images/solution.svg";
@@ -10,6 +10,7 @@ import { usePathname, useSearchParams } from 'next/navigation'
 
 // Import your solutions data JSON file
 import solutionsData from "../../../data/solutions.json";
+import Link from "next/link";
 
 
 export default function page() {
@@ -45,10 +46,15 @@ export default function page() {
       <div className="flex flex-col pb-10">
         <SectionHeader text={title} />
         <div className="flex flex-col lg:flex-row px-10 lg:px-20">
-          <div className="p-5 text-center md:text-left lg:w-4/5">
+          <motion.div 
+            className="p-5 text-center md:text-left lg:w-4/5"
+            initial={{ opacity: 0, y: 100 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 1.5, delay: 0.2 }}
+          >
             <h4 className="text-black font-bold">What we Offer:</h4>
             <p className="text-primary font-medium">{content}</p>
-          </div>
+          </motion.div>
           <div className="flex flex-col justify-center items-center">
             <Image
               src={SolutionSVG}
@@ -59,10 +65,10 @@ export default function page() {
               quality={100}
             />
             <div className="pt-7 group/button">
-              <button className="flex flex-row justify-center py-2 px-10 md:px-20 bg-transparent hover:bg-primary border-2 border-primary text-primary group-hover/button:text-white group-hover/button:font-semibold rounded-md relative">
+              <Link href="/#contact" className="flex flex-row justify-center py-2 px-10 md:px-20 bg-transparent hover:bg-primary border-2 border-primary text-primary group-hover/button:text-white group-hover/button:font-semibold rounded-md relative">
                 Request a Demo
                 <ChevronRight className="absolute right-6 top-1/2 transform -translate-y-1/2 h-4 w-4 rotate-180 transition-transform duration-300 group-hover/button:right-4 stroke-primary group-hover/button:stroke-white" />
-              </button>
+              </Link>
             </div>
           </div>
         </div>
