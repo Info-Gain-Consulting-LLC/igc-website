@@ -20,14 +20,14 @@ export default function Footer() {
                 <h3 className="p-2 font-bold text-lg uppercase text-black">Quick Links</h3>
                 <Link href="/" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Home</Link>
                 <Link href="https://infogainconsulting.com/" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">About Us</Link>
-                <Link href="/" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Our Solutions</Link>
-                <Link href="/" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Privacy Policy</Link>
+                <Link href="/#solutions" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Our Solutions</Link>
+                {/*<Link href="/" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Privacy Policy</Link>*/}
             </div>
             <div className="flex flex-col items-center text-white">
                 <h3 className="p-2 font-bold text-lg uppercase text-black">Address</h3>
                 <p>Parkside Villas, No 39</p>
                 <p>Muthaiga North Road</p>
-                <p>Contact: <Link href="tel:+254712345678" className=" hover:text-black hover:border-b-2 hover:border-b-white">+254712345678</Link></p>
+                <p>Contact: <Link href="tel:+254727140583" className=" hover:text-black hover:border-b-2 hover:border-b-white">+254727140583</Link></p>
             </div>
         </div>
         <div className="flex justify-center relative">

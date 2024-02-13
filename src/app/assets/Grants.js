@@ -10,7 +10,7 @@ export default function Grants({ className }) {
     <path d="M7 12H14"
      strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
     <path d="M9 19C9 19.75 8.79 20.46 8.42 21.06C8.21 21.42 7.94 21.74 7.63 22C6.93 22.63 6.01 23 5 23C3.54 23 2.27 22.22 1.58 21.06C1.21 20.46 1 19.75 1 19C1 17.74 1.58 16.61 2.5 15.88C3.19 15.33 4.06 15 5 15C7.21 15 9 16.79 9 19Z"
-     strokeWidth="1" stroke-miterlimit="10" strokeLinecap="round" strokeLinejoin="round"/>
+     strokeWidth="1" strokeMiterlimit="10" strokeLinecap="round" strokeLinejoin="round"/>
     <path d="M3.44141 18.9995L4.4314 19.9895L6.5614 18.0195"
      strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
     </svg>

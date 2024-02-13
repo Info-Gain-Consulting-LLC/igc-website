@@ -1,3 +1,5 @@
+import React, { useRef } from 'react';
+import emailjs from '@emailjs/browser';
 import ChevronRight from "../assets/ChevronRight";
 import Email from "../assets/Email";
 import Message from "../assets/Message";
@@ -6,48 +8,55 @@ import Phone from "../assets/Phone";
 import Profile from "../assets/Profile";
 
 export default function ContactForm({ onFormSubmit }) {
+    const form =useRef()
     const handleSubmit = (e) => {
       e.preventDefault();
-      // Perform form submission logic
-      // Call the submit handler function passed from the parent component
+      emailjs.sendForm('service_qfsc7ak', 'template_yg3o6gc', form.current, 'iQOn9Wowuko5GvTQB')
+      .then((result) => {
+          console.log(result.text);
+      }, (error) => {
+          console.log(error.text);
+      });
+
+      e.target.reset()
       onFormSubmit();
     };
   return (
     <div className="flex flex-col">
-        <form id="contact" className="flex flex-col py-4 px-5 lg:px-32 font-medium text-primary" onSubmit={handleSubmit} action="">
+        <form ref={form} id="contact" className="flex flex-col py-4 px-5 lg:px-32 font-medium text-primary" onSubmit={handleSubmit} action="">
           <label className="text-black" htmlFor="">First Name</label>
           <div className="relative">
-            <input className="border rounded-lg border-primary p-2 pl-8 w-full" type="text" placeholder="Jane" />
+            <input className="border rounded-lg border-primary p-2 pl-8 w-full" name="firstname" type="text" placeholder="Jane" required/>
             <Profile className="absolute left-2 top-1/2 transform -translate-y-1/2 h-5 w-5 stroke-primary" />
           </div>
           <label className="pt-2 text-black" htmlFor="">Last Name</label>
           <div className="relative">
-            <input className="border rounded-lg border-primary p-2 pl-8 w-full" type="text" placeholder="Doe" />
+            <input className="border rounded-lg border-primary p-2 pl-8 w-full" name="lastname" type="text" placeholder="Doe" required/>
             <Profile className="absolute left-2 top-1/2 transform -translate-y-1/2 h-5 w-5 stroke-primary" />
           </div>
           <label className="pt-2 text-black" htmlFor="">Organization</label>
           <div className="relative">
-            <input className="border rounded-lg border-primary p-2 pl-8 w-full" type="text" placeholder="Info Gain Consulting"/>
+            <input className="border rounded-lg border-primary p-2 pl-8 w-full" name="organization" type="text" placeholder="Info Gain Consulting"/>
             <Organization className="absolute left-2 top-1/2 transform -translate-y-1/2 h-5 w-5 stroke-primary" />
           </div>
           <label className="pt-2 text-black" htmlFor="">Job Title</label>
           <div className="relative">
-            <input className="border rounded-lg border-primary p-2 pl-8 w-full" type="text" placeholder="Project Manager"/>
+            <input className="border rounded-lg border-primary p-2 pl-8 w-full" name="title" type="text" placeholder="Project Manager"/>
             <Organization className="absolute left-2 top-1/2 transform -translate-y-1/2 h-5 w-5 stroke-primary" />
           </div>
           <label className="pt-2 text-black" htmlFor="">Email Address</label>
           <div className="relative">
-            <input className="border rounded-lg border-primary p-2 pl-8 w-full" type="email" placeholder="janedoe@igc.com" />
+            <input className="border rounded-lg border-primary p-2 pl-8 w-full" name="email" type="email" placeholder="janedoe@igc.com" required/>
             <Email className="absolute left-2 top-1/2 transform -translate-y-1/2 h-5 w-5 stroke-primary" />
           </div>
           <label className="pt-2 text-black" htmlFor="">Phone Number</label>
           <div className="relative">
-            <input className="border rounded-lg border-primary p-2 pl-8 w-full" type="tel" placeholder="+254712345678" />
+            <input className="border rounded-lg border-primary p-2 pl-8 w-full" name="phone" type="tel" placeholder="+254712345678" />
             <Phone className="absolute left-2 top-1/2 transform -translate-y-1/2 h-5 w-5 stroke-primary" />
           </div>
           <label className="pt-2 text-black" htmlFor="">Message</label>
           <div className="relative">
-            <textarea className="border rounded-lg border-primary pl-8 pt-2 w-full" name="" id="" cols="30" rows="5"></textarea>
+            <textarea className="border rounded-lg border-primary pl-8 pt-2 w-full" name="message" placeholder="Message" id="" cols="30" rows="5" required></textarea>
             <Message className="absolute left-2 top-5 transform -translate-y-1/2 h-5 w-5 stroke-primary" />
           </div>
           <div className="pt-7 group/button w-12">

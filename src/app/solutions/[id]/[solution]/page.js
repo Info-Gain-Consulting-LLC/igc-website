@@ -38,12 +38,13 @@ export default function page() {
           alt="Hero Section Image"
           quality={100}
         />
-        <div className="absolute inset-0 bg-gradient-to-tr from-primaryopacity to-transparent"></div>
+        <div className="absolute inset-0 bg-gradient-to-tr from-primaryopacitypage to-transparent"></div>
         <div className="absolute top-5 right-0 transform -translate-y-1/2 text-white z-10 p-4">
           <h3 className="uppercase md:text-3xl lg:text-4xl font-extrabold">Our Solutions</h3>
         </div>
       </div>
-      <div className="flex flex-col pb-10">
+      <div className="relative flex flex-col pb-10">
+        <div className="absolute inset-0" style={{ background: 'linear-gradient(to top left, rgba(57, 75, 144, 0.15), rgba(0, 0, 0, 0))' }}></div>
         <SectionHeader text={title} />
         <div className="flex flex-col lg:flex-row px-10 lg:px-20">
           <motion.div 
