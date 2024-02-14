@@ -1,4 +1,5 @@
 "use client";
+import React from 'react';
 import { motion } from "framer-motion"
 import Image from "next/image";
 import SolutionHero from "../../../../../public/Images/solutions.jpg";
@@ -28,7 +29,8 @@ export default function page() {
     return <div>Solution not found</div>;
   }
 
-  const { title, content } = selectedSolution;
+  const { title, sections } = selectedSolution;
+
   return (
     <main className="flex flex-col">
       <div className="relative overflow-hidden md:h-[300px]">
@@ -48,15 +50,37 @@ export default function page() {
         <SectionHeader text={title} />
         <div className="flex flex-col lg:flex-row px-10 lg:px-20">
           <motion.div 
-            className="p-5 text-center md:text-left lg:w-4/5"
+            className="p-5 text-center md:text-left lg:w-3/5"
             initial={{ opacity: 0, y: 100 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.5, delay: 0.2 }}
           >
-            <h4 className="text-black font-bold">What we Offer:</h4>
-            <p className="text-primary font-medium">{content}</p>
+            {sections.map((section, index) => {
+              switch (section.type) {
+                case 'paragraph':
+                  return <p className='text-primary font-medium py-2 text-justify' key={index} dangerouslySetInnerHTML={{ __html: section.content }} />;
+                case 'heading':
+                  const Heading = `h${section.level}`;
+                  return <motion.div 
+                          initial={{ opacity: 0 ,x:-100 }}
+                          whileInView={{ opacity: 1, x:0 }}
+                          transition={{ duration: 1.5, delay: 0.2 }}>
+                            <Heading key={index} className='font-bold text-black text-xl py-2'>{section.content}</Heading>
+                          </motion.div>;
+                case 'list':
+                  return (
+                    <ul key={index}>
+                      {section.items.map((item, itemIndex) => (
+                        <li className='text-primary font-medium' key={itemIndex}> {item}</li>
+                      ))}
+                    </ul>
+                  );
+                default:
+                  return null;
+              }
+            })}
           </motion.div>
-          <div className="flex flex-col justify-center items-center">
+          <div className="flex flex-col justify-center items-center w-2/5">
             <Image
               src={SolutionSVG}
               className="lg:w-full"
@@ -65,7 +89,7 @@ export default function page() {
               alt="Solution Page Svg"
               quality={100}
             />
-            <div className="pt-7 group/button">
+            <div className="pt-7 px-4 w-full group/button">
               <Link href="/#contact" className="flex flex-row justify-center py-2 px-10 md:px-20 bg-transparent hover:bg-primary border-2 border-primary text-primary group-hover/button:text-white group-hover/button:font-semibold rounded-md relative">
                 Request a Demo
                 <ChevronRight className="absolute right-6 top-1/2 transform -translate-y-1/2 h-4 w-4 rotate-180 transition-transform duration-300 group-hover/button:right-4 stroke-primary group-hover/button:stroke-white" />

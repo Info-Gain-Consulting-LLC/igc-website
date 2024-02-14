@@ -9,7 +9,7 @@ export default function SolutionsCard({
     description
 }) {
   return (
-    <div className="p-6 lg:max-w-[300px] lg:h-[340px] flex flex-col justify-center border-2 border-primary bg-transparent hover:bg-primary rounded-2xl group/card">
+    <div className="p-6 lg:max-w-[300px] lg:min-h-[340px] flex flex-col justify-center border-2 border-primary bg-transparent hover:bg-primary rounded-2xl group/card">
         <div className="flex justify-center items-center w-14 h-14 m-auto">
           {icon}
         </div>
