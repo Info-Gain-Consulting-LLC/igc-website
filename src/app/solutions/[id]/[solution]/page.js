@@ -46,7 +46,6 @@ export default function page() {
         </div>
       </div>
       <div className="relative flex flex-col pb-10">
-        <div className="absolute inset-0" style={{ background: 'linear-gradient(to top left, rgba(57, 75, 144, 0.15), rgba(0, 0, 0, 0))' }}></div>
         <SectionHeader text={title} />
         <div className="flex flex-col lg:flex-row px-5 md:px-10 lg:px-20">
           <motion.div 
@@ -97,6 +96,7 @@ export default function page() {
             </div>
           </div>
         </div>
+        <div className="absolute inset-0" style={{ background: 'linear-gradient(to top left, rgba(57, 75, 144, 0.15), rgba(0, 0, 0, 0))' }}></div>
       </div>
     </main>
   );
