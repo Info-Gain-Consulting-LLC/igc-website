@@ -26,8 +26,7 @@ export default function Footer() {
             </div>
             <div className="flex flex-col items-center text-white">
                 <h3 className="p-2 font-bold text-lg uppercase text-black">Address</h3>
-                <p>Parkside Villas, No 39</p>
-                <p>Muthaiga North Road</p>
+                <Link className="text-center hover:text-black" href="https://maps.app.goo.gl/iGArzT6vWRK86J9HA">Parkside Villas, No 39<br/>Muthaiga North Road<br/>Nairobi, Kenya</Link>
                 <p>Contact: <Link href="tel:+254727140583" className=" hover:text-black hover:border-b-2 hover:border-b-white">+254727140583</Link></p>
                 <Link className="pt-2 text-center hover:text-black " href="https://goo.gl/maps/GtnJWJHzQ7iSVQFW6" target="_blank" rel="noopener">1640 Boro Pl #502<br/>Mclean, VA 22102. USA</Link>
                 <p>Contact: <Link href="tel:+1-703-755-0821 " className=" hover:text-black hover:border-b-2 hover:border-b-white">+1-703-755-0821 </Link></p>

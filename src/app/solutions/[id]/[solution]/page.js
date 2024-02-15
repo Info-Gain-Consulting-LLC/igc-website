@@ -48,7 +48,7 @@ export default function page() {
       <div className="relative flex flex-col pb-10">
         <div className="absolute inset-0" style={{ background: 'linear-gradient(to top left, rgba(57, 75, 144, 0.15), rgba(0, 0, 0, 0))' }}></div>
         <SectionHeader text={title} />
-        <div className="flex flex-col lg:flex-row px-10 lg:px-20">
+        <div className="flex flex-col lg:flex-row px-5 md:px-10 lg:px-20">
           <motion.div 
             className="p-5 text-center md:text-left lg:w-3/5"
             initial={{ opacity: 0, y: 100 }}
@@ -58,7 +58,7 @@ export default function page() {
             {sections.map((section, index) => {
               switch (section.type) {
                 case 'paragraph':
-                  return <p className='text-primary font-medium py-2 text-justify' key={index} dangerouslySetInnerHTML={{ __html: section.content }} />;
+                  return <p className='text-primary font-medium py-2 md:text-justify' key={index} dangerouslySetInnerHTML={{ __html: section.content }} />;
                 case 'heading':
                   const Heading = `h${section.level}`;
                   return <motion.div 
@@ -80,7 +80,7 @@ export default function page() {
               }
             })}
           </motion.div>
-          <div className="flex flex-col justify-center items-center w-2/5">
+          <div className="flex flex-col justify-center items-center lg:w-2/5">
             <Image
               src={SolutionSVG}
               className="lg:w-full"
