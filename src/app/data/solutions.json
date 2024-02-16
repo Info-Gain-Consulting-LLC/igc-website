@@ -91,8 +91,82 @@
         "id": 2,
         "title": "Bid and Contract",
         "icon": "bid",
-        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed finibus dapibus viverra. Etiam quam elit, fringilla sed tortor et, dictum convallis arcu. Suspendisse scelerisque leo quam, sit amet aliquam velit laoreet id. Morbi accumsan non sapien ut aliquet. Quisque volutpat enim lacus, id rhoncus massa lobortis et. Nunc blandit ligula a quam ullamcorper, ornare sodales urna aliquet. Cras nunc ex, auctor nec tincidunt non, varius nec libero. Fusce lacinia id felis ut mattis. In posuere facilisis nunc, in pharetra sapien faucibus feugiat. Ut pretium ligula eget tellus fringilla, et accumsan est faucibus. Phasellus quis mi suscipit erat semper tincidunt. Quisque condimentum pretium malesuada. Fusce ornare velit urna, sit amet efficitur sapien ultricies vitae. Nulla egestas, felis suscipit aliquet consectetur, libero ligula volutpat enim, ac elementum massa velit a sem. Nullam efficitur purus sit amet urna mattis lacinia. Aliquam erat volutpat."
+        "description": "Welcome to Infogain Consulting's revolutionary Bid and Contract Management solution, your ultimate tool for streamlining procurement processes.",
+        "sections": [
+          {
+            "type": "heading",
+            "level": 3,
+            "content": "What is Our Bid and Contract Solution?"
+          },
+          {
+            "type": "paragraph",
+            "content": "Welcome to Infogain Consulting's groundbreaking Bid and Contract Management solution, designed to be your ultimate tool for streamlining procurement processes. Our platform offers far-reaching capabilities beyond conventional bid management, encompassing robust features to effectively manage suppliers and end to end bid management process."
+          },
+          {
+            "type": "paragraph",
+            "content": "With our solution, suppliers/vendors enjoy seamless communication as they effortlessly seek clarifications on inquiries, promptly answered for heightened efficiency. Seamlessly integrated with SharePoint, our platform facilitates the efficient management of contract templates and acts as a centralized hub for document management, ensuring streamlined workflows."
+          },
+          {
+            "type": "paragraph",
+            "content": "Furthermore, our solution is fully adaptable to your specific needs, supporting SLAs, adhering to industry-defined processes, and providing full customization capabilities. Our structured process encompasses bid request initiation aligned with procurement plans, bid preparation, automatic bid posting to portals, clarification handling, submission closure, and comprehensive evaluation processes."
+          },
+          {
+            "type": "paragraph",
+            "content": "Covering every aspect from bid preliminary evaluation to technical and financial assessments, our solution ensures a comprehensive approach. Additionally, our platform automates the award process, effectively manages contracts, oversees deliverables, and facilitates monitoring and evaluation."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "content": "Key features of our Bid and Contract solution:"
+          },
+          {
+            "type": "paragraph",
+            "content": "<strong>Customizable Bid Proposals:</strong> Craft bespoke bid proposals effortlessly with customizable templates and AI-powered features, ensuring each submission is tailored impeccably."
+            },
+            {
+            "type": "paragraph",
+            "content": "<strong>Bid Analysis:</strong> Utilize intuitive dashboards and reports to compare and analyze bids effectively, empowering informed decision-making."
+            },
+            {
+            "type": "paragraph",
+            "content": "<strong>Seamless Integration:</strong> Integrate seamlessly with existing systems to award bids and convert them into contracts seamlessly, streamlining procurement processes."
+            },
+            {
+            "type": "paragraph",
+            "content": "<strong>Compliance and Security:</strong> Ensure adherence to compliance standards and robust governance with Azure security capabilities and Power Platform Center for Enablement, safeguarding data security and integrity."
+            },
+            {
+            
+            "type": "heading",
+            "level": 3,
+            "content": "What are the Benefits of our Bid and Contract  Solution?"
+            },
+            {
+            "type": "paragraph",
+            "content": "<strong>Intelligent Insights:</strong> Harness the power of diverse data sources to gain intelligent insights, enabling strategic decision-making and maximizing opportunities."
+            },
+            {
+            "type": "paragraph",
+            "content": "<strong>Low-Code Solutions:</strong> Swiftly address business challenges with low-code solutions, fostering rapid innovation and agility to meet evolving needs."
+            },
+            {
+            "type": "paragraph",
+            "content": "<strong>Automated Processes:</strong> Streamline operations with no-code workflows, automating repetitive tasks and enhancing operational efficiency."
+            },
+            {
+            "type": "paragraph",
+            "content": "<strong>Secure Integration:</strong> Seamlessly and securely integrate with the existing systems."
+            },
+          {
+            "type": "heading",
+            "level": 3,
+            "content": "Get Started with Our Bid and Contract Solution:"
+          },
+          {
+            "type": "paragraph",
+            "content": "Do not let this opportunity slip away to revolutionize your bidding and contracting processes with Infogain Consulting's Bid and Contract Management solution. Reach out today to request a demo and experience the transformative power of innovation in procurement. Let us assist you in achieving your business objectives efficiently and effectively."
+          }
+        ]
       },
       {
         "id": 3,
