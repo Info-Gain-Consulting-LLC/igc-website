@@ -2,16 +2,15 @@
 import React from 'react';
 import { motion } from "framer-motion"
 import Image from "next/image";
-import SolutionHero from "../../../../../public/Images/solutions.jpg";
-import SolutionSVG from "../../../../../public/Images/solution.svg";
-import SectionHeader from "../../../components/SectionHeader";
+import SolutionHero from "../../../../public/Images/solutions.jpg";
+import SolutionSVG from "../../../../public/Images/solution.svg";
+import SectionHeader from "../../components/SectionHeader";
 import ChevronRight from "@/app/assets/ChevronRight";
 import { usePathname } from 'next/navigation'
 
 // Import your solutions data JSON file
-import solutionsData from "../../../data/solutions.json";
+import solutionsData from "../../data/solutions.json";
 import Link from "next/link";
-
 
 export default function Page() {
   const pathname = usePathname()

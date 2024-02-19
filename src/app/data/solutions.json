@@ -172,8 +172,75 @@
         "id": 3,
         "title": "Sub-Delegation and Grants",
         "icon": "grants",
-        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed finibus dapibus viverra. Etiam quam elit, fringilla sed tortor et, dictum convallis arcu. Suspendisse scelerisque leo quam, sit amet aliquam velit laoreet id. Morbi accumsan non sapien ut aliquet. Quisque volutpat enim lacus, id rhoncus massa lobortis et. Nunc blandit ligula a quam ullamcorper, ornare sodales urna aliquet. Cras nunc ex, auctor nec tincidunt non, varius nec libero. Fusce lacinia id felis ut mattis. In posuere facilisis nunc, in pharetra sapien faucibus feugiat. Ut pretium ligula eget tellus fringilla, et accumsan est faucibus. Phasellus quis mi suscipit erat semper tincidunt. Quisque condimentum pretium malesuada. Fusce ornare velit urna, sit amet efficitur sapien ultricies vitae. Nulla egestas, felis suscipit aliquet consectetur, libero ligula volutpat enim, ac elementum massa velit a sem. Nullam efficitur purus sit amet urna mattis lacinia. Aliquam erat volutpat."
+        "description": "Discover the Sub-Delegation and Grants Solution: Revolutionizing project management with Microsoft technology for streamlined grant processes.",
+        "sections": [
+          {
+            "type": "heading",
+            "level": 3,
+            "content": "A Powerful Platform for Managing Projects and Partnerships"
+          },
+          {
+            "type": "paragraph",
+            "content": "Are you looking for a way to streamline your sub-delegation and grants management process? Do you want to improve your efficiency, transparency, and accountability in implementing continental and regional priority programs and projects? Do you want to leverage the power of Microsoft technologies to create a customized and user-friendly portal for your partners and stakeholders?"
+          },
+          {
+            "type": "paragraph",
+            "content": "If you answered yes to any of these questions, then you need the <strong>Sub-Delegation and Grants Solution (SDGS)</strong>. SDGS is a comprehensive and innovative solution that digitizes and automates the entire sub-delegation and grants management cycle, from pre-engagement to evaluation and feedback. SDGS is built on Microsoft Power Platform technologies, including Power Pages, Power BI, and Model Driven Apps, and integrates with your existing systems and workflows."
+          },
+          {
+            "type": "paragraph",
+            "content": "With SDGS, you can:"
+          },
+          {
+            "type": "paragraph",
+            "content": "<strong>Easily register and communicate with potential partners</strong>, and send out requests for proposals (RFPs) through a secure and interactive portal."
+          },
+          {
+            "type": "paragraph",
+            "content": "<strong>Prepare and publish call for proposals (CFP) documents</strong>, and collect and evaluate responses from partners using a robust and flexible evaluation framework."
+          },
+          {
+            "type": "paragraph",
+            "content": "<strong>Award and sign contracts with selected partners</strong>, and monitor and evaluate their performance and deliverables using real-time data and analytics."
+          },
+          {
+            "type": "paragraph",
+            "content": "<strong>Provide feedback and ratings to partners</strong>, and generate reports and insights to inform your decision-making and learning."
+          },
+          {
+            "type": "paragraph",
+            "content": "SDGS is designed to meet your specific needs and preferences, and can be customized and configured to suit your organizational structure, policies, and procedures. SDGS is also scalable and adaptable, and can support multiple programs and projects across different regions and sectors."
+          },
+          {
+            "type": "paragraph",
+            "content": "SDGS is more than just a software solution. It is a strategic partner that helps you achieve your goals and objectives, and enhance your impact and reputation. With SDGS, you can:"
+          },
+          {
+            "type": "paragraph",
+            "content": "<strong>Save time and money</strong> by reducing manual and repetitive tasks, and increasing efficiency and productivity."
+          },
+          {
+            "type": "paragraph",
+            "content": "<strong>Improve quality and consistency</strong> by standardizing and streamlining your processes, and ensuring compliance and alignment with your vision and mission."
+          },
+          {
+            "type": "paragraph",
+            "content": "<strong>Strengthen relationships and trust</strong> by engaging and collaborating with your partners, and providing them with timely and relevant information and feedback."
+          },
+          {
+            "type": "paragraph",
+            "content": "<strong>Foster innovation and learning</strong> by capturing and analyzing data and insights, and identifying best practices and opportunities for improvement."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "content": "Get Started with Our Sub-Delegation and Grants Solution:"
+          },
+          {
+            "type": "paragraph",
+            "content": "Don’t miss this opportunity to transform your sub-delegation and grants management process with SDGS. Contact us today to request a demo and learn more about how SDGS can help you achieve your goals and objectives."
+          }
+        ]
       },
       {
         "id": 4,
