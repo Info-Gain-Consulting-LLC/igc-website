@@ -9,8 +9,8 @@ module.exports = {
     extend: {
       colors: {
         primary: "#394B90",
-        primaryrgb:"rgb(57, 75, 144);",
-        primaryopacity:"rgba(57, 75, 144, 0.5);"
+        primaryrgb:"rgb(57, 75, 144)",
+        primaryopacity:"rgba(57, 75, 144, 0.5)"
       },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",

@@ -13,7 +13,7 @@ export default function MessageNotification({handleCloseClick}) {
     <div className="px-5 lg:px-20 xl:px-64 py-10 md:py-20 xl:min-h-[640px] flex flex-col md:flex-row rounded-[20px] text-white text-center">
         <div className="px-5 lg:px-12 xl:px-24 py-5 md:py-10 md:w-1/2 flex flex-col justify-center items-center bg-primary  rounded-tl-[20px] rounded-tr-[20px] md:rounded-tr-none md:rounded-bl-[20px]">
             <h3 className=" py-5 text-xl md:text-2xl lg:text-3xl font-bold">Thank you for reaching out to Info Gain Consulting!</h3>
-            <p className=" text-sm">Your message has been received and is being routed to our expert team. We'll get back to you shortly to address your inquiry. In the meantime, feel free to explore more about our services on our website. We appreciate your interest in partnering with us for your IT consulting needs</p>
+            <p className=" text-sm">Your message has been received and is being routed to our expert team. We&apos;ll get back to you shortly to address your inquiry. In the meantime, feel free to explore more about our services on our website. We appreciate your interest in partnering with us for your IT consulting needs</p>
             <div className="pt-7 group/button">
                 <button className="flex flex-row justify-center py-2 px-10 md:px-20 bg-transparent hover:bg-white border-2 border-white text-white group-hover/button:text-primary group-hover/button:font-semibold rounded-md relative"
                     onClick={handleCloseClick}
