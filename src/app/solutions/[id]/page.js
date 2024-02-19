@@ -1,5 +1,5 @@
 "use client";
-import React from 'react';
+import React, { useState } from 'react';
 import { motion } from "framer-motion"
 import Image from "next/image";
 import SolutionHero from "../../../../public/Images/solutions.jpg";
@@ -11,8 +11,23 @@ import { usePathname } from 'next/navigation'
 // Import your solutions data JSON file
 import solutionsData from "../../data/solutions.json";
 import Link from "next/link";
+import ContactUs from '@/app/components/ContactUs';
+import MessageNotification from '@/app/components/MessageNotification';
 
 export default function Page() {
+  const [showContact, setShowContact] = useState(false);
+  const [showNotification, setShowNotification] = useState(false);
+
+  const handleFormSubmit = () => {
+    // Show the notification after form submission
+    setShowContact(false);
+    setShowNotification(true);
+  };
+
+  const handleCloseClick = () => {
+    setShowNotification(false);
+  }
+
   const pathname = usePathname()
   const parts = pathname.split('/'); // Split the pathname by '/'
   const solutionId = parts[2];
@@ -60,6 +75,7 @@ export default function Page() {
                 case 'heading':
                   const Heading = `h${section.level}`;
                   return <motion.div 
+                          key={index}
                           initial={{ opacity: 0 ,x:-100 }}
                           whileInView={{ opacity: 1, x:0 }}
                           transition={{ duration: 1.5, delay: 0.2 }}>
@@ -88,7 +104,7 @@ export default function Page() {
               quality={100}
             />
             <div className="pt-7 px-4 w-full group/button">
-              <Link href="/#contact" className="flex flex-row justify-center py-2 px-10 md:px-20 bg-transparent hover:bg-primary border-2 border-primary text-primary group-hover/button:text-white group-hover/button:font-semibold rounded-md relative">
+              <Link /*onClick={()=>setShowContact(true)}*/ href="/#contact" className="flex flex-row justify-center py-2 px-10 md:px-20 bg-transparent hover:bg-primary border-2 border-primary text-primary group-hover/button:text-white group-hover/button:font-semibold rounded-md relative">
                 Request a Demo
                 <ChevronRight className="absolute right-6 top-1/2 transform -translate-y-1/2 h-4 w-4 rotate-180 transition-transform duration-300 group-hover/button:right-4 stroke-primary group-hover/button:stroke-white" />
               </Link>
@@ -96,6 +112,8 @@ export default function Page() {
           </div>
         </div>
       </div>
+      {showContact && <ContactUs setShowContact={setShowContact} handleFormSubmit={handleFormSubmit}/>}
+      {showNotification && <MessageNotification handleCloseClick={handleCloseClick} />}
     </main>
   );
 }

@@ -12,10 +12,12 @@ import Grants from "./assets/Grants";
 import Service from "./assets/Service";
 import solutionsData from "./data/solutions.json"
 import MessageNotification from "./components/MessageNotification";
+import ContactUs from "./components/ContactUs";
 
 
 export default function Home() {
   const [solutions, setSolutions] = useState([]);
+  const [showContact, setShowContact] = useState(false);
   const [showNotification, setShowNotification] = useState(false);
 
   useEffect(() => {
@@ -32,6 +34,7 @@ export default function Home() {
 
   const handleFormSubmit = () => {
     // Show the notification after form submission
+    setShowContact(false);
     setShowNotification(true);
   };
 
@@ -87,6 +90,7 @@ export default function Home() {
     <div className="flex flex-col pb-10">
       <SectionHeader text={"Contact Us"} />
       <ContactForm onFormSubmit={handleFormSubmit} />
+      {showContact && <ContactUs handleFormSubmit={handleFormSubmit} setShowContact={setShowContact} /> }
     </div>
     {showNotification && <MessageNotification handleCloseClick={()=>handleCloseClick()} />}
     </main>

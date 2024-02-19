@@ -10,7 +10,8 @@ module.exports = {
       colors: {
         primary: "#394B90",
         primaryrgb:"rgb(57, 75, 144)",
-        primaryopacity:"rgba(57, 75, 144, 0.5)"
+        primaryopacity:"rgba(57, 75, 144, 0.5)",
+        primaryopacity2:"rgba(57, 75, 144, 0.2)"
       },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",

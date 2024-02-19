@@ -1,16 +1,20 @@
 import Image from "next/image";
 import Logo from "./IGC Icon.png"
 import NotificationImage from "../../../public/Images/notification.jpg"
-import { useRouter } from 'next/navigation';
 import ChevronRight from "../assets/ChevronRight";
 import Close from "../assets/Close";
+import { motion } from "framer-motion"
 
 export default function MessageNotification({handleCloseClick}) {
-    const router = useRouter();
     
   return (
     <div className="fixed inset-0 flex justify-center items-center bg-gray-900 bg-opacity-50 z-50">
-    <div className="px-5 lg:px-20 xl:px-64 py-10 md:py-20 xl:min-h-[640px] flex flex-col md:flex-row rounded-[20px] text-white text-center">
+    <motion.div 
+        className="px-5 lg:px-20 xl:px-64 py-10 md:py-20 xl:min-h-[640px] flex flex-col md:flex-row rounded-[20px] text-white text-center"
+        initial={{ opacity: 0 ,y:-100 }}
+        whileInView={{ opacity: 1, y:0 }}
+        transition={{ duration: 1.5, delay: 0.2 }}
+        >
         <div className="px-5 lg:px-12 xl:px-24 py-5 md:py-10 md:w-1/2 flex flex-col justify-center items-center bg-primary  rounded-tl-[20px] rounded-tr-[20px] md:rounded-tr-none md:rounded-bl-[20px]">
             <h3 className=" py-5 text-xl md:text-2xl lg:text-3xl font-bold">Thank you for reaching out to Info Gain Consulting!</h3>
             <p className=" text-sm">Your message has been received and is being routed to our expert team. We&apos;ll get back to you shortly to address your inquiry. In the meantime, feel free to explore more about our services on our website. We appreciate your interest in partnering with us for your IT consulting needs</p>
@@ -46,7 +50,7 @@ export default function MessageNotification({handleCloseClick}) {
                 </button>
             </div>
         </div>
-    </div>
+    </motion.div>
     </div>
   )
 }
