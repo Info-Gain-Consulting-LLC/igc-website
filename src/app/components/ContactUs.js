@@ -9,7 +9,12 @@ import { motion } from "framer-motion"
 export default function ContactUs({ setShowContact,handleFormSubmit}) {
   return (
     <div className="fixed inset-0 flex justify-center items-center bg-gray-900 bg-opacity-50 z-50">
-        <div className="relative flex flex-col md:flex-row rounded-[20px] text-center bg-white">
+        <motion.div 
+            className="relative flex flex-col md:flex-row rounded-[20px] text-center bg-white"
+            initial={{ opacity: 0 ,y:-100 }}
+            whileInView={{ opacity: 1, y:0 }}
+            transition={{ duration: 1.5, delay: 0.2 }}
+            >
         <div className="absolute inset-0 bg-gradient-to-tl from-primaryopacity2 to-transparent rounded-bl-[20px] md:rounded-bl-none md:rounded-tr-[20px] rounded-br-[20px]"></div>
             <motion.div 
                 className="p-32 flex flex-col items-center justify-center text-center"
@@ -36,7 +41,7 @@ export default function ContactUs({ setShowContact,handleFormSubmit}) {
                 <Close className="h-6 w-6 stroke-primary hover:fill-white opacity-0 md:opacity-100 cursor-pointer" />
                 </button>
             </div>
-        </div>
+        </motion.div>
     </div>
   )
 }
