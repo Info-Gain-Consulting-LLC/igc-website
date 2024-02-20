@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { NextSeo } from 'next-seo';
 import { motion } from "framer-motion"
 import Image from "next/image";
 import Hero from "../../public/Images/hero.jpg"
@@ -13,6 +14,7 @@ import Service from "./assets/Service";
 import solutionsData from "./data/solutions.json"
 import MessageNotification from "./components/MessageNotification";
 import ContactUs from "./components/ContactUs";
+
 
 
 export default function Home() {
@@ -43,6 +45,10 @@ export default function Home() {
   }
   return (
     <main className="flex flex-col">
+      <NextSeo
+            title="Info Gain Consulting Kenya Solutions"
+            description="Official Site for Info Gain Consulting KE Solutions"
+        />
      <div className="relative overflow-hidden md:h-[400px] xl:h-[500px]">
         <Image
           src={Hero}
