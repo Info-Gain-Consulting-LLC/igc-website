@@ -13,6 +13,8 @@ import solutionsData from "../../data/solutions.json";
 import Link from "next/link";
 import ContactUs from '@/app/components/ContactUs';
 import MessageNotification from '@/app/components/MessageNotification';
+import BackButton from '@/app/components/BackButton';
+import Breadcrumb from '@/app/components/Breadcrumb';
 
 export default function Page() {
   const [showContact, setShowContact] = useState(false);
@@ -60,6 +62,7 @@ export default function Page() {
       </div>
       <div className="relative flex flex-col pb-10">
         <div className="absolute inset-0" style={{ background: 'linear-gradient(to top left, rgba(57, 75, 144, 0.15), rgba(0, 0, 0, 0))' }}></div>
+        <Breadcrumb title={title} />
         <SectionHeader text={title} />
         <div className="flex flex-col lg:flex-row px-5 md:px-10 lg:px-20">
           <motion.div 
@@ -109,6 +112,7 @@ export default function Page() {
                 <ChevronRight className="absolute right-6 top-1/2 transform -translate-y-1/2 h-4 w-4 rotate-180 transition-transform duration-300 group-hover/button:right-4 stroke-primary group-hover/button:stroke-white" />
               </Link>
             </div>
+            <BackButton />
           </div>
         </div>
       </div>

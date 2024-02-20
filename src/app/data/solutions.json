@@ -5,6 +5,7 @@
         "title": "Case Management",
         "icon": "case",
         "description": "Welcome to our comprehensive Case Management Solution, designed to streamline the handling of cases within your organization or institution.",
+        "date": "2024-02-14",
         "sections": [
           {
             "type": "heading",
@@ -91,7 +92,8 @@
         "id": 2,
         "title": "Bid and Contract",
         "icon": "bid",
-        "description": "Welcome to Infogain Consulting's revolutionary Bid and Contract Management solution, your ultimate tool for streamlining procurement processes.",
+        "description": "Welcome to Info Gain Consulting's revolutionary Bid and Contract Management solution, your ultimate tool for streamlining procurement processes.",
+        "date": "2024-02-16",
         "sections": [
           {
             "type": "heading",
@@ -100,7 +102,7 @@
           },
           {
             "type": "paragraph",
-            "content": "Welcome to Infogain Consulting's groundbreaking Bid and Contract Management solution, designed to be your ultimate tool for streamlining procurement processes. Our platform offers far-reaching capabilities beyond conventional bid management, encompassing robust features to effectively manage suppliers and end to end bid management process."
+            "content": "Welcome to Info Gain Consulting's groundbreaking Bid and Contract Management solution, designed to be your ultimate tool for streamlining procurement processes. Our platform offers far-reaching capabilities beyond conventional bid management, encompassing robust features to effectively manage suppliers and end to end bid management process."
           },
           {
             "type": "paragraph",
@@ -164,7 +166,7 @@
           },
           {
             "type": "paragraph",
-            "content": "Do not let this opportunity slip away to revolutionize your bidding and contracting processes with Infogain Consulting's Bid and Contract Management solution. Reach out today to request a demo and experience the transformative power of innovation in procurement. Let us assist you in achieving your business objectives efficiently and effectively."
+            "content": "Do not let this opportunity slip away to revolutionize your bidding and contracting processes with Info Gain Consulting's Bid and Contract Management solution. Reach out today to request a demo and experience the transformative power of innovation in procurement. Let us assist you in achieving your business objectives efficiently and effectively."
           }
         ]
       },
@@ -173,6 +175,7 @@
         "title": "Sub-Delegation and Grants",
         "icon": "grants",
         "description": "Discover the Sub-Delegation and Grants Solution: Revolutionizing project management with Microsoft technology for streamlined grant processes.",
+        "date": "2024-02-19",
         "sections": [
           {
             "type": "heading",
@@ -185,7 +188,7 @@
           },
           {
             "type": "paragraph",
-            "content": "If you answered yes to any of these questions, then you need the <strong>Sub-Delegation and Grants Solution (SDGS)</strong>. SDGS is a comprehensive and innovative solution that digitizes and automates the entire sub-delegation and grants management cycle, from pre-engagement to evaluation and feedback. SDGS is built on Microsoft Power Platform technologies, including Power Pages, Power BI, and Model Driven Apps, and integrates with your existing systems and workflows."
+            "content": "If you answered yes to any of these questions, then you need the <strong>Sub-Delegation and Grants Solution (SDGS)</strong>. SDGS is a comprehensive and innovative solution that digitizes and automates the entire sub-delegation and grants management cycle, from pre-engagement to evaluation and feedback."
           },
           {
             "type": "paragraph",
@@ -247,6 +250,7 @@
         "title": "Service Request",
         "icon": "service",
         "description": "Our Service Request Solution provides a comprehensive platform for employees to efficiently request services within your organization.",
+        "date": "2024-02-14",
         "sections": [
           {
             "type": "heading",

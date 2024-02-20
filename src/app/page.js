@@ -15,8 +15,6 @@ import solutionsData from "./data/solutions.json"
 import MessageNotification from "./components/MessageNotification";
 import ContactUs from "./components/ContactUs";
 
-
-
 export default function Home() {
   const [solutions, setSolutions] = useState([]);
   const [showContact, setShowContact] = useState(false);
