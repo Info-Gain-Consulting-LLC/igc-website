@@ -11,7 +11,7 @@ const montserrat = Montserrat({ subsets: ['latin'] })
 const meta ={
   title: "Info Gain Consulting",
   description: "Official Site for Info Gain Consulting KE Solutions",
-  image: `${WEBSITE_HOST_URL}/IGCIcon.png`
+  image: `${WEBSITE_HOST_URL}/igcmeta.png`
 }
 
 export const metadata = {
