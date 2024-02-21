@@ -67,8 +67,8 @@ export default function Home() {
       </motion.div>
       </div>
     
-    <div id="solutions" className="py-20 md:px-20 lg:px- flex flex-col justify-center text-center">
-      <div className="px-10 lg:px-40 xl:px-80">
+    <div id="solutions" className="py-10 md:py-20 md:px-20 lg:px- flex flex-col justify-center text-center">
+      <div className="px-10 pb-5 md:pb-0 lg:px-40 xl:px-80">
         <h2 className="text-primary text-3xl md:text-5xl font-bold">Take a look at the solutions we offer</h2>
         <h4 className="p-2 text-base font-semibold">Find out what we at Info Gain Consulting do</h4>
       </div>
