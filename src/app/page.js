@@ -11,6 +11,8 @@ import Case from "./assets/Case";
 import Bid from "./assets/Bid";
 import Grants from "./assets/Grants";
 import Service from "./assets/Service";
+import Ict from "./assets/Ict";
+import Business from "./assets/Business";
 import solutionsData from "./data/solutions.json"
 import MessageNotification from "./components/MessageNotification";
 import ContactUs from "./components/ContactUs";
@@ -29,7 +31,9 @@ export default function Home() {
     case: Case,
     bid: Bid,
     grants: Grants,
-    service: Service
+    service: Service,
+    ict: Ict,
+    business: Business,
   };
 
   const handleFormSubmit = () => {
