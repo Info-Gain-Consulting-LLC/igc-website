@@ -317,6 +317,80 @@
             "content": "If you are interested in implementing our Service Request Solution in your organization, you can contact us today for a free consultation and demo. We will help you set up the platform according to your needs and preferences and provide you with training and support along the way. With our Service Request Solution, you can boost your employee satisfaction and retention, improve your operational efficiency, and achieve your organizational goals."
           }
         ]
+      },
+      {
+        "id": 5,
+        "title": "ICT Infrastructure",
+        "icon": "ict",
+        "description": "Offering comprehensive IT infrastructure solutions including data center setup and equipment installation.",
+        "date": "2024-04-05",
+        "sections": [
+          {
+            "type": "heading",
+            "level": 3,
+            "content": "Data Center and Disaster Recovery Sites"
+          },
+          {
+            "type": "paragraph",
+            "content": "Our ICT Infrastructure service encompasses the construction and maintenance of robust data centers and disaster recovery sites. These facilities are designed to ensure the continuous operation of critical IT systems, even in the event of unexpected disruptions or disasters. We employ cutting-edge technologies and best practices to create resilient infrastructure that meets the highest standards of reliability and security."
+          },
+          
+          {
+            "type": "heading",
+            "level": 3,
+            "content": "Equipment Installation"
+          },
+          {
+            "type": "paragraph",
+            "content": "We specialize in the installation and configuration of a wide range of IT equipment, including servers, storage solutions, firewalls, routers, switches, power supply units, cooling systems, and networking devices. Our experienced technicians ensure that all equipment is set up correctly and optimized for performance, allowing your organization to leverage technology effectively to achieve its objectives."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "content": "Infrastructure Assessment"
+          },
+          {
+            "type": "paragraph",
+            "content": "As part of our ICT Infrastructure service, we conduct comprehensive assessments of existing IT infrastructure to identify strengths, weaknesses, and areas for improvement. Our experts analyze factors such as system performance, security vulnerabilities, scalability, and compliance with industry standards. Based on our findings, we provide tailored recommendations to optimize and enhance your infrastructure to meet your organization's evolving needs."
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Business Process Improvement",
+        "icon": "business",
+        "description": "Offering enhanced workflows through process reviews, software recommendations, and performance gap analyses.",
+        "date": "2024-04-05",
+        "sections": [
+          {
+            "type": "heading",
+            "level": 3,
+            "content": "Process Review"
+          },
+          {
+            "type": "paragraph",
+            "content": "Our Business Process Improvement service involves a thorough review of your organization's business processes and workflows. We work closely with your team to document existing processes, identify inefficiencies, and pinpoint areas for improvement. Through detailed analysis and stakeholder consultation, we develop strategies and recommendations to streamline operations, reduce costs, and enhance overall efficiency."
+          },
+          
+          {
+            "type": "heading",
+            "level": 3,
+            "content": "Software System Recommendation"
+          },
+          {
+            "type": "paragraph",
+            "content": "We assist organizations in selecting and implementing software systems that align with their strategic objectives and operational requirements. Our experts conduct technical assessments of available software solutions, evaluating factors such as functionality, scalability, cost-effectiveness, and security. Based on our analysis, we recommend the most suitable software systems tailored to your organization's specific needs, ensuring seamless integration and optimal performance."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "content": "Baseline Study and Gap Analysis"
+          },
+          {
+            "type": "paragraph",
+            "content": "As part of our Business Process Improvement service, we conduct baseline studies and gap analyses to identify discrepancies between current and desired performance levels. By benchmarking key performance indicators and comparing them against industry standards and best practices, we uncover areas where improvements are needed. Our comprehensive approach enables us to develop targeted strategies and action plans to bridge the gaps and drive organizational growth and success."
+          }
+        ]
       }
     ]
   }
