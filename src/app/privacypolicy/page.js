@@ -9,7 +9,7 @@ import ParagraphHeader from '../components/ParagraphHeader'
 
 const meta ={
     title: "Info Gain Consulting Privacy Policy",
-    description: "Official Privacy Policy Info Gain Consulting",
+    description: "Official Privacy Policy for Info Gain Consulting",
     image: `${WEBSITE_HOST_URL}/igcmeta.png`
   }
   
@@ -21,7 +21,7 @@ const meta ={
       description: meta.description,
       type: 'website',
       locale: 'en_US',
-      url: WEBSITE_HOST_URL,
+      url: `${WEBSITE_HOST_URL}/privacypolicy`,
       site_name: meta.title,
       images: [
         {
