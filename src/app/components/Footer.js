@@ -1,17 +1,17 @@
 import Image from "next/image"
 import Link from "next/link";
-import Logo from "./IGC Icon.png"
+import Logo from "./igclogowhite.svg"
 
 export default function Footer() {
   return (
     <footer className="flex flex-col justify-center bg-primary">
-        <div className="p-10 flex flex-col md:flex-row  justify-between  md:justify-evenly  items-center">
-            <div className="relative bg-white hover:bg-gradient-to-tl from-primaryopacity to-transparent px-10 rounded-md">
+        <div className="p-10 flex flex-col md:flex-row  justify-between  md:justify-center  items-center gap-72">
+            <div>
                 <Link href="/" className="p-5">
                     <Image 
                         src={Logo}
                         alt="Info Gain Consulting Logo"
-                        width={150}
+                        width={200}
                         quality={100}
                     />
                 </Link>

@@ -1,6 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
-import Logo from "./IGC Icon.png"
+import Logo from "./igclogo.svg"
 
 export default function Navbar() {
   return (
@@ -9,7 +9,7 @@ export default function Navbar() {
           <Image 
               src={Logo}
               alt="Info Gain Consulting Logo"
-              width={150}
+              width={200}
               quality={100}
           />
         </Link>
