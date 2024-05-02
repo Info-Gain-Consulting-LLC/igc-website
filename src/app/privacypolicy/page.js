@@ -27,7 +27,7 @@ export default function PrivacyPolicy() {
             <Breadcrumb title={'Privacy Policy'} />
             <SectionHeader text={'Info Gain Consulting Privacy Policy'} />
             <div className='flex flex-col p-5  md:px-10 lg:px-20'>
-                <p className='text-primary font-medium py-2 md:text-justify'>
+                <p className='text-primary font-medium md:text-justify'>
                     This Privacy Policy sets out how Info Gain Consulting and its subsidiaries (“we”, “us” or “our”) use and protect any information that you give us when you use our App (“Info Gain Case Management Solution”). Info Gain is committed to ensuring that your privacy is protected. Should we ask you to provide certain information by which you can be identified when using this App, then you can be assured that it will only be used in accordance with this Privacy Policy. This policy is effective from 19th April 2023
                 </p>
                 <motion.h2
@@ -41,10 +41,10 @@ export default function PrivacyPolicy() {
                 <p className='text-primary font-medium py-2 md:text-justify'>
                     We may collect the following information from you:
                 </p>
-                <ul>
-                    <li className='text-primary font-medium md:text-justify'><strong>Personal information</strong>, such as your name, email address, and other contact information.</li>
-                    <li className='text-primary font-medium md:text-justify'><strong>Usage information</strong>, such as information about how you use the App, your device information, and your browser information.</li>
-                    <li className='text-primary font-medium md:text-justify'><strong>Other information</strong>, such as information you provide us voluntarily, or information from other sources, such as social media platforms.</li>
+                <ul className='list-disc list-inside'>
+                    <li className='text-primary font-medium md:text-justify py-2'><strong>Personal information</strong>, such as your name, email address, and other contact information.</li>
+                    <li className='text-primary font-medium md:text-justify py-2'><strong>Usage information</strong>, such as information about how you use the App, your device information, and your browser information.</li>
+                    <li className='text-primary font-medium md:text-justify py-2'><strong>Other information</strong>, such as information you provide us voluntarily, or information from other sources, such as social media platforms.</li>
                 </ul>
                 <motion.h2
                     className='font-bold text-black text-xl py-2'
@@ -56,12 +56,12 @@ export default function PrivacyPolicy() {
                 </motion.h2>
                     <p className='text-primary font-medium py-2 md:text-justify'>
                         We use the information we collect from you to:
-                    </p>
-                    <ul>
-                        <li className='text-primary font-medium md:text-justify'>Provide and improve our App and services.</li>
-                        <li className='text-primary font-medium md:text-justify'>Respond to your requests and inquiries.</li>
-                        <li className='text-primary font-medium md:text-justify'>Send you promotional information about our products and services, where you have provided your consent.</li>
-                        <li className='text-primary font-medium md:text-justify'>Comply with our legal obligations and protect our legal rights.</li>
+                    </p>    
+                    <ul className='list-disc list-inside'>
+                        <li className='text-primary font-medium md:text-justify py-2'>Provide and improve our App and services.</li>
+                        <li className='text-primary font-medium md:text-justify py-2'>Respond to your requests and inquiries.</li>
+                        <li className='text-primary font-medium md:text-justify py-2'>Send you promotional information about our products and services, where you have provided your consent.</li>
+                        <li className='text-primary font-medium md:text-justify py-2'>Comply with our legal obligations and protect our legal rights.</li>
                     </ul>
                 <motion.h2
                     className='font-bold text-black text-xl py-2'
