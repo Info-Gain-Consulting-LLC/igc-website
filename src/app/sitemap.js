@@ -8,7 +8,7 @@ export default function sitemap() {
         lastModified: date,
         changeFrequency: 'daily',
     }))
-    const routes = ['','/solutions'].map((route)=>({
+    const routes = ['','/solutions', '/privacypolicy'].map((route)=>({
         url: `${WEBSITE_HOST_URL}${route}`,
         lastModified: new Date().toISOString(),
         changeFrequency: 'daily',
