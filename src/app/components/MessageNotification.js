@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Logo from "./IGC Icon.png"
+import Logo from "./igclogo.svg"
 import NotificationImage from "../../../public/Images/notification.jpg"
 import ChevronRight from "../assets/ChevronRight";
 import Close from "../assets/Close";

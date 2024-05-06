@@ -5,7 +5,7 @@ import Logo from "./igclogowhite.svg"
 export default function Footer() {
   return (
     <footer className="flex flex-col justify-center bg-primary">
-        <div className="p-10 flex flex-col md:flex-row  justify-between  md:justify-center  items-center gap-72">
+        <div className="p-10 flex flex-col md:flex-row  justify-between  lg:justify-center  items-center  lg:gap-40 2xl:gap-72">
             <div>
                 <Link href="/" className="p-5">
                     <Image 

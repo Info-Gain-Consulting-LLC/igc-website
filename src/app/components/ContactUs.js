@@ -2,7 +2,7 @@ import { useState } from "react";
 import MessageNotification from "./MessageNotification";
 import ContactForm from "./ContactForm";
 import Close from "../assets/Close";
-import Logo from "./IGC Icon.png"
+import Logo from "./igclogo.svg"
 import Image from "next/image";
 import { motion } from "framer-motion"
 
