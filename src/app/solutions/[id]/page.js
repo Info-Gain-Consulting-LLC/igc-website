@@ -69,7 +69,7 @@ export async function generateMetadata({ params }) {
       description: meta.description,
       type: 'website',
       locale: 'en_US',
-      url: WEBSITE_HOST_URL,
+      url: `${WEBSITE_HOST_URL}/solutions/${id}`,
       site_name: meta.title,
       images: [
         {
