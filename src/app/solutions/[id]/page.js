@@ -1,6 +1,4 @@
-"use client";
-import React, { useState } from 'react';
-import { motion } from "framer-motion"
+import React from 'react';
 import Image from "next/image";
 import SolutionHero from "../../../../public/Images/solutions.jpg";
 import SolutionSVG from "../../../../public/Images/solution.svg";
@@ -11,15 +9,90 @@ import { usePathname } from 'next/navigation'
 // Import your solutions data JSON file
 import solutionsData from "../../data/solutions.json";
 import Link from "next/link";
-import ContactUs from '@/app/components/ContactUs';
-import MessageNotification from '@/app/components/MessageNotification';
+//import ContactUs from '@/app/components/ContactUs';
+//import MessageNotification from '@/app/components/MessageNotification';
 import BackButton from '@/app/components/BackButton';
 import Breadcrumb from '@/app/components/Breadcrumb';
+import { WEBSITE_HOST_URL } from '@/app/lib/constants';
+import SolutionsContent from '@/app/components/SolutionsContent';
 
-export default function Page() {
-  const [showContact, setShowContact] = useState(false);
-  const [showNotification, setShowNotification] = useState(false);
+export async function generateMetadata({ params }) {
+  // Read route params
+  const id = params.id;
 
+  // Fetch data
+  const selectedSolution = solutionsData.solutions.find(
+    (solution) => solution.id === parseInt(id)
+  );
+
+  // Check if the solution is not found
+  if (!selectedSolution) {
+    return {
+      title: 'Solution Not Found',
+      description: 'The requested solution does not exist.',
+      openGraph: {
+        title: 'Solution Not Found',
+        description: 'The requested solution does not exist.',
+        type: 'website',
+        locale: 'en_US',
+        url: WEBSITE_HOST_URL,
+        site_name: 'Info Gain Consulting',
+        images: [
+          {
+            url: `${WEBSITE_HOST_URL}/igcmeta.png`,
+          }
+        ]
+      },
+      twitter: {
+        title: 'Solution Not Found',
+        description: 'The requested solution does not exist.',
+        images: `${WEBSITE_HOST_URL}/igcmeta.png`,
+        card: 'summary_large_image',
+      },
+      alternatives: {
+        canonical: WEBSITE_HOST_URL
+      }
+    };
+  }
+
+  const meta = {
+    title: `Info Gain Consulting ${selectedSolution.title} Solution`,
+    description: selectedSolution.sections[0]?.content,
+    image: `${WEBSITE_HOST_URL}/igcmeta.png`
+  };
+
+  return {
+    title: meta.title,
+    description: meta.description,
+    openGraph: {
+      title: meta.title,
+      description: meta.description,
+      type: 'website',
+      locale: 'en_US',
+      url: WEBSITE_HOST_URL,
+      site_name: meta.title,
+      images: [
+        {
+          url: meta.image,
+        }
+      ]
+    },
+    twitter: {
+      title: meta.title,
+      description: meta.description,
+      images: meta.image,
+      card: 'summary_large_image',
+    },
+    alternatives: {
+      canonical: WEBSITE_HOST_URL
+    }
+  };
+}
+
+export default function Page({params}) {
+  //const [showContact, setShowContact] = useState(false);
+  //const [showNotification, setShowNotification] = useState(false);
+/*
   const handleFormSubmit = () => {
     // Show the notification after form submission
     setShowContact(false);
@@ -29,10 +102,8 @@ export default function Page() {
   const handleCloseClick = () => {
     setShowNotification(false);
   }
-
-  const pathname = usePathname()
-  const parts = pathname.split('/'); // Split the pathname by '/'
-  const solutionId = parts[2];
+*/
+  const solutionId = params.id;
 
   // Find the selected solution data from the solutionsData array based on the solutionId
   const selectedSolution = solutionsData.solutions.find(
@@ -46,8 +117,19 @@ export default function Page() {
 
   const { title, sections } = selectedSolution;
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Solution',
+    name: 'Info Gain Consulting' + title + "Solution",
+    description: sections[0].content,
+  }
+
   return (
     <main className="flex flex-col">
+       <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <div className="relative overflow-hidden md:h-[300px]">
         <Image
           src={SolutionHero}
@@ -65,38 +147,7 @@ export default function Page() {
         <Breadcrumb title={title} />
         <SectionHeader text={title} />
         <div className="flex flex-col lg:flex-row px-5 md:px-10 lg:px-20">
-          <motion.div 
-            className="p-5 text-center md:text-left lg:w-3/5"
-            initial={{ opacity: 0, y: 100 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1.5, delay: 0.2 }}
-          >
-            {sections.map((section, index) => {
-              switch (section.type) {
-                case 'paragraph':
-                  return <p className='text-primary font-medium py-2 md:text-justify' key={index} dangerouslySetInnerHTML={{ __html: section.content }} />;
-                case 'heading':
-                  const Heading = `h${section.level}`;
-                  return <motion.div 
-                          key={index}
-                          initial={{ opacity: 0 ,x:-100 }}
-                          whileInView={{ opacity: 1, x:0 }}
-                          transition={{ duration: 1.5, delay: 0.2 }}>
-                            <Heading key={index} className='font-bold text-black text-xl py-2'>{section.content}</Heading>
-                          </motion.div>;
-                case 'list':
-                  return (
-                    <ul key={index}>
-                      {section.items.map((item, itemIndex) => (
-                        <li className='text-primary font-medium' key={itemIndex}> {item}</li>
-                      ))}
-                    </ul>
-                  );
-                default:
-                  return null;
-              }
-            })}
-          </motion.div>
+          <SolutionsContent  sections={sections}/>
           <div className="flex flex-col justify-center items-center lg:w-2/5">
             <Image
               src={SolutionSVG}
@@ -116,8 +167,8 @@ export default function Page() {
           </div>
         </div>
       </div>
-      {showContact && <ContactUs setShowContact={setShowContact} handleFormSubmit={handleFormSubmit}/>}
-      {showNotification && <MessageNotification handleCloseClick={handleCloseClick} />}
+      {/*showContact && <ContactUs setShowContact={setShowContact} handleFormSubmit={handleFormSubmit}/>*/}
+      {/*showNotification && <MessageNotification handleCloseClick={handleCloseClick} />*/}
     </main>
   );
 }
