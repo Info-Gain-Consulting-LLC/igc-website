@@ -63,7 +63,7 @@ export default function Careers() {
             <div className='flex flex-col p-5  md:px-10 lg:px-20'>
               <Table 
                 data={jobs}
-                pageSize={5}
+                pageSize={10}
                   />
             </div>
         </div>
