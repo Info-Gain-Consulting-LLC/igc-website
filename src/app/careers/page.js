@@ -10,7 +10,7 @@ const { WEBSITE_HOST_URL } = require("../lib/constants");
 
 const meta ={
     title: "Info Gain Consulting Careers",
-    description: "Official Careers for Info Gain Consulting Job Opportunities",
+    description: "Official Careers Page for Info Gain Consulting's Job Opportunities",
     image: `${WEBSITE_HOST_URL}/igcmeta.png`
   }
   export const metadata = {
