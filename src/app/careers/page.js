@@ -58,7 +58,7 @@ export default function Careers() {
         </div>
         <div className='relative flex flex-col pb-10'>
             <div className="absolute inset-0" style={{ background: 'linear-gradient(to top left, rgba(57, 75, 144, 0.15), rgba(0, 0, 0, 0))' }}></div>
-            <Breadcrumb title={'Careers'} />
+            <Breadcrumb/>
             <SectionHeader text={'Info Gain Consulting Job Opportunities'} />
             <div className='flex flex-col p-5  md:px-10 lg:px-20'>
               <Table 
