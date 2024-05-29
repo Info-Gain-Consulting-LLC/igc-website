@@ -1,4 +1,5 @@
 import solutionsData from "./data/solutions.json"
+import jobsData from "./data/jobs.json"
 
 export default function sitemap() {
     const WEBSITE_HOST_URL = process.env.SITE_URL || 'https://igc.co.ke';
@@ -8,10 +9,16 @@ export default function sitemap() {
         lastModified: date,
         changeFrequency: 'daily',
     }))
-    const routes = ['','/solutions', '/privacypolicy'].map((route)=>({
+    const jobsContent = jobsData
+    const jobs = jobsContent.map(({id, date})=>({
+        url: `${WEBSITE_HOST_URL}/careers/${id}`,
+        lastModified: date,
+        changeFrequency: 'daily',
+    }))
+    const routes = ['','/solutions','careers','/privacypolicy'].map((route)=>({
         url: `${WEBSITE_HOST_URL}${route}`,
         lastModified: new Date().toISOString(),
         changeFrequency: 'daily',
     }))
-    return [...routes, ...solutions]
+    return [...routes, ...solutions, ...jobs]
   }
