@@ -6,6 +6,7 @@ import Breadcrumb from '@/app/components/Breadcrumb';
 import SectionHeader from '@/app/components/SectionHeader';
 import SolutionsContent from '@/app/components/SolutionsContent';
 import { WEBSITE_HOST_URL } from '@/app/lib/constants';
+import JobDetailsHeader from '@/app/components/JobDetailsHeader';
 
 export async function generateMetadata({ params }) {
     // Read route params
@@ -103,10 +104,7 @@ export default function page({params}) {
             <Breadcrumb title={selectedJob.title} />
             <SectionHeader text={selectedJob.title} />
             <div className='flex flex-col p-5  md:px-10 lg:px-20'>
-              <div className='flex flex-col px-5 gap-5 text-primary font-medium'>
-                <h3><span className='font-semibold text-black'>Location:</span> {selectedJob.location}</h3>
-                <h3><span className='font-semibold text-black'>Application Deadline:</span> {selectedJob.applicationDeadline}</h3>
-              </div>
+                <JobDetailsHeader selectedJob={selectedJob}/>
                 <SolutionsContent  sections={selectedJob.content} className={'w-full'}/>
             </div>
         </div>
