@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import Pagination from './Pagination';
 import Spinner from './Spinner';
 import Image from 'next/image';
-import Empty from '../Assets/nodata.svg'
+import Empty from '../assets/nodata.svg'
 import Link from 'next/link';
 
 export default function Table({ data, pageSize}) {
