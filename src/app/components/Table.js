@@ -5,6 +5,7 @@ import Spinner from './Spinner';
 import Image from 'next/image';
 import Empty from '../assets/nodata.svg'
 import Link from 'next/link';
+import { motion } from "framer-motion"
 
 export default function Table({ data, pageSize}) {
   const [currentPage, setCurrentPage] = useState(1);
@@ -39,8 +40,13 @@ export default function Table({ data, pageSize}) {
   const currentPageData = data.slice(startIndex, endIndex);
 
   return (
-    <div className="w-full relative overflow-x-auto pb-5">
-      <div>
+    <motion.div 
+      className="w-full relative overflow-x-auto pb-5"
+      initial={{ opacity: 0, y: 100 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 1.5, delay: 0.2 }}
+      >
+      <div >
         <table className="min-w-full  divide-y divide-gray-200">
           <thead className="bg-gray-50">
             <tr>
@@ -104,6 +110,6 @@ export default function Table({ data, pageSize}) {
           onPageChange={handlePageChange}
             />
         </div>
-    </div>
+    </motion.div>
   );
 }
