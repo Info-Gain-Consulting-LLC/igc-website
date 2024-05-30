@@ -5,7 +5,7 @@ import Logo from "./igclogo.svg"
 export default function Navbar() {
   return (
     <nav className="flex justify-center items-center">
-        <Link href="/" className="p-5">
+        <Link href="/" className="p-2">
           <Image 
               src={Logo}
               alt="Info Gain Consulting Logo"
