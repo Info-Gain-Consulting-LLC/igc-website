@@ -71,13 +71,13 @@ export default function Home() {
       </motion.div>
       </div>
     
-    <div id="solutions" className="py-10 md:px-10 2xl:px-20 flex flex-col justify-center text-center">
+    <div id="solutions" className="py-10 md:px-10 lg:px-10 2xl:px-20 flex flex-col justify-center text-center">
       <div className="px-10 pb-5 md:pb-0 lg:px-40 xl:px-80">
         <h2 className="text-primary text-3xl md:text-5xl font-bold">Take a look at the solutions we offer</h2>
         <h4 className="p-2 text-base font-semibold">Find out what we at Info Gain Consulting do</h4>
       </div>
       <motion.div 
-          className="p-10 xl:px-14 2xl:px-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 lg:gap-8"
+          className="p-10 md:py-5 xl:px-14 2xl:px-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 lg:gap-8"
           initial={{ opacity: 0, y: 100 }} // Initial state: hidden and shifted downwards
           animate={{ opacity: 1, y: 0 }} // Animation: fade in and move upwards to its original position
           transition={{ duration: 1.5, delay: 0.2 }} // Animation duration and delay
