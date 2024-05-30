@@ -51,7 +51,7 @@ export default function Home() {
             title="Info Gain Consulting Kenya Solutions"
             description="Official Site for Info Gain Consulting KE Solutions"
         />
-     <div className="relative overflow-hidden md:h-[300px] xl:h-[300px]">
+     <div className="relative overflow-hidden md:h-[200px] xl:h-[300px]">
         <Image
           src={Hero}
           className="w-full"
@@ -71,7 +71,7 @@ export default function Home() {
       </motion.div>
       </div>
     
-    <div id="solutions" className="py-10 md:py-20 md:px-20 lg:py-10  lg:px-10 2xl:px-20 flex flex-col justify-center text-center">
+    <div id="solutions" className="py-10 md:px-10 2xl:px-20 flex flex-col justify-center text-center">
       <div className="px-10 pb-5 md:pb-0 lg:px-40 xl:px-80">
         <h2 className="text-primary text-3xl md:text-5xl font-bold">Take a look at the solutions we offer</h2>
         <h4 className="p-2 text-base font-semibold">Find out what we at Info Gain Consulting do</h4>
