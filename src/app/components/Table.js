@@ -93,7 +93,7 @@ export default function Table({ data, pageSize}) {
                     {item.applicationDeadline}
                   </td>
                   <td key={index} className="px-6 py-4 text-wrap whitespace-nowrap">
-                    <Link href={`/careers/${item.id}`} className='hover:text-black font-semibold'>
+                    <Link href={`/careers/${item.id}`} className={index % 2 === 0 ?'hover:text-black font-semibold' : 'hover:text-primary font-semibold'}>
                         View Details
                     </Link>
                   </td>
