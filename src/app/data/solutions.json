@@ -85,6 +85,15 @@
           {
             "type": "paragraph",
             "content": "If you are interested in learning more about our Case Management Solution or want to request a demo, please contact us today. We would love to hear from you and show you how our solution can boost your case management efficiency."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "content": "Explore Our Case Management Solution on Microsoft Marketplace"
+          },
+          {
+            "type": "paragraph",
+            "content": "Take a look at our Case Management Solution on the <strong><a href=\"https://appsource.microsoft.com/en-us/product/dynamics-365/infogainconsulting1579888783808.case_management_gov\">Microsoft Marketplace</a></strong>. Discover how our solution can help you streamline your case management processes and improve your outcomes."
           }
         ]
       },
