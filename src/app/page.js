@@ -72,6 +72,7 @@ export default function Home() {
         <SectionHeader text={"Our Solutions"} className={'text-white'} />
       </motion.div>
       </div>
+      {/*
       <section className="py-10">
       <div className="container mx-auto px-8">
         <SectionHeader text={"Company Profile"} />
@@ -89,6 +90,7 @@ export default function Home() {
         </div>
       </div>
     </section>
+    */}
     <div id="solutions" className="py-10 md:px-10 lg:px-10 2xl:px-20 flex flex-col justify-center text-center">
       <div className="px-10 pb-5 md:pb-0 lg:px-40 xl:px-80">
         <h2 className="text-primary text-3xl md:text-5xl font-bold">Take a look at the solutions we offer</h2>
