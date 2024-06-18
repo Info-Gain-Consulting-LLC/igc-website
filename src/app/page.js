@@ -2,10 +2,10 @@
 import { useEffect, useState } from "react";
 import { NextSeo } from 'next-seo';
 import { motion } from "framer-motion"
-import Video from 'next-video';
+//import Video from 'next-video';
 import Image from "next/image";
 import Hero from "../../public/Images/hero.jpg"
-import CompanyProfile from "../../videos/IGCCompanyProfile.mp4"
+//import CompanyProfile from "../../videos/IGCCompanyProfile.mp4"
 import SolutionsCard from "./components/SolutionsCard";
 import SectionHeader from "./components/SectionHeader";
 import ContactForm from "./components/ContactForm";
@@ -18,6 +18,7 @@ import Business from "./assets/Business";
 import solutionsData from "./data/solutions.json"
 import MessageNotification from "./components/MessageNotification";
 import ContactUs from "./components/ContactUs";
+import YoutubeEmbed from "./components/YoutubeEmbed";
 
 export default function Home() {
   const [solutions, setSolutions] = useState([]);
@@ -72,25 +73,24 @@ export default function Home() {
         <SectionHeader text={"Our Solutions"} className={'text-white'} />
       </motion.div>
       </div>
-      {/*
       <section className="py-10">
-      <div className="container mx-auto px-8">
-        <SectionHeader text={"Company Profile"} />
-        <div className="flex flex-col md:flex-row">
-          <div className="md:w-1/2 md:pr-10">
-            <p className="mb-4">
-              Info Gain Consulting (IGC) is a Capability Maturity Model Integration (CMMI) Level 3-appraised, 8(a) certified Small Business headquartered in the Washington, DC area. We have operations in Kenya since 2016. IGC is a leading Technology Consulting and Program Management company specializing in solving business problems using technology. We are committed to delivering innovative solutions that drive the success of our clients. Our team values creativity, collaboration, and continuous learning.
-            </p>
-          </div>
-          <div className="md:w-1/2 mt-6 md:mt-0">
-            <div className="flex justify-center w-full">
-              <Video src={CompanyProfile} accentColor="#394B90" className=' max-w-[50vw]'/>
+        <div className="container mx-auto px-8">
+          <SectionHeader text={"Company Profile"} />
+          <div className="flex flex-col md:flex-row">
+            <div className="text-center md:text-left md:w-1/2 md:pr-10">
+              <p className="mb-4">
+                Info Gain Consulting (IGC) is a Capability Maturity Model Integration (CMMI) Level 3-appraised, 8(a) certified Small Business headquartered in the Washington, DC area. We have operations in Kenya since 2016. IGC is a leading Technology Consulting and Program Management company specializing in solving business problems using technology. We are committed to delivering innovative solutions that drive the success of our clients. Our team values creativity, collaboration, and continuous learning.
+              </p>
+            </div>
+            <div className="md:w-1/2 mt-6 md:mt-0">
+              <div className="flex justify-center w-full">
+                {/*<Video src={CompanyProfile} accentColor="#394B90" className=' max-w-[50vw]'/>*/}
+                <YoutubeEmbed embedId="uIq9JCmNE-c?si=osqMUOSxzMqu-M7c"/>
+              </div>
             </div>
           </div>
         </div>
-      </div>
     </section>
-    */}
     <div id="solutions" className="py-10 md:px-10 lg:px-10 2xl:px-20 flex flex-col justify-center text-center">
       <div className="px-10 pb-5 md:pb-0 lg:px-40 xl:px-80">
         <h2 className="text-primary text-3xl md:text-5xl font-bold">Take a look at the solutions we offer</h2>
