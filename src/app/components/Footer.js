@@ -2,6 +2,9 @@ import Image from "next/image"
 import Link from "next/link";
 import Logo from "./igclogowhite.svg"
 import LinkedIn from "../assets/LinkedIn";
+import Facebook from "../assets/Facebook";
+import Youtube from "../assets/Youtube";
+import X from "../assets/X";
 
 export default function Footer() {
   return (
@@ -38,8 +41,11 @@ export default function Footer() {
             <div className="relative z-10">
                 <p className="p-5 text-center"> &copy;2024 Info Gain Consulting. All Rights Reserved </p> 
             </div>
-            <div className=" flex items-center justify-center">
-                <LinkedIn className={'h-5 w-5 stroke-black fill-black hover:fill-white hover:stroke-white cursor-pointer'}/> 
+            <div className=" flex items-center justify-center gap-1">
+                <LinkedIn className={'h-5 w-5 fill-black hover:fill-white hover:stroke-white cursor-pointer'}/> 
+                <Facebook className={'h-5 w-5 fill-black hover:fill-white hover:stroke-white cursor-pointer'}/> 
+                <Youtube className={'h-5 w-5 fill-black hover:fill-white hover:stroke-white cursor-pointer'}/> 
+                <X className={'h-4 w-4 fill-black hover:fill-white hover:stroke-white cursor-pointer'}/> 
             </div>
             <div className="absolute top-0 left-0 right-0 h-1 z-0">
                 <div className="h-full bg-gradient-to-r from-transparent via-white to-transparent"></div>
