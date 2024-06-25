@@ -43,7 +43,7 @@ export default function Footer() {
             </div>
             <div className=" flex items-center justify-center gap-1">
                 <LinkedIn className={'h-5 w-5 fill-black hover:fill-white hover:stroke-white cursor-pointer'}/> 
-                <Facebook className={'h-5 w-5 fill-black hover:fill-white hover:stroke-white cursor-pointer'}/> 
+                {/*<Facebook className={'h-5 w-5 fill-black hover:fill-white hover:stroke-white cursor-pointer'}/>*/}
                 <Youtube className={'h-5 w-5 fill-black hover:fill-white hover:stroke-white cursor-pointer'}/> 
                 <X className={'h-4 w-4 fill-black hover:fill-white hover:stroke-white cursor-pointer'}/> 
             </div>
