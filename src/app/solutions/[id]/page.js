@@ -145,7 +145,7 @@ export default function Page({params}) {
         <SectionHeader text={title} />
         <div className="flex flex-col lg:flex-row px-5 md:px-10 lg:px-20">
           <SolutionsContent  sections={sections} className={'w-3/5'}/>
-          <div className="flex flex-col justify-center items-center lg:w-2/5">
+          <div className="flex flex-col justify-start items-center lg:w-2/5">
             <Image
               src={SolutionSVG}
               className="lg:w-full"
