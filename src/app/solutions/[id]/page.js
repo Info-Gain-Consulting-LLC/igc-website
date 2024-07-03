@@ -1,17 +1,12 @@
 import React from 'react';
 import Image from "next/image";
 import SolutionHero from "../../../../public/Images/solutions.jpg";
-import SolutionSVG from "../../../../public/Images/solution.svg";
 import SectionHeader from "../../components/SectionHeader";
-import ChevronRight from "@/app/assets/ChevronRight";
 import solutionsData from "../../data/solutions.json";
-import Link from "next/link";
-//import ContactUs from '@/app/components/ContactUs';
-//import MessageNotification from '@/app/components/MessageNotification';
-import BackButton from '@/app/components/BackButton';
 import Breadcrumb from '@/app/components/Breadcrumb';
 import { WEBSITE_HOST_URL } from '@/app/lib/constants';
 import SolutionsContent from '@/app/components/SolutionsContent';
+import RequestDemo from '@/app/components/RequestDemo';
 
 export async function generateMetadata({ params }) {
   // Read route params
@@ -132,23 +127,7 @@ export default function Page({params}) {
         <SectionHeader text={title} />
         <div className="flex flex-col lg:flex-row px-5 md:px-10 lg:px-20">
           <SolutionsContent  sections={sections} className={'w-3/5'}/>
-          <div className="flex flex-col justify-start items-center lg:w-2/5">
-            <Image
-              src={SolutionSVG}
-              className="lg:w-full"
-              height={360}
-              width={460}
-              alt="Solution Page Svg"
-              quality={100}
-            />
-            <div className="pt-7 px-4 w-full group/button">
-              <Link /*onClick={()=>setShowContact(true)}*/ href="/#contact" className="flex flex-row justify-center py-2 px-10 md:px-20 bg-transparent hover:bg-primary border-2 border-primary text-primary group-hover/button:text-white group-hover/button:font-semibold rounded-md relative">
-                Request a Demo
-                <ChevronRight className="absolute right-6 top-1/2 transform -translate-y-1/2 h-4 w-4 rotate-180 transition-transform duration-300 group-hover/button:right-4 stroke-primary group-hover/button:stroke-white" />
-              </Link>
-            </div>
-            <BackButton />
-          </div>
+          <RequestDemo />
         </div>
       </div>
     </main>
