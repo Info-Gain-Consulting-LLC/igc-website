@@ -87,19 +87,6 @@ export async function generateMetadata({ params }) {
 }
 
 export default function Page({params}) {
-  //const [showContact, setShowContact] = useState(false);
-  //const [showNotification, setShowNotification] = useState(false);
-/*
-  const handleFormSubmit = () => {
-    // Show the notification after form submission
-    setShowContact(false);
-    setShowNotification(true);
-  };
-
-  const handleCloseClick = () => {
-    setShowNotification(false);
-  }
-*/
   const solutionId = params.id;
 
   // Find the selected solution data from the solutionsData array based on the solutionId
@@ -164,8 +151,6 @@ export default function Page({params}) {
           </div>
         </div>
       </div>
-      {/*showContact && <ContactUs setShowContact={setShowContact} handleFormSubmit={handleFormSubmit}/>*/}
-      {/*showNotification && <MessageNotification handleCloseClick={handleCloseClick} />*/}
     </main>
   );
 }
