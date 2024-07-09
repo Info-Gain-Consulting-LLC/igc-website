@@ -1,0 +1,24 @@
+import Image from 'next/image';
+import Link from 'next/link';
+import React from 'react';
+
+export default function CaseStudyCard({ image, title, description }) {
+  return (
+    <div className="relative flex flex-col justify-center items-center rounded-2xl group overflow-hidden h-[500px] p-5 shadow-xl">
+      <Image 
+        src={image}
+        alt="Case Study Image"
+        fill
+        quality={100}
+        className="transition-transform duration-300 ease-in-out transform group-hover:scale-110"
+      />
+      <div className="absolute inset-0 bg-black bg-opacity-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-center items-center gap-5 p-8">
+        <h3 className="font-bold text-white text-center text-4xl">{title}</h3>
+        <p className="font-medium text-white text-center mt-2 text-xl">{description}</p>
+        <Link className='py-3 px-8 font-medium bg-white hover:bg-primary hover:text-white rounded-xl' href={'/casestudies/ipoa'}>
+            Read More
+        </Link>
+      </div>
+    </div>
+  );
+}
