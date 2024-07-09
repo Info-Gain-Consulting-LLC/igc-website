@@ -38,7 +38,7 @@ export default function Footer() {
                 <p>Contact: <Link href="tel:+1-703-755-0821 " className=" hover:text-black hover:border-b-2 hover:border-b-white">+1-703-755-0821 </Link></p>
             </div>
         </div>
-        <div className="flex justify-center relative">
+        <div className="flex flex-col md:flex-row justify-center relative">
             <div className="relative z-10">
                 <p className="p-5 text-center"> &copy;2024 Info Gain Consulting. All Rights Reserved </p> 
             </div>
@@ -52,7 +52,6 @@ export default function Footer() {
                 <div className="h-full bg-gradient-to-r from-transparent via-white to-transparent"></div>
             </div>
 </div>
-
     </footer>
   )
 }
