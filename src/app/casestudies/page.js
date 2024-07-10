@@ -5,6 +5,40 @@ import SectionHeader from '../components/SectionHeader';
 import CaseStudyHero from '../../../public/Images/casestudy.jpg';
 import CaseStudyCard from '../components/CaseStudyCard';
 import IPOA from '../../../public/Images/ipoa.png';
+import { WEBSITE_HOST_URL } from '../lib/constants';
+
+const meta ={
+    title: "Info Gain Consulting Case Studies",
+    description: "Official Page for Info Gain Consulting's Case Studies",
+    image: `${WEBSITE_HOST_URL}/igcmeta.png`
+  }
+  export const metadata = {
+    title: meta.title,
+    description: meta.description,
+    openGraph: {
+      title: meta.title,
+      description: meta.description,
+      type: 'website',
+      locale: 'en_US',
+      url: `${WEBSITE_HOST_URL}/casestudies`,
+      site_name: meta.title,
+      images: [
+        {
+          url: meta.image,
+        }
+      ]
+    },
+    twitter: {
+      title: meta.title,
+      description: meta.description,
+      images: meta.image,
+      card: 'summary_large_image',
+    },
+    alternatives: {
+      canonical: WEBSITE_HOST_URL
+    }
+    
+  };
 
 export default function CaseStudies() {
   return (
