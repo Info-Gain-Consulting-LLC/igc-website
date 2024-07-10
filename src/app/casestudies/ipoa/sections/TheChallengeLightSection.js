@@ -27,7 +27,7 @@ export default function TheChallengeLightSection() {
             animate="visible"
             className='flex flex-col gap-5 md:w-1/2'>
             <SectionHeader text={'The Challenge'}/>
-            <p>The Independent Policing Oversight Authority (IPOA) plays a crucial role in <span className='text-primary font-medium'>overseeing police activities</span> and <span className='text-primary font-medium'>ensuring accountability</span> within Kenya's law enforcement agencies. </p>
+            <p>The Independent Policing Oversight Authority (IPOA) plays a crucial role in <span className='text-primary font-medium'>overseeing police activities</span> and <span className='text-primary font-medium'>ensuring accountability</span> within Kenya&apos;s law enforcement agencies. </p>
             <p>As a watchdog organization, IPOA is responsible for receiving, processing, and investigating complaints against police misconduct, with the ultimate aim of promoting transparency, justice, and public confidence in the police force</p>
         </motion.div>
         <div className='md:w-1/2'>

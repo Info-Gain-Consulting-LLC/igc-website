@@ -39,7 +39,7 @@ export default function ContactSection() {
             initial="hidden"
             animate="visible" 
             className='flex flex-col justify-center md:w-1/2 gap-10'>
-            <p>To receive a free white paper on Case Management Systems and learn how Info Gain can help transform your organization's operations, click on the link below <a className='text-primary font-semibold hover:text-black' href="#">Case Management System White Paper</a> or contact us at <span className='text-primary font-semibold hover:text-black'>enquiries@infogainconsulting.com</span></p>
+            <p>To receive a free white paper on Case Management Systems and learn how Info Gain can help transform your organization&apos;s operations, click on the link below <a className='text-primary font-semibold hover:text-black' href="#">Case Management System White Paper</a> or contact us at <span className='text-primary font-semibold hover:text-black'>enquiries@infogainconsulting.com</span></p>
             <p>Transform your case management process today with Info Gain Consulting</p>
             <p>Take a look at our <Link className='text-primary font-semibold hover:text-black' href={'/solutions/1'}>Case Management Solution</Link></p>
         </motion.div>

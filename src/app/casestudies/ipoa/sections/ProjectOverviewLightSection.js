@@ -27,9 +27,9 @@ export default function ProjectOverviewLightSection() {
             animate="visible"
             className='flex flex-col gap-5 md:w-1/2'>
             <SectionHeader text={'Project Overview'} />
-            <p>To approach the transformation of IPOA's case management system, Info Gain began with <span className='text-primary font-medium'>primary research</span>, conducting in-depth interviews and workshops with IPOA stakeholders. </p>
+            <p>To approach the transformation of IPOA&apos;s case management system, Info Gain began with <span className='text-primary font-medium'>primary research</span>, conducting in-depth interviews and workshops with IPOA stakeholders. </p>
             <p>These sessions provided firsthand insights into existing processes, pain points, and desired outcomes.</p>
-            <p><span className='text-primary font-medium'>"The interviews were eye-opening. They revealed the extent of the inefficiencies and the urgent need for change,"</span> said George, CEO of Info Gain Consulting.</p>
+            <p><span className='text-primary font-medium'>&quot;The interviews were eye-opening. They revealed the extent of the inefficiencies and the urgent need for change,&quot;</span> said George, CEO of Info Gain Consulting.</p>
         </motion.div>
         <div className='md:w-1/2 md:p-10'>
             <ProjectOverviewLight />

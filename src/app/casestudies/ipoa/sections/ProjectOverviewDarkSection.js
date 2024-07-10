@@ -36,7 +36,7 @@ export default function ProjectOverviewDarkSection() {
             </ul>
             <p>All of which contributed to prolonged case lifecycles and diminished service delivery.</p>
             <p>Info Gain considered various solutions to address these challenges. Each alternative was scrutinized based on its potential to address the root causes identified during data-driven analysis.</p>
-            <p><span>"Info Gain’s approach was comprehensive. They didn’t just propose a digital solution; they ensured it was tailored to our specific needs," </span>commented the IPOA Board Chair.</p>
+            <p><span>&quot;Info Gain’s approach was comprehensive. They didn’t just propose a digital solution; they ensured it was tailored to our specific needs,&quot; </span>commented the IPOA Board Chair.</p>
         </motion.div>
     </div>
   )

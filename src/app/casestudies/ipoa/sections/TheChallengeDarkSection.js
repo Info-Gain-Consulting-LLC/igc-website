@@ -37,7 +37,7 @@ export default function TheChallengeDarkSection() {
             initial="hidden"
             animate="visible" 
             className='flex flex-col md:w-1/2 gap-5'>
-            <p>However, the organization's manual case management system posed significant challenges, impeding its ability to effectively carry out its mandate.</p>
+            <p>However, the organization&apos;s manual case management system posed significant challenges, impeding its ability to effectively carry out its mandate.</p>
             <p>Faced with issues such as :</p>
             <ul className='list-disc list-inside'>
                 <li>Document misplacement</li>
