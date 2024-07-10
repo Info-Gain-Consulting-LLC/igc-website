@@ -27,6 +27,7 @@ export default function Footer() {
                 <Link href="https://infogainconsulting.com/" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">About Us</Link>
                 <Link href="/#solutions" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Our Solutions</Link>
                 <Link href="/careers" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Careers</Link>
+                <Link href="/casestudies" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Case Studies</Link>
                 <Link href="/privacypolicy" className="p-1 hover:text-black hover:border-b-2 hover:border-b-white hover:font-semibold">Privacy Policy</Link>
             </div>
             <div className="flex flex-col items-center text-white">
