@@ -9,10 +9,10 @@ export default function YoutubeEmbed({embedId}) {
             height="315" 
             src={`https://www.youtube.com/embed/${embedId}`} 
             title="IGC Company Profile" 
-            frameborder="0" 
+            frameBorder="0" 
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-            referrerpolicy="strict-origin-when-cross-origin" 
-            allowfullscreen></iframe>
+            referrerPolicy="strict-origin-when-cross-origin" 
+            allowFullScreen></iframe>
     </div>
   )
 }
