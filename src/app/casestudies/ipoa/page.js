@@ -9,13 +9,12 @@ import SolutionsImplementedSection from './sections/SolutionsImplementedSection'
 import TheResultsSection from './sections/TheResultsSection'
 import TheResultsSectionDark from './sections/TheResultsSectionDark'
 import ContactSection from './sections/ContactSection'
-import IPOA from '../../../../public/Images/ipoa.png'
 import { WEBSITE_HOST_URL } from '@/app/lib/constants'
 
 const meta ={
   title: "Info Gain Consulting IPOA Case Study",
   description: "Case Study on Independent Policing and Oversight Authority's Case Management System",
-  image: IPOA
+  image: `${WEBSITE_HOST_URL}/Images/ipoa.png`
 }
 export const metadata = {
   title: meta.title,
