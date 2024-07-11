@@ -146,7 +146,7 @@ setShowNotification(false);
               {/*<Link className="text-primary hover:text-black" href={'#'}>The Team</Link>*/}
               <Link className="text-primary hover:text-black" href={'https://infogainconsulting.com/'}>About Us</Link>
               <div id="ContactUsNav" className="relative flex flex-col group">
-                <div className="cursor-pointer text-primary hover:text-black mb-3" onClick={()=>setShowContact(true)}>Contact Us</div>
+                <div className="cursor-pointer text-primary hover:text-black" onClick={()=>setShowContact(true)}>Contact Us</div>
                 <div className="absolute right-0 z-50 mt-5 p-5 w-[600px] hidden hover:flex group-hover:flex flex-col text-primary bg-white border border-gray-300 shadow-xl rounded-lg overflow-auto max-h-[75vh]">
                     <div className="grid grid-cols-2  ">
                         <div className="flex flex-col">
@@ -251,7 +251,8 @@ setShowNotification(false);
               )}
               <Link onClick={() => setShowMobileMenu(false)} className="hover:text-black font-semibold text-primary transition-all duration-200 ease-out" href={'/casestudies'}>Case Studies</Link>
               <Link onClick={() => setShowMobileMenu(false)} className="hover:text-black font-semibold text-primary transition-all duration-200 ease-out" href={'/careers'}>Careers</Link>
-              <Link onClick={() => setShowMobileMenu(false)} className="hover:text-black font-semibold text-primary transition-all duration-200 ease-out" href={'#'}>The Team</Link>
+              {/*<Link onClick={() => setShowMobileMenu(false)} className="hover:text-black font-semibold text-primary transition-all duration-200 ease-out" href={'#'}>The Team</Link>*/}
+              <div className="cursor-pointer text-primary hover:text-black font-semibold" onClick={()=>setShowContact(true)}>Contact Us</div>
               <Link onClick={() => setShowMobileMenu(false)} className="hover:text-black font-semibold text-primary transition-all duration-200 ease-out" href={'https://infogainconsulting.com/'}>About Us</Link>
           </motion.div>
         </div>
