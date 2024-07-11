@@ -126,7 +126,7 @@ export default function Page({params}) {
         <Breadcrumb title={title} />
         <SectionHeader text={title} />
         <div className="flex flex-col lg:flex-row px-5 md:px-10 lg:px-20">
-          <SolutionsContent  sections={sections} className={'w-3/5'}/>
+          <SolutionsContent  sections={sections} className={'lg:w-3/5'}/>
           <RequestDemo />
         </div>
       </div>

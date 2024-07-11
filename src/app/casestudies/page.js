@@ -59,7 +59,7 @@ export default function CaseStudies() {
             <div className="absolute inset-0" style={{ background: 'linear-gradient(to top left, rgba(57, 75, 144, 0.15), rgba(0, 0, 0, 0))' }}></div>
             <Breadcrumb/>
             <SectionHeader text={'Info Gain Consulting Case Studies'} />
-            <div className='grid grid-cols-2 p-5 md:px-10 lg:px-20'>
+            <div className='grid grid-cols-1 lg:grid-cols-2 p-5 md:px-10 lg:px-20'>
                 <CaseStudyCard 
                     image={IPOA} 
                     title={"Case Management Case Study: Independent Policing Oversight Authority"} 
