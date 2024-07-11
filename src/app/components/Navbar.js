@@ -10,10 +10,24 @@ import SolutionsData from '../data/solutions.json'
 import { useState, useRef, useEffect } from "react"
 import Hamburger from "../assets/Hamburger"
 import Close from "../assets/Close"
+import ContactUs from "./ContactUs"
+import MessageNotification from "./MessageNotification"
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [showMobileMenu, setShowMobileMenu] = useState(false);
+  const [showContact, setShowContact] = useState(false);
+  const [showNotification, setShowNotification] = useState(false);
+
+const handleFormSubmit = () => {
+// Show the notification after form submission
+setShowContact(false);
+setShowNotification(true);
+};
+
+const handleCloseClick = () => {
+setShowNotification(false);
+}
   const router = useRouter();
   const navs = SolutionsData?.solutions;
   const mobileMenuRef = useRef(null);
@@ -98,14 +112,14 @@ export default function Navbar() {
                         variants={dropdownVariants}
                         initial="hidden"
                         animate="visible"
-                        className="absolute z-50 mt-2 w-full bg-white rounded-lg shadow-md border border-gray-300">
+                        className="absolute z-50 mt-2 w-[200px] bg-white rounded-lg shadow-md border border-gray-300">
                         {navs.map((nav, index) => (
                             <motion.div
                                 variants={navVariants}
                                 whileHover={{x:2}}
                                 key={index}
                                 onClick={() => handleSolutionClick(nav.id)}
-                                className="py-2 px-4 text-primary hover:bg-primary hover:text-white cursor-pointer"
+                                className="py-2 px-4 text-primary hover:bg-primaryopacity2  cursor-pointer"
                             >
                                 {nav.title}
                             </motion.div>
@@ -129,8 +143,49 @@ export default function Navbar() {
 
           <div className="flex items-center space-x-6 z-50">
               <Link className="text-primary hover:text-black" href={'/careers'}>Careers</Link>
-              <Link className="text-primary hover:text-black" href={'#'}>The Team</Link>
+              {/*<Link className="text-primary hover:text-black" href={'#'}>The Team</Link>*/}
               <Link className="text-primary hover:text-black" href={'https://infogainconsulting.com/'}>About Us</Link>
+              <div id="ContactUsNav" className="relative flex flex-col group">
+                <div className="cursor-pointer text-primary hover:text-black mb-3" onClick={()=>setShowContact(true)}>Contact Us</div>
+                <div className="absolute right-0 z-50 mt-5 p-5 w-[600px] hidden hover:flex group-hover:flex flex-col text-primary bg-white border border-gray-300 shadow-xl rounded-lg overflow-auto max-h-[75vh]">
+                    <div className="grid grid-cols-2  ">
+                        <div className="flex flex-col">
+                            <h3 className="uppercase font-bold">Kenya</h3>
+                            <div className="flex flex-col p-2 hover:bg-primaryopacity2">
+                                <h4 className="text-black font-semibold">Address:</h4>
+                                <Link className="hover:text-black" href="https://maps.app.goo.gl/iGArzT6vWRK86J9HA">
+                                    Parkside Villas<br/>Muthaiga North Road<br/>Nairobi, Kenya
+                                </Link>
+                            </div>
+                            <div className="flex flex-col p-2 hover:bg-primaryopacity2">
+                                <h4 className="text-black font-semibold">Contact:</h4>
+                                <Link href={'#'}>Shadrack Kioko</Link>
+                                <Link href="tel:+254727140583" className="hover:text-black">+254-727-140-583</Link>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 className="uppercase font-bold">USA</h3>
+                            <div className="flex flex-col p-2 hover:bg-primaryopacity2">
+                                <h4 className="text-black font-semibold">Address:</h4>
+                                <Link className="pt-2 hover:text-black" href="https://goo.gl/maps/GtnJWJHzQ7iSVQFW6" target="_blank" rel="noopener">
+                                    1640 Boro Pl #502<br/>Mclean, VA 22102. USA
+                                </Link>
+                            </div>
+                            <div className="flex flex-col p-2 hover:bg-primaryopacity2">
+                                <h4 className="text-black font-semibold">Contact:</h4>
+                                <Link href={'#'}>George Mwangi</Link>
+                                <Link href="tel:+1-703-755-0821" className="hover:text-black">+1-703-755-0821</Link>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="flex flex-col p-2 hover:bg-primaryopacity2">
+                        <h4 className="text-black font-semibold">Email:</h4>
+                        <Link href="mail:enquiries@infogainconsulting.com" className="hover:text-black hover:font-medium">
+                            enquiries@infogainconsulting.com
+                        </Link>
+                    </div>
+                </div>
+            </div>
           </div>
       </nav>
 
@@ -201,6 +256,8 @@ export default function Navbar() {
           </motion.div>
         </div>
       )}
+      {showContact && <ContactUs setShowContact={setShowContact} handleFormSubmit={handleFormSubmit}/>}
+      {showNotification && <MessageNotification handleCloseClick={handleCloseClick} />}
     </>
   )
 }
