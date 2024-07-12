@@ -36,8 +36,8 @@ export default function ProjectOverviewDark({className}) {
         <path d="M241.467 172.738C233.743 173.477 228.423 183.916 229.585 196.058C229.983 200.914 231.538 205.605 234.12 209.738L235.609 223.48L235.381 223.548L231.639 288.706C230.769 303.856 236.766 318.743 248.32 328.581C255.194 334.433 262.526 337.396 267.241 330.002C275.065 317.732 264.931 267.155 258.276 238.4L255.695 207.672C257.448 203.124 258.086 198.222 257.555 193.376C256.395 181.238 249.192 171.998 241.467 172.738Z" fill="#9F616A"/>
         </g>
         <defs>
-        <filter id="filter0_d_1_105" x="0" y="0" width="649.513" height="634.392" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-        <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+        <filter id="filter0_d_1_105" x="0" y="0" width="649.513" height="634.392" filterUnits="userSpaceOnUse" colorInterpolationFilters="sRGB">
+        <feFlood floodOpacity="0" result="BackgroundImageFix"/>
         <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
         <feOffset dy="4"/>
         <feGaussianBlur stdDeviation="2"/>

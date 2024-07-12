@@ -67,7 +67,7 @@ export default function ContactSection() {
 
         </motion.div>
         {showContact && <ContactUs setShowContact={setShowContact} handleFormSubmit={handleFormSubmit}/>}
-        {showNotification && <MessageNotificationS handleCloseClick={handleCloseClick} />}
+        {showNotification && <MessageNotification handleCloseClick={handleCloseClick} />}
     </div>
   )
 }
