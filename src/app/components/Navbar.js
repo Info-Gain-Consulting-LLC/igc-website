@@ -153,34 +153,34 @@ setShowNotification(false);
                             <h3 className="uppercase font-bold">Kenya</h3>
                             <div className="flex flex-col p-2 hover:bg-primaryopacity2">
                                 <h4 className="text-black font-semibold">Address:</h4>
-                                <Link className="hover:text-black" href="https://maps.app.goo.gl/iGArzT6vWRK86J9HA">
+                                <Link className="hover:text-black hover:font-medium" href="https://maps.app.goo.gl/iGArzT6vWRK86J9HA">
                                     Parkside Villas<br/>Muthaiga North Road<br/>Nairobi, Kenya
                                 </Link>
                             </div>
                             <div className="flex flex-col p-2 hover:bg-primaryopacity2">
                                 <h4 className="text-black font-semibold">Contact:</h4>
-                                <Link className="hover:text-black" href={'https://www.linkedin.com/in/skioko/'}>Shadrack Kioko</Link>
-                                <Link href="tel:+254727140583" className="hover:text-black">+254-727-140-583</Link>
+                                <Link className="hover:text-black hover:font-medium" href={'https://www.linkedin.com/in/skioko/'}>Shadrack Kioko</Link>
+                                <Link className="hover:text-black hover:font-medium" href="tel:+254727140583">+254-727-140-583</Link>
                             </div>
                         </div>
                         <div>
                             <h3 className="uppercase font-bold">USA</h3>
                             <div className="flex flex-col p-2 hover:bg-primaryopacity2">
                                 <h4 className="text-black font-semibold">Address:</h4>
-                                <Link className="pt-2 hover:text-black" href="https://goo.gl/maps/GtnJWJHzQ7iSVQFW6" target="_blank" rel="noopener">
+                                <Link className="pt-2 hover:text-black hover:font-medium" href="https://goo.gl/maps/GtnJWJHzQ7iSVQFW6" target="_blank" rel="noopener">
                                     1640 Boro Pl #502<br/>Mclean, VA 22102. USA
                                 </Link>
                             </div>
                             <div className="flex flex-col p-2 hover:bg-primaryopacity2">
                                 <h4 className="text-black font-semibold">Contact:</h4>
-                                <Link className="hover:text-black" href={'https://www.linkedin.com/in/georgeigc/'}>George Mwangi</Link>
-                                <Link href="tel:+1-703-755-0821" className="hover:text-black">+1-703-755-0821</Link>
+                                <Link className="hover:text-black hover:font-medium" href={'https://www.linkedin.com/in/georgeigc/'}>George Mwangi</Link>
+                                <Link className="hover:text-black hover:font-medium" href="tel:+1-703-755-0821" >+1-703-755-0821</Link>
                             </div>
                         </div>
                     </div>
                     <div className="flex flex-col p-2 hover:bg-primaryopacity2">
                         <h4 className="text-black font-semibold">Email:</h4>
-                        <Link href="mail:enquiries@infogainconsulting.com" className="hover:text-black hover:font-medium">
+                        <Link href="mailto:enquiries@infogainconsulting.com" className="hover:text-black hover:font-medium">
                             enquiries@infogainconsulting.com
                         </Link>
                     </div>
