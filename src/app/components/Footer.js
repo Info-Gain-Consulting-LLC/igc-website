@@ -34,7 +34,7 @@ export default function Footer() {
                 <h3 className="p-2 font-bold text-lg uppercase text-black">Address</h3>
                 <Link className="text-center hover:text-black" href="https://maps.app.goo.gl/iGArzT6vWRK86J9HA">Parkside Villas<br/>Muthaiga North Road<br/>Nairobi, Kenya</Link>
                 <p>Contact: <Link href="tel:+254727140583" className=" hover:text-black hover:border-b-2 hover:border-b-white">+254-727-140-583</Link></p>
-                <Link href="mail:enquiries@infogainconsulting.com" className=" hover:text-black hover:font-medium ">enquiries@infogainconsulting.com</Link>
+                <Link href="mailto:enquiries@infogainconsulting.com" className=" hover:text-black hover:font-medium ">enquiries@infogainconsulting.com</Link>
                 <Link className="pt-2 text-center hover:text-black " href="https://goo.gl/maps/GtnJWJHzQ7iSVQFW6" target="_blank" rel="noopener">1640 Boro Pl #502<br/>Mclean, VA 22102. USA</Link>
                 <p>Contact: <Link href="tel:+1-703-755-0821 " className=" hover:text-black hover:border-b-2 hover:border-b-white">+1-703-755-0821 </Link></p>
             </div>
