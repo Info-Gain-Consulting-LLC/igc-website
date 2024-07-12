@@ -13,10 +13,10 @@ export default function ChallengesEncounteredSection() {
             opacity: 1,
             y:0,
             transition: {
+                duration:1.5,
+                delay: 0.2,
                 when: 'beforeChildren',
                 staggerChildren:0.2,
-                duration: 1.5, 
-                delay: 0.2
             }
         }
     }
@@ -26,7 +26,7 @@ export default function ChallengesEncounteredSection() {
         <motion.div 
             variants={sectionVariants}
             initial="hidden"
-            animate="visible"
+            whileInView="visible"
             className='grid md:grid-cols-2 gap-5 font-medium'>
             <div className='bg-primary hover:bg-black rounded-2xl shadow-lg text-white text-center p-5 md:px-10 xl:p-20'>
                 Undefined business processes

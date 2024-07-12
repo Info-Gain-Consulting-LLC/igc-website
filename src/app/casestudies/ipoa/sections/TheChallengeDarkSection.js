@@ -3,6 +3,7 @@ import Image from 'next/image'
 import React from 'react'
 import { motion } from "framer-motion"
 import TheChallengeDark from '../../../../../public/Images/thechallengedark.svg'
+import Link from 'next/link'
 
 export default function TheChallengeDarkSection() {
     const sectionVariants = {
@@ -14,6 +15,8 @@ export default function TheChallengeDarkSection() {
             opacity: 1,
             y:0,
             transition: {
+                duration:1.5,
+                delay: 0.2,
                 when: 'beforeChildren',
                 staggerChildren:0.2,
             }
@@ -35,7 +38,7 @@ export default function TheChallengeDarkSection() {
         <motion.div
             variants={sectionVariants}
             initial="hidden"
-            animate="visible" 
+            whileInView="visible" 
             className='flex flex-col md:w-1/2 gap-5'>
             <p>However, the organization&apos;s manual case management system posed significant challenges, impeding its ability to effectively carry out its mandate.</p>
             <p>Faced with issues such as :</p>
@@ -45,7 +48,7 @@ export default function TheChallengeDarkSection() {
                 <li>Inefficient communication channels</li>
             </ul>
             <p>IPOA needed a comprehensive digital solution to enhance its operational efficiency and transparency.</p>
-            <p>This case study explores how Info Gain partnered with IPOA to transform its case management system, leading to <span>remarkable improvements</span> in service delivery and oversight capabilities.</p>
+            <p>This case study explores how <Link className='hover:text-black hover:font-medium' href={'https://infogainconsulting.com/'}>Info Gain</Link> partnered with <Link className='hover:text-black hover:font-medium' href={'https://www.ipoa.go.ke/'}>IPOA</Link> to transform its case management system, leading to <span>remarkable improvements</span> in service delivery and oversight capabilities.</p>
         </ motion.div>
     </div>
   )

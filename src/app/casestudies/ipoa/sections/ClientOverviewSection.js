@@ -2,7 +2,8 @@
 import ClientOverview from '@/app/assets/IPOA/ClientOverview'
 import SectionHeader from '@/app/components/SectionHeader'
 import React from 'react'
-import { motion } from "framer-motion"
+import { delay, motion } from "framer-motion"
+import Link from 'next/link'
 
 export default function ClientOverviewSection() {
     const sectionVariants = {
@@ -14,6 +15,8 @@ export default function ClientOverviewSection() {
             opacity: 1,
             y:0,
             transition: {
+                duration:1.5,
+                delay: 0.2,
                 when: 'beforeChildren',
                 staggerChildren:0.2,
             }
@@ -28,15 +31,15 @@ export default function ClientOverviewSection() {
         <motion.div 
             variants={sectionVariants}
             initial="hidden"
-            animate="visible"
+            whileInView="visible"
             className='flex flex-col md:w-1/2 gap-5 p-10'
         >
-            <p><span className='font-bold'>Client: </span>Independent Policing Oversight Authority (IPOA)</p>
+            <p><span className='font-bold'>Client: </span><Link className='hover:font-medium hover:text-black' href={'https://www.ipoa.go.ke/'}>Independent Policing Oversight Authority (IPOA)</Link></p>
             <p><span className='font-bold'>Mandate: </span>Oversight in police work and activities</p>
-            <p><span className='font-bold'>Contracting Agency: </span>US State Department, Bureau of International Narcotics and Law Enforcement Affairs (INL)</p>
+            <p><span className='font-bold'>Contracting Agency: </span><Link className='hover:font-medium hover:text-black' href={'https://www.state.gov/bureaus-offices/under-secretary-for-civilian-security-democracy-and-human-rights/bureau-of-international-narcotics-and-law-enforcement-affairs/'}>US State Department, Bureau of International Narcotics and Law Enforcement Affairs (INL)</Link></p>
             <span className='font-bold'>Services: </span>
             <ul className='list-disc list-inside'>
-                <li>Case Management System</li>
+                <li><Link className='hover:font-medium hover:text-black' href={'/solutions/1'}>Case Management System</Link></li>
                 <li>Enterprise Resource Planning System (ERP)</li>
                 <li>Customer Relationship Management System (CRM)</li>
                 <li>Business Intelligence (BI)</li>

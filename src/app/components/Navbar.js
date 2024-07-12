@@ -159,7 +159,7 @@ setShowNotification(false);
                             </div>
                             <div className="flex flex-col p-2 hover:bg-primaryopacity2">
                                 <h4 className="text-black font-semibold">Contact:</h4>
-                                <Link href={'#'}>Shadrack Kioko</Link>
+                                <Link className="hover:text-black" href={'https://www.linkedin.com/in/skioko/'}>Shadrack Kioko</Link>
                                 <Link href="tel:+254727140583" className="hover:text-black">+254-727-140-583</Link>
                             </div>
                         </div>
@@ -173,7 +173,7 @@ setShowNotification(false);
                             </div>
                             <div className="flex flex-col p-2 hover:bg-primaryopacity2">
                                 <h4 className="text-black font-semibold">Contact:</h4>
-                                <Link href={'#'}>George Mwangi</Link>
+                                <Link className="hover:text-black" href={'https://www.linkedin.com/in/georgeigc/'}>George Mwangi</Link>
                                 <Link href="tel:+1-703-755-0821" className="hover:text-black">+1-703-755-0821</Link>
                             </div>
                         </div>

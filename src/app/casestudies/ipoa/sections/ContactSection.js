@@ -16,6 +16,8 @@ export default function ContactSection() {
             opacity: 1,
             y:0,
             transition: {
+                duration:1.5,
+                delay: 0.2,
                 when: 'beforeChildren',
                 staggerChildren:0.2,
             }
@@ -37,7 +39,7 @@ export default function ContactSection() {
         <motion.div
             variants={sectionVariants}
             initial="hidden"
-            animate="visible" 
+            whileInView="visible" 
             className='flex flex-col justify-center md:w-1/2 gap-10'>
             <p>To receive a free white paper on Case Management Systems and learn how Info Gain can help transform your organization&apos;s operations, click on the link below <a className='text-primary font-semibold hover:text-black' href="#">Case Management System White Paper</a> or contact us at <span className='text-primary font-semibold hover:text-black'>enquiries@infogainconsulting.com</span></p>
             <p>Transform your case management process today with Info Gain Consulting</p>

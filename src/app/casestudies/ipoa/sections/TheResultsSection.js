@@ -15,6 +15,8 @@ export default function TheResultsSection() {
             opacity: 1,
             y:0,
             transition: {
+                duration:1.5,
+                delay: 0.2,
                 when: 'beforeChildren',
                 staggerChildren:0.2,
             }
@@ -35,7 +37,7 @@ export default function TheResultsSection() {
         <motion.div 
             variants={sectionVariants}
             initial="hidden"
-            animate="visible" 
+            whileInView="visible" 
             className='flex flex-col justify-center gap-10'>
             <div>
                 <h3 className='text-primary font-semibold'>Efficiency Gains:</h3>

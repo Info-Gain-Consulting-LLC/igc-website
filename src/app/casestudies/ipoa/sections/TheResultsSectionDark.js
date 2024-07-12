@@ -14,6 +14,8 @@ export default function TheResultsSectionDark() {
             opacity: 1,
             y:0,
             transition: {
+                duration:1.5,
+                delay: 0.2,
                 when: 'beforeChildren',
                 staggerChildren:0.2,
             }
@@ -33,7 +35,7 @@ export default function TheResultsSectionDark() {
         <motion.div
             variants={sectionVariants}
             initial="hidden"
-            animate="visible" 
+            whileInView="visible" 
             className='flex flex-col justify-center md:w-1/2 gap-10'>
             <div>
                 <h3 className='font-semibold'>Data Security: </h3>

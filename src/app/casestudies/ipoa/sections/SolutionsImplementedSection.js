@@ -13,6 +13,8 @@ export default function SolutionsImplementedSection() {
             opacity: 1,
             y:0,
             transition: {
+                duration:1.5,
+                delay: 0.2,
                 when: 'beforeChildren',
                 staggerChildren:0.2,
             }
@@ -24,7 +26,7 @@ export default function SolutionsImplementedSection() {
         <motion.div
             variants={sectionVariants}
             initial="hidden"
-            animate="visible" 
+            whileInView="visible" 
             className='grid md:grid-cols-2 gap-5 font-medium'>
             <div className='flex flex-col bg-white hover:bg-black hover:text-white rounded-2xl shadow-lg text-primary text-center p-5 md:px-10 xl:p-20'>
                 <h3 className='text-lg font-semibold'>Digital Platform Integration:</h3>
