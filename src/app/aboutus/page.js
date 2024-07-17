@@ -3,6 +3,13 @@ import Team from '../../../public/Images/team2.jpg'
 import Image from 'next/image'
 import Breadcrumb from '../components/Breadcrumb'
 import SectionHeader from '../components/SectionHeader'
+import TeamCard from '../components/TeamCard'
+import Shadrack from '../../../public/Images/shadrack.jpeg'
+import Noel from '../../../public/Images/noel.jpeg'
+import Flocy from '../../../public/Images/flocy.jpeg'
+import Winnie from '../../../public/Images/winnie.jpeg'
+import JamesK from '../../../public/Images/jamesk.jpeg'
+import JamesM from '../../../public/Images/jamesm.jpeg'
 
 export default function AboutUs() {
   return (
@@ -23,7 +30,13 @@ export default function AboutUs() {
         <div className="absolute inset-0" style={{ background: 'linear-gradient(to top left, rgba(57, 75, 144, 0.15), rgba(0, 0, 0, 0))' }}></div>
         <Breadcrumb/>
         <SectionHeader text={'Who we are'} />
-        <div className='flex flex-col p-5  md:px-10 lg:px-20'>
+        <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 p-5  md:px-10 lg:px-20'>
+          <TeamCard Image={Shadrack} name={'Shadrack Kioko'} jobTitle={'Country Manager'}/>
+          <TeamCard Image={JamesK} name={'James Kuria'} jobTitle={'Project Coordinator'}/>
+          <TeamCard Image={Noel} name={'Noel Kipyegon'} jobTitle={'Functional and Technical Consultant'}/>
+          <TeamCard Image={Winnie} name={'Winnie Kinuthia'} jobTitle={'Technical Consultant'}/>
+          <TeamCard Image={Flocy} name={'Flocy Misik'} jobTitle={'Technical Consultant'}/>
+          <TeamCard Image={JamesM} name={'James Mbugua'} jobTitle={'Software Developer and Designer'}/>
         </div>
       </div>
     </main>

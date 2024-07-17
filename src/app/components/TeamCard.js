@@ -3,7 +3,7 @@ import React from 'react'
 
 export default function TeamCard({image, name, jobTitle}) {
   return (
-    <div className='flex flex-col justify-center'>
+    <div className='flex flex-col justify-center text-center lg:h-[500px] z-50 shadow-xl'>
         <Image 
             src={image}
             alt="Team Member Photo"
