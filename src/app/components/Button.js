@@ -20,7 +20,7 @@ export default function Button({
       break;
 
     case "SECONDARY":
-      _className = `bg-white rounded-full py-2 text-sm md:text-lg cursor-pointer border hover:text-light transition-all ease-in-out outline-none ${className} flex gap-2 items-center justify-center ${
+      _className = `bg-white rounded-full py-2 text-sm md:text-lg cursor-pointer border font-semibold hover:text-light transition-all ease-in-out outline-none ${className} flex gap-2 items-center justify-center ${
         disabled
           ? " cursor-not-allowed opacity-50"
           : " hover:shadow hover:text-light"
