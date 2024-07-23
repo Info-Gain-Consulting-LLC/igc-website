@@ -2,6 +2,7 @@ import React from 'react'
 import HeaderSection from './sections/HeaderSection'
 import ScreenshotSection from './sections/ScreenshotSection'
 import { WEBSITE_HOST_URL } from '@/app/lib/constants';
+import FeaturesSection from './sections/FeaturesSection';
 
 const meta ={
     title: "Info Gain Consulting Case Management Solution",
@@ -41,6 +42,7 @@ export default function CaseManagementSolution() {
     <main className='flex flex-col'>
         <HeaderSection />
         <ScreenshotSection />
+        <FeaturesSection />
     </main>
   )
 }
