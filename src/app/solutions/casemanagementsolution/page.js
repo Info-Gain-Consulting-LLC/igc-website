@@ -3,6 +3,7 @@ import HeaderSection from './sections/HeaderSection'
 import ScreenshotSection from './sections/ScreenshotSection'
 import { WEBSITE_HOST_URL } from '@/app/lib/constants';
 import FeaturesSection from './sections/FeaturesSection';
+import CallToAction from '@/app/components/CallToAction';
 
 const meta ={
     title: "Info Gain Consulting Case Management Solution",
@@ -43,6 +44,7 @@ export default function CaseManagementSolution() {
         <HeaderSection />
         <ScreenshotSection />
         <FeaturesSection />
+        <CallToAction className={'bg-primary'} text={'Explore Our Case Management Solution on Microsoft Marketplace'} button={'Microsoft Marketplace'} link={'https://appsource.microsoft.com/en-us/product/dynamics-365/infogainconsulting1579888783808.case_management_gov'}/>
     </main>
   )
 }
