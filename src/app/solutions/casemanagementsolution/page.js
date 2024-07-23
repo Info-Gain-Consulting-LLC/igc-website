@@ -1,11 +1,46 @@
-import Button from '@/app/components/Button'
 import React from 'react'
 import HeaderSection from './sections/HeaderSection'
+import ScreenshotSection from './sections/ScreenshotSection'
+import { WEBSITE_HOST_URL } from '@/app/lib/constants';
+
+const meta ={
+    title: "Info Gain Consulting Case Management Solution",
+    description: "Welcome to our comprehensive Case Management Solution, designed to streamline the handling of cases within your organization or institution.",
+    image: `${WEBSITE_HOST_URL}/cmslogo.svg`
+  }
+  export const metadata = {
+    title: meta.title,
+    description: meta.description,
+    openGraph: {
+      title: meta.title,
+      description: meta.description,
+      type: 'website',
+      locale: 'en_US',
+      url: `${WEBSITE_HOST_URL}/solutions/casemanagementsolution`,
+      site_name: meta.title,
+      images: [
+        {
+          url: meta.image,
+        }
+      ]
+    },
+    twitter: {
+      title: meta.title,
+      description: meta.description,
+      images: meta.image,
+      card: 'summary_large_image',
+    },
+    alternatives: {
+      canonical: WEBSITE_HOST_URL
+    }
+    
+  };
 
 export default function CaseManagementSolution() {
   return (
     <main className='flex flex-col'>
         <HeaderSection />
+        <ScreenshotSection />
     </main>
   )
 }

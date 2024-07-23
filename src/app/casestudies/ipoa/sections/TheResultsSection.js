@@ -30,7 +30,7 @@ export default function TheResultsSection() {
                 src={CMSCaseIntake}
                 height={400}
                 width={700}
-                alt="Solution Page Svg"
+                alt="CMS Case Intake Screenshot"
                 quality={100}
             />
         </div>
