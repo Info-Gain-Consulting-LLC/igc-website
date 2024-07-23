@@ -11,8 +11,8 @@ export default function SectionHeader({text, className}) {
       transition={{ duration: 1.5, delay: 0.2 }}
       >
     <h3 className={`p-5 uppercase font-bold text-2xl lg:text-4xl text-primary relative flex items-center z-10 ${className}`}>
-      <span className="pr-2 absolute h-1 lg:h-[5px] bg-black left-0" style={{ width: "80px" }}></span>
-      <span className="pl-20">{text}</span>
+      <span className="pr-2 absolute h-1 lg:h-[5px] w-10 lg:w-20 bg-black left-0"></span>
+      <span className="pl-5 md:pl-10 lg:pl-20">{text}</span>
     </h3>
     </motion.div>
   )

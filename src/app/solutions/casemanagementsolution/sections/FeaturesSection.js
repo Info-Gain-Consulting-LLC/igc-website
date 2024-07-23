@@ -55,13 +55,13 @@ export default function FeaturesSection() {
   }
   
   return (
-    <div className='flex flex-col'>
+    <div className='flex flex-col text-center md:text-left'>
       <SectionHeader text={'Key features and benefits'}/>
       <motion.div
         variants={sectionVariants}
         initial="hidden"
         whileInView="visible"  
-        className='grid grid-cols-1 md:grid-cols-2 items-center justify-center p-10'>
+        className='grid grid-cols-1 md:grid-cols-2 items-center justify-center p-10 md:gap-2'>
         {featuresData.map((feature, index) => (
           <FeatureItem 
             key={index}

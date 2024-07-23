@@ -28,23 +28,29 @@ export default function ScreenshotSection() {
         <h4 className='text-xl'>Are you looking for a way to improve your case management processes and outcomes? Do you want to reduce the time and effort spent on handling cases from various sources and scenarios?</h4>
         <h4 className='text-xl'>Take a look at our <span className='font-bold'>Case Management Software</span></h4>
       </div>
-      <div className='flex justify-center gap-12 py-10'>
-        <Image
-            className='rounded-xl shadow-2xl'
-            src={CMSDashboard}
-            height={400}
-            width={600}
-            alt="CMS Dashboard Screenshot"
-            quality={100}
-        />
-        <Image
-            className='rounded-xl shadow-2xl'
-            src={CMSCaseIntake}
-            height={400}
-            width={600}
-            alt="CMS Case Intake Screenshot"
-            quality={100}
-        />
+      <div className='flex flex-col md:flex-row justify-center gap-12 py-10'>
+        <div className='flex flex-col text-center gap-2'>
+          <h4 className='font-medium text-primary'>CMS Dashboard</h4>
+          <Image
+              className='rounded-xl shadow-2xl'
+              src={CMSDashboard}
+              height={400}
+              width={600}
+              alt="CMS Dashboard Screenshot"
+              quality={100}
+          />
+        </div>
+        <div className='flex flex-col text-center gap-2'>
+          <h4 className='font-medium text-primary'>CMS Case Intake</h4>
+          <Image
+              className='rounded-xl shadow-2xl'
+              src={CMSCaseIntake}
+              height={400}
+              width={600}
+              alt="CMS Case Intake Screenshot"
+              quality={100}
+          />
+        </div>
       </div>
       <motion.div
         variants={sectionVariants}

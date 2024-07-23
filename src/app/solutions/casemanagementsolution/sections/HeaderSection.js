@@ -33,7 +33,7 @@ export default function HeaderSection() {
             }
         }
   return (
-    <div className='flex flex-col md:flex-row bg-primary text-white py-16 px-10 lg:px-20 gap-10'>
+    <div className='flex flex-col md:flex-row bg-primary text-white text-center md:text-left py-16 px-10 lg:px-20 gap-10'>
         <motion.div
             variants={sectionVariants}
             initial="hidden"
@@ -42,7 +42,7 @@ export default function HeaderSection() {
         >
             <SectionHeader text={'Case Management Solution'} className={'text-white'}/>
             <h4 className='text-xl font-semibold'>Welcome to our comprehensive Case Management Solution, designed to streamline the handling of cases within your organization or institution.</h4>
-            <Button type='SECONDARY' className={'text-black w-1/5 hover:bg-primary hover:text-white hover:border-2 hover:border-white'} name={'Request a Demo'} onClick={()=>setShowContact(true)}/>
+            <Button type='SECONDARY' className={'text-black lg:w-1/3 xl:w-1/5 hover:bg-primary hover:text-white hover:border-2 hover:border-white'} name={'Request a Demo'} onClick={()=>setShowContact(true)}/>
         </motion.div>
         {showContact && <ContactUs setShowContact={setShowContact} handleFormSubmit={handleFormSubmit}/>}
         {showNotification && <MessageNotification handleCloseClick={handleCloseClick} />}
