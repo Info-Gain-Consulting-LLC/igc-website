@@ -61,7 +61,7 @@ export default function FeaturesSection() {
         variants={sectionVariants}
         initial="hidden"
         whileInView="visible"  
-        className='grid grid-cols-1 md:grid-cols-2 items-center justify-center p-10 md:gap-2'>
+        className='grid grid-cols-1 md:grid-cols-2 items-center justify-center p-10 lg:px-20 md:gap-2'>
         {featuresData.map((feature, index) => (
           <FeatureItem 
             key={index}
