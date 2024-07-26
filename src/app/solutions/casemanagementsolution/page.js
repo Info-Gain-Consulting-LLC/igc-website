@@ -5,6 +5,7 @@ import { WEBSITE_HOST_URL } from '@/app/lib/constants';
 import FeaturesSection from './sections/FeaturesSection';
 import CallToAction from '@/app/components/CallToAction';
 import ClientSection from './sections/ClientSection';
+import HowItWorksSection from './sections/HowItWorksSection';
 
 const meta ={
     title: "Info Gain Consulting Case Management Solution",
@@ -52,6 +53,7 @@ export default function CaseManagementSolution() {
           link={'https://appsource.microsoft.com/en-us/product/dynamics-365/infogainconsulting1579888783808.case_management_gov'}
           />
         <ClientSection />
+        <HowItWorksSection />
     </main>
   )
 }

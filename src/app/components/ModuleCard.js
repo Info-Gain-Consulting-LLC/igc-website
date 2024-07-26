@@ -10,10 +10,10 @@ export default function ModuleCard({ id, title, Component, content }) {
             <motion.div 
                 layoutId={id} 
                 onClick={() => setSelectedId(id)}
-                className='flex flex-col rounded-xl shadow-lg bg-white hover:bg-primary group cursor-pointer p-4'
+                className='flex flex-col justify-center items-center text-center rounded-xl shadow-lg bg-white hover:bg-primary group cursor-pointer p-4'
             >
                 {Component && <Component className={'h-12 w-12 stroke-primary group-hover:stroke-white'} />}
-                <motion.h2 className='text-xl font-bold text-primary group-hover:text-white mt-4'>{title}</motion.h2>
+                <motion.h2 className='text-xl font-semibold text-primary group-hover:text-white mt-4'>{title}</motion.h2>
             </motion.div>
             <AnimatePresence>
                 {selectedId && (
@@ -29,13 +29,13 @@ export default function ModuleCard({ id, title, Component, content }) {
                                 </div>
                                 <motion.button 
                                     onClick={() => setSelectedId(null)} 
-                                    className='absolute top-4 right-4 bg-primary text-white p-2 rounded-full'
+                                    className='absolute top-4 right-4 bg-primary hover:bg-black text-white px-2 rounded-full'
                                 >
                                     &times;
                                 </motion.button>
                             </div>
                             <div 
-                                className='text-primary'
+                                className='text-primary font-medium'
                                 dangerouslySetInnerHTML={{ __html: content }} 
                             />
                         </motion.div>
