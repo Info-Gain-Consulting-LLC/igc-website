@@ -1,31 +1,47 @@
 "use client"
-import React from 'react'
+import React, { useState } from 'react'
 import { motion, AnimatePresence } from "framer-motion"
 
-export default function ModuleCard({id, title, Component,content}) {
+export default function ModuleCard({ id, title, Component, content }) {
     const [selectedId, setSelectedId] = useState(null)
-  return (
-    <>
-        <motion.div 
-            layoutId={id} 
-            onClick={() => setSelectedId(id)}
-            className='flex flex-col rounded-xl shadow-lg bg-white hover:bg-primary group'
+
+    return (
+        <>
+            <motion.div 
+                layoutId={id} 
+                onClick={() => setSelectedId(id)}
+                className='flex flex-col rounded-xl shadow-lg bg-white hover:bg-primary group cursor-pointer p-4'
             >
-            {Component && <Component className={'h-12 w-12 stroke-primary group-hover:stroke-white'}/>}
-            <motion.h2 className='text-xl font-bold text-primary group-hover:text-white'>{title}</motion.h2>
-        </motion.div>
-        <AnimatePresence>
-            {selectedId && (
-                <motion.div layoutId={selectedId} className='flex flex-col rounded-xl shadow-lg bg-white hover:bg-primary group'>
-                <div className='flex gap-10 text-xl font-bold text-primary'>
-                    {Component && <Component className={'h-12 w-12 stroke-primary group-hover:stroke-white'}/>}
-                    <motion.h2 className=''>{title}</motion.h2>
-                </div>
-                <motion.button onClick={() => setSelectedId(null)} />
-                <p>{content}</p>
-                </motion.div>
-            )}
-        </AnimatePresence>
-    </>
-  )
+                {Component && <Component className={'h-12 w-12 stroke-primary group-hover:stroke-white'} />}
+                <motion.h2 className='text-xl font-bold text-primary group-hover:text-white mt-4'>{title}</motion.h2>
+            </motion.div>
+            <AnimatePresence>
+                {selectedId && (
+                    <motion.div 
+                        layoutId={selectedId} 
+                        className='fixed inset-0 z-50 flex items-center justify-center p-4 bg-black bg-opacity-50'
+                    >
+                        <motion.div className='bg-white rounded-xl shadow-lg p-8 relative max-w-3xl w-full'>
+                            <div className='flex justify-between items-center mb-4'>
+                                <div className='flex gap-4 items-center'>
+                                    {Component && <Component className={'h-12 w-12 stroke-primary'} />}
+                                    <motion.h2 className='text-xl font-bold'>{title}</motion.h2>
+                                </div>
+                                <motion.button 
+                                    onClick={() => setSelectedId(null)} 
+                                    className='absolute top-4 right-4 bg-primary text-white p-2 rounded-full'
+                                >
+                                    &times;
+                                </motion.button>
+                            </div>
+                            <div 
+                                className='text-primary'
+                                dangerouslySetInnerHTML={{ __html: content }} 
+                            />
+                        </motion.div>
+                    </motion.div>
+                )}
+            </AnimatePresence>
+        </>
+    )
 }
