@@ -19,9 +19,9 @@ export default function ModuleCard({ id, title, Component, content }) {
                 {selectedId && (
                     <motion.div 
                         layoutId={selectedId} 
-                        className='fixed inset-0 z-50 flex items-center justify-center p-4 bg-black bg-opacity-50'
+                        className='fixed inset-0 max-h-screen z-50 flex items-center justify-center p-4 bg-black bg-opacity-5'
                     >
-                        <motion.div className='bg-white rounded-xl shadow-lg p-8 relative max-w-3xl w-full'>
+                        <motion.div className='bg-white rounded-xl shadow-lg p-8 relative max-w-3xl w-full max-h-[900px] overflow-auto'>
                             <div className='flex justify-between items-center mb-4'>
                                 <div className='flex gap-4 items-center'>
                                     {Component && <Component className={'h-12 w-12 stroke-primary'} />}
@@ -35,7 +35,7 @@ export default function ModuleCard({ id, title, Component, content }) {
                                 </motion.button>
                             </div>
                             <div 
-                                className='text-primary font-medium'
+                                className='text-primary font-medium list-disc'
                                 dangerouslySetInnerHTML={{ __html: content }} 
                             />
                         </motion.div>

@@ -14,6 +14,7 @@ import Ussd from '@/app/assets/Ussd'
 import ModuleCard from '@/app/components/ModuleCard'
 import SectionHeader from '@/app/components/SectionHeader'
 import React from 'react'
+import { motion } from "framer-motion"
 
 const moduleContent = [
     {
@@ -266,30 +267,48 @@ export default function HowItWorksSection() {
             <h2 className='text-xl font-bold p-2'>Complaint Capture Process:</h2>
             <p className='font-medium p-2'>Cases can be lodged in the IGC Case Management System via</p>
             <div className=' flex gap-10 justify-center items-center font-medium p-2'>
-                <div className='flex gap-2'>
+                <motion.div
+                    whileHover={{y:-5, originX: 0,}}
+                    transition={{type: 'spring', stiffness: 300}} 
+                    className='flex gap-2 cursor-pointer'>
                     <Computer className={'h-6 w-6 stroke-primary'}/>
                     <span>Web Portal</span>
-                </div>
-                <div className='flex gap-2'>
+                </motion.div>
+                <motion.div
+                    whileHover={{y:-5, originX: 0,}}
+                    transition={{type: 'spring', stiffness: 300}} 
+                    className='flex gap-2 cursor-pointer'>
                     <Mobile className={'h-6 w-6 stroke-primary'}/>
                     <span>Mobile App</span>
-                </div>
-                <div className='flex gap-2'>
+                </motion.div>
+                <motion.div
+                    whileHover={{y:-5, originX: 0,}}
+                    transition={{type: 'spring', stiffness: 300}} 
+                    className='flex gap-2 cursor-pointer'>
                     <Email className={'h-6 w-6 stroke-primary'}/>
                     <span>Email</span>
-                </div>
-                <div className='flex gap-2'>
+                </motion.div>
+                <motion.div
+                    whileHover={{y:-5, originX: 0,}}
+                    transition={{type: 'spring', stiffness: 300}} 
+                    className='flex gap-2 cursor-pointer'>
                     <Phone className={'h-6 w-6 stroke-primary'}/>
                     <span>Phone Call</span>
-                </div>
-                <div className='flex gap-2'>
+                </motion.div>
+                <motion.div
+                    whileHover={{y:-5, originX: 0,}}
+                    transition={{type: 'spring', stiffness: 300}} 
+                    className='flex gap-2 cursor-pointer'>
                     <Message className={'h-6 w-6 stroke-primary'}/>
                     <span>SMS</span>
-                </div>
-                <div className='flex gap-2'>
+                </motion.div>
+                <motion.div
+                    whileHover={{y:-5, originX: 0,}}
+                    transition={{type: 'spring', stiffness: 300}} 
+                    className='flex gap-2 cursor-pointer'>
                     <Ussd className={'h-6 w-6 stroke-primary'}/>
                     <span>USSD</span>
-                </div>
+                </motion.div>
             </div>
         </div>
         <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 xl:gap-20 py-10 px-10 lg:px-20'>

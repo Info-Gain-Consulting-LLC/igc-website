@@ -6,7 +6,16 @@ import ContactUs from './ContactUs';
 import MessageNotification from './MessageNotification';
 import Link from 'next/link';
 
-export default function CallToAction({ className, text, button, link}) {
+export default function CallToAction({ className, text, button,isLink , link}) {
+    const [showContact, setShowContact] = useState(false);
+    const [showNotification, setShowNotification] = useState(false);
+
+    const handleFormSubmit = () => {
+      // Show the notification after form submission
+      setShowContact(false);
+      setShowNotification(true);
+      };
+      
     const sectionVariants = {
         hidden:{
             opacity: 0,
@@ -29,8 +38,14 @@ export default function CallToAction({ className, text, button, link}) {
         initial="hidden"
         whileInView="visible"
         className={`flex flex-col md:flex-row gap-5 md:gap-20 items-center justify-center p-5 ${className}`}>
-      <p className="text-white text-lg md:text-xl lg:text-2xl font-bold text-center">{text}</p>
-      <Link href={link} className='rounded-full py-2 px-10 bg-white text-primary hover:bg-black font-semibold hover:text-white transition duration-300 ease-in-out'>{button}</Link>
+      <p className="text-white text-lg md:text-xl  font-semibold text-center">{text}</p>
+      {isLink ? 
+        <Link href={link} className='rounded-full py-2 px-10 bg-white text-primary hover:bg-black font-semibold hover:text-white transition duration-300 ease-in-out'>{button}</Link>
+        :
+        <Button type='SECONDARY' className={'text-black lg:w-1/3 xl:w-1/4 hover:bg-primary hover:text-white hover:border-2 hover:border-white'} name={button} onClick={()=>setShowContact(true)}/>
+      }
+      {showContact && <ContactUs setShowContact={setShowContact} handleFormSubmit={handleFormSubmit}/>}
+      {showNotification && <MessageNotification handleCloseClick={handleCloseClick} />}
     </motion.div>
   );
 }

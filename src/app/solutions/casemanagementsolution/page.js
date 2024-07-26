@@ -48,12 +48,19 @@ export default function CaseManagementSolution() {
         <FeaturesSection />
         <CallToAction 
           className={'bg-primary py-16 px-10 lg:px-20 mx-10 lg:mx-20'} 
+          isLink={true}
           text={'Explore Our Case Management Solution on Microsoft Marketplace'} 
           button={'Microsoft Marketplace'} 
           link={'https://appsource.microsoft.com/en-us/product/dynamics-365/infogainconsulting1579888783808.case_management_gov'}
           />
         <ClientSection />
         <HowItWorksSection />
+        <CallToAction 
+          className={'bg-black py-16 px-10 lg:px-20 mx-10 lg:mx-20'}
+          isLink={false}
+          text={'If you are interested in learning more about our Case Management Solution or want to request a demo, please contact us today. We would love to hear from you and show you how our solution can boost your case management efficiency.'} 
+          button={'Request for a Demo'}
+        />
     </main>
   )
 }
