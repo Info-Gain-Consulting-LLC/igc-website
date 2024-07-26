@@ -42,7 +42,7 @@ export default function CallToAction({ className, text, button,isLink , link}) {
       {isLink ? 
         <Link href={link} className='rounded-full py-2 px-10 bg-white text-primary hover:bg-black font-semibold hover:text-white transition duration-300 ease-in-out'>{button}</Link>
         :
-        <Button type='SECONDARY' className={'text-black lg:w-1/3 xl:w-1/4 hover:bg-primary hover:text-white hover:border-2 hover:border-white'} name={button} onClick={()=>setShowContact(true)}/>
+        <Button type='SECONDARY' className={'text-black text-center lg:w-1/3 xl:w-1/4 hover:bg-primary hover:text-white hover:border-2 hover:border-white'} name={button} onClick={()=>setShowContact(true)}/>
       }
       {showContact && <ContactUs setShowContact={setShowContact} handleFormSubmit={handleFormSubmit}/>}
       {showNotification && <MessageNotification handleCloseClick={handleCloseClick} />}

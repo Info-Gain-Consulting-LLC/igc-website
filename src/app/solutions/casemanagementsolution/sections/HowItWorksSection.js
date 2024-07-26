@@ -266,7 +266,7 @@ export default function HowItWorksSection() {
         <div className='px-10 lg:px-20 py-5 text-center'>
             <h2 className='text-xl font-bold p-2'>Complaint Capture Process:</h2>
             <p className='font-medium p-2'>Cases can be lodged in the IGC Case Management System via</p>
-            <div className=' flex gap-10 justify-center items-center font-medium p-2'>
+            <div className=' flex flex-col md:flex-row gap-5 md:gap-10 justify-center items-center font-medium p-2'>
                 <motion.div
                     whileHover={{y:-5, originX: 0,}}
                     transition={{type: 'spring', stiffness: 300}} 
