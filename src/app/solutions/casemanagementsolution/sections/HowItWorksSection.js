@@ -21,7 +21,7 @@ const moduleContent = [
         id: 1,
         title: 'Complaints Module',
         content: `<div> 
-                    <p>Once a user fills in the required details <strong>[put in a screen with complaints capture fields]</strong>, the complaint is submitted online for processing. An automatic reference number is generated, and the case queued via workflows. The complainant receives an email and/or SMS notification with the reference number. The system also accepts anonymous reporting and reporting on behalf of someone else.</p> 
+                    <p>Once a user fills in the required details, the complaint is submitted online for processing. An automatic reference number is generated, and the case queued via workflows. The complainant receives an email and/or SMS notification with the reference number. The system also accepts anonymous reporting and reporting on behalf of someone else.</p> 
                     <p>Next is prioritization of the complaints depending on severity and other business rules. The complaint is assigned to a case officer, either automatically based on availability or manually by the complaint’s supervisor. Priority 1 complaints are routed to Investigations immediately. The rest of the complaints are handled by the Complaints team through case committee review and alternative dispute resolution mechanisms.</p> 
                     <p>The system handles communication between case officer and complainant to gather additional information, feedback and correspondence. Cases can be referred to external agencies for action through the system. System workflows track case ageing, allow for delegation and escalations based on defined workflows.</p> 
                   </div>`,

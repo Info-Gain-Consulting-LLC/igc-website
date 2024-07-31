@@ -107,7 +107,7 @@
           },
           {
             "type": "paragraph",
-            "content": "Once a user fills in the required details [put in a screen with complaints capture fields], the complaint is submitted online for processing. An automatic reference number is generated and the case queued via workflows. The complainant receives an email and/or SMS notification with the reference number. The system also accepts anonymous reporting and reporting on behalf of someone else."
+            "content": "Once a user fills in the required details, the complaint is submitted online for processing. An automatic reference number is generated and the case queued via workflows. The complainant receives an email and/or SMS notification with the reference number. The system also accepts anonymous reporting and reporting on behalf of someone else."
           },
           {
             "type": "paragraph",

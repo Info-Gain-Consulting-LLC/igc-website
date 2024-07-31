@@ -6,6 +6,7 @@ import FeaturesSection from './sections/FeaturesSection';
 import CallToAction from '@/app/components/CallToAction';
 import ClientSection from './sections/ClientSection';
 import HowItWorksSection from './sections/HowItWorksSection';
+import FAQsSection from './sections/FAQsSection';
 
 const meta ={
     title: "Info Gain Consulting Case Management Solution",
@@ -61,6 +62,7 @@ export default function CaseManagementSolution() {
           text={'If you are interested in learning more about our Case Management Solution or want to request a demo, please contact us today. We would love to hear from you and show you how our solution can boost your case management efficiency.'} 
           button={'Request for a Demo'}
         />
+        <FAQsSection />
     </main>
   )
 }

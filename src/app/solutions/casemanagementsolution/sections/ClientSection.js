@@ -9,21 +9,21 @@ import { motion } from "framer-motion"
 
 const benefitItems = [
     {
-        title: "Public Service Organizations",
-        description: "You can capture cases from multiple channels and sources, such as web forms, emails, letters, phone calls, social media, and more. You can also import cases from existing systems and databases.",
-        Component:Organization
+        title: "Government Agencies",
+        description: `From government agencies focused on law enforcement to whistleblowers in institutions, the case management system serves the need to enhance accountability and transparency. 
+                      Government Institutions that use case management include – Police Oversight Institutions, Anti-corruption, Judiciary, Auditor-General, National Police, and other law enforcement agencies`,
+        Component: Organization
     },
     {
-        title: "Corporate Enterprises",
-        description: "You can capture cases from multiple channels and sources, such as web forms, emails, letters, phone calls, social media, and more. You can also import cases from existing systems and databases.",
-        Component:Business
+        title: "Whistleblowing",
+        description: "The case management system supports whistleblowing initiatives within institutions, ensuring secure and anonymous reporting mechanisms to foster accountability and transparency.",
+        Component: Business
     },
     {
         title: "Customer Service Centers",
         description: "You can capture cases from multiple channels and sources, such as web forms, emails, letters, phone calls, social media, and more. You can also import cases from existing systems and databases.",
-        Component:Phone
+        Component: Phone
     },
-    // Add more items as needed
 ];
 
 export default function ClientSection() {
