@@ -11,10 +11,10 @@ export default function FeatureItem({Component, title, description}) {
         className='flex flex-col text-center md:text-left'
         >
         <div className='flex flex-col md:flex-row  items-center gap-3 md:gap-5'>
-            <div className='p-5 rounded-full bg-white shadow-lg'>
-                {Component && <Component className={'h-8 w-8 stroke-primary'}/>}
+            <div className='p-5 rounded-full bg-white hover:bg-primary shadow-lg group'>
+                {Component && <Component className={'h-8 w-8 stroke-primary group-hover:stroke-white'}/>}
             </div>
-            <h3 className='font-semibold text-primary text-xl'>{title}</h3>
+            <h3 className='font-semibold text-primary text-lg'>{title}</h3>
         </div>
         <div className='py-1 md:ml-24 lg:mx-24'>
             <p>{description}</p>

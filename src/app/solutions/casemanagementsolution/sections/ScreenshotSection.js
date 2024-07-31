@@ -37,7 +37,7 @@ export default function ScreenshotSection() {
   };
 
   return (
-    <div className='flex flex-col bg-white p-10'>
+    <div className='flex flex-col bg-white p-10 lg:px-20'>
       <div className='text-center'>
         <h4 className='font-medium'>
           Are you looking for a way to improve your case management processes and outcomes? Do you want to reduce the time and effort spent on handling cases from various sources and scenarios?
@@ -76,7 +76,7 @@ export default function ScreenshotSection() {
         variants={sectionVariants}
         initial="hidden"
         whileInView="visible"
-        className='flex justify-center text-center text-white bg-primary p-5'
+        className='flex justify-center text-center text-white bg-primary p-10'
       >
         <p>Our Case Management Solution is a powerful tool that can help you capture, manage, and resolve cases more efficiently and effectively. Whether you are dealing with public submissions, internal complaints, or ticket management systems, our solution can help you handle them with ease.</p>
       </motion.div>
