@@ -54,7 +54,7 @@ export default function HeaderSection() {
                     variants={sectionVariants}
                     initial="hidden"
                     whileInView="visible"
-                    className='flex flex-col justify-center md:w-3/4 gap-10 px-10 lg:px-20'
+                    className='flex flex-col justify-center lg:w-3/4 gap-10 px-10 lg:px-20'
                 >
                     <h4 className='text-xl font-semibold'>Welcome to our comprehensive Case Management Solution, designed to streamline the handling of cases within your organization or institution.</h4>
                     <Button type='SECONDARY' className={'text-black lg:w-1/3 xl:w-1/5 hover:bg-primary hover:text-white hover:border-2 hover:border-white'} name={'Request a Demo'} onClick={() => setShowContact(true)} />
