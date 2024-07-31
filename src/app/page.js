@@ -31,7 +31,6 @@ export default function Home() {
   }, []);
 
   const iconComponents = {
-    case: Case,
     bid: Bid,
     grants: Grants,
     service: Service,
@@ -102,6 +101,13 @@ export default function Home() {
           animate={{ opacity: 1, y: 0 }} // Animation: fade in and move upwards to its original position
           transition={{ duration: 1.5, delay: 0.2 }} // Animation duration and delay
         >
+          <SolutionsCard
+            id={1}
+            icon={<Case className="h-12 w-12 stroke-primary group-hover/card:stroke-white" />}
+            title={'Case Management'}
+            description={'Welcome to our comprehensive Case Management Solution, designed to streamline the handling of cases within your organization or institution.'}
+            link={'/solutions/casemanagementsolution'}
+          />
           {solutions.map((solution) => {
             const Icon = iconComponents[solution.icon];
             return (
@@ -111,6 +117,7 @@ export default function Home() {
                   icon={<Icon className="h-12 w-12 stroke-primary group-hover/card:stroke-white" />}
                   title={solution.title}
                   description={solution.description}
+                  link={`/solutions/${solution.id}`}
                 />
             );
           })}

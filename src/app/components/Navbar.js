@@ -113,6 +113,14 @@ setShowNotification(false);
                         initial="hidden"
                         animate="visible"
                         className="absolute z-50 mt-2 w-[200px] bg-white rounded-lg shadow-md border border-gray-300">
+                            <motion.div
+                                variants={navVariants}
+                                whileHover={{x:2}}
+                                onClick={() => handleSolutionClick('casemanagementsolution')}
+                                className="py-2 px-4 text-primary hover:bg-primaryopacity2  cursor-pointer"
+                            >
+                                Case Management
+                            </motion.div>
                         {navs.map((nav, index) => (
                             <motion.div
                                 variants={navVariants}
@@ -236,6 +244,14 @@ setShowNotification(false);
                       initial="hidden"
                       animate="visible"
                       className="flex flex-col items-start gap-2">
+                        <motion.div
+                            variants={navVariants}
+                            whileHover={{x:2}}
+                            onClick={() => handleSolutionClick('casemanagementsolution')}
+                            className="py-2 px-4 text-primary hover:text-black cursor-pointer"
+                          >
+                              Case Management
+                          </motion.div>
                       {navs.map((nav, index) => (
                           <motion.div
                               variants={navVariants}
