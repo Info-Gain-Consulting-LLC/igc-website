@@ -37,7 +37,7 @@ export default function ScreenshotSection() {
   };
 
   return (
-    <div className='flex flex-col bg-white p-10 lg:px-20'>
+    <div className='flex flex-col bg-white py-5 px-10 lg:px-20'>
       <div className='text-center'>
         <h4 className='font-medium'>
           Are you looking for a way to improve your case management processes and outcomes? Do you want to reduce the time and effort spent on handling cases from various sources and scenarios?

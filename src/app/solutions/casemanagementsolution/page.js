@@ -7,6 +7,7 @@ import CallToAction from '@/app/components/CallToAction';
 import ClientSection from './sections/ClientSection';
 import HowItWorksSection from './sections/HowItWorksSection';
 import FAQsSection from './sections/FAQsSection';
+import Breadcrumb from '@/app/components/Breadcrumb';
 
 const meta ={
     title: "Info Gain Consulting Case Management Solution",
@@ -45,6 +46,7 @@ export default function CaseManagementSolution() {
   return (
     <main className='flex flex-col'>
         <HeaderSection />
+        <Breadcrumb />
         <ScreenshotSection />
         <FeaturesSection />
         <CallToAction 
