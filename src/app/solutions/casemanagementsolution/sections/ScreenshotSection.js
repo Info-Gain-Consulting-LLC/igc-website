@@ -86,7 +86,7 @@ export default function ScreenshotSection() {
         <div className='fixed inset-0 flex items-center justify-center bg-black bg-opacity-75 z-50'>
           <div className='relative'>
             <button
-              className='absolute top-2 right-2 text-white text-4xl font-bold hover:text-black'
+              className='absolute top-2 right-2 text-primary md:text-white text-4xl font-bold hover:text-black'
               onClick={closeModal}
             >
               &times;

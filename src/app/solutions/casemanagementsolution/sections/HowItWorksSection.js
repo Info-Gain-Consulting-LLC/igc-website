@@ -15,6 +15,7 @@ import ModuleCard from '@/app/components/ModuleCard'
 import SectionHeader from '@/app/components/SectionHeader'
 import React from 'react'
 import { motion } from "framer-motion"
+import Helpdesk from '@/app/assets/Helpdesk'
 
 const moduleContent = [
     {
@@ -196,7 +197,7 @@ const moduleContent = [
                     <p>Dashboards</p>
                     <p>The solution has dashboards that display the KPIs, metrics and other reports.</p>
                 </div>`,
-        Component: Chart,
+        Component: Helpdesk,
     },
     {
         id: 9,
@@ -264,8 +265,8 @@ export default function HowItWorksSection() {
     <div className='flex flex-col'>
         <SectionHeader text={'How it works'}/>
         <div className='px-10 lg:px-20 py-5 text-center'>
-            <h2 className='text-xl font-bold p-2'>Complaint Capture Process:</h2>
-            <p className='font-medium p-2'>Cases can be lodged in the IGC Case Management System via</p>
+            <h2 className='text-xl text-primary font-bold p-2'>Complaint Capture Process</h2>
+            <p className='font-medium p-2'>Cases can be lodged in the IGC Case Management System via:</p>
             <div className=' flex flex-col md:flex-row gap-5 md:gap-10 justify-center items-center font-medium p-2'>
                 <motion.div
                     whileHover={{y:-5, originX: 0,}}
