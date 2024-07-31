@@ -6,6 +6,7 @@ import ItemTab from '@/app/components/ItemTab';
 import SectionHeader from '@/app/components/SectionHeader'
 import React from 'react'
 import { motion } from "framer-motion"
+import Whistleblower from '@/app/assets/Whistleblower';
 
 const benefitItems = [
     {
@@ -17,7 +18,7 @@ const benefitItems = [
     {
         title: "Whistleblowing",
         description: "The case management system supports whistleblowing initiatives within institutions, ensuring secure and anonymous reporting mechanisms to foster accountability and transparency.",
-        Component: Business
+        Component: Whistleblower
     },
     {
         title: "Customer Service Centers",
@@ -37,7 +38,7 @@ export default function ClientSection() {
             initial={{ opacity: 0 ,y:100 }}
             whileInView={{ opacity: 1, y:0 }}
             transition={{ duration: 1.5, delay: 0.2 }}
-            className='grid grid-cols-1 md:grid-cols-2 gap-10 px-10 lg:px-20'>
+            className='grid grid-cols-1 md:grid-cols-2 gap-10 py-5 px-10 lg:px-20'>
             {benefitItems.map((item, index) => (
                 <ItemTab
                     key={index}

@@ -60,7 +60,7 @@ export default function CaseManagementSolution() {
           className={'bg-black py-16 px-10 lg:px-20 mx-10 lg:mx-20'}
           isLink={false}
           text={'If you are interested in learning more about our Case Management Solution or want to request a demo, please contact us today. We would love to hear from you and show you how our solution can boost your case management efficiency.'} 
-          button={'Request for a Demo'}
+          button={'Contact Us'}
         />
         <FAQsSection />
     </main>
