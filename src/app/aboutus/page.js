@@ -10,6 +10,7 @@ import Flocy from '../../../public/Images/flocy.jpg'
 import Winnie from '../../../public/Images/winnie.jpg'
 import JamesK from '../../../public/Images/jamesk.jpg'
 import JamesM from '../../../public/Images/jamesm.jpg'
+import About from '../assets/About'
 
 export default function AboutUs() {
   return (
@@ -37,7 +38,16 @@ export default function AboutUs() {
         <div className="absolute inset-0" style={{ background: 'linear-gradient(to top left, rgba(57, 75, 144, 0.15), rgba(0, 0, 0, 0))' }}></div>
         <Breadcrumb/>
         <SectionHeader text={'Who we are'} />
-        <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 p-5  md:px-10 lg:px-20'>
+        <div className='flex flex-col md:flex-row p-5 md:px-10 lg:px-20 z-10'>
+          <p className='font-medium md:w-2/3'>
+            Info Gain Consulting (IGC) is a Capability Maturity Model Integration (CMMI) Level 3-appraised, 8(a) certified Small Business headquartered in the Washington, DC area. We have operations in Kenya since 2016. IGC is a leading Technology Consulting and Program Management company specializing in solving business problems using technology. We are committed to delivering innovative solutions that drive the success of our clients. Our team values creativity, collaboration, and continuous learning.
+          </p>
+          <div className='w-1/3'>
+            <About />
+          </div>
+        </div>
+        <SectionHeader text={'The Team'} />
+        <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 p-5  md:px-10 lg:px-20 z-10'>
           <TeamCard image={Shadrack} name={'Shadrack Kioko'} jobTitle={'Country Manager'}/>
           <TeamCard image={JamesK} name={'James Kuria'} jobTitle={'Project Coordinator'}/>
           <TeamCard image={Noel} name={'Noel Kipyegon'} jobTitle={'Functional and Technical Consultant'}/>
