@@ -9,24 +9,32 @@ export default function FAQsSection() {
       answer: 'It is a digital solution that automates the process of receiving, capturing, and processing complaints until resolution.',
     },
     {
-      question: 'Who uses the Case Management System?',
-      answer: 'It is used by government agencies like Police Oversight Institutions, Anti-corruption bodies, Judiciary, Auditor-General, National Police, other law enforcement agencies, and whistleblowers.',
+      question: 'What is a Case Management System used for?',
+      answer: 'A case management system centralizes data and streamlines workflows for complaintsmanagement, whistleblowing services, and investigations. It is used by government entities,audit regulators, HR, and legal services to ensure compliance, manage cases efficiently, and enhance communication and security.',
     },
     {
-      question: 'How are complaints captured and processed?',
-      answer: 'Complaints can be lodged via web portal, mobile app, email, phone, SMS, and USSD. The system prioritizes and assigns complaints to officers, tracks investigations, manages legal processes, and supports continuous monitoring and inspections.',
+      question: 'How secure is a Case Management System?',
+      answer: 'Case management systems are highly secure, employing advanced security measures such as encryption, role-based access control, and regular security audits to protect sensitive data.',
     },
     {
-      question: 'What is the role of the Counselling Module?',
-      answer: 'The module provides confidential support for mental and emotional well-being, handling requests from staff or associated individuals through a structured counselling process.',
+      question: 'Can a Case Management System be customized to fit specific needs?',
+      answer: 'Yes, case management systems can be customized to meet the specific needs of different organizations, including tailored workflows, forms, and reporting capabilities.',
     },
     {
-      question: 'How does Performance, Monitoring, and Evaluation work?',
-      answer: 'Employees create annual workplans divided into quarters. The system tracks progress, calculates completion percentages, and generates comprehensive reports to assess departmental and individual performance.',
+      question: 'Can a Case Management System integrate with other systems?',
+      answer: 'Yes, most case management systems can integrate with other systems such asdocument management, ERP, and third-party systems to streamline processes and enhance functionality.',
     },
     {
-      question: 'What features does the system offer for Records Management and Reporting?',
-      answer: 'The system handles storage, retrieval, and disposition of case records, supports ICT help desk tickets, manages significant documents securely, and provides detailed reports and dashboards for case analysis and performance metrics.',
+      question: 'How does Case Management Software improve workflow and productivity?',
+      answer: 'Case management software improves workflow and productivity by automating routine tasks, leveraging machine learning/AI for smarter insights, providing real-time access to case information, enabling better collaboration, and ensuring that cases are managed consistently and efficiently.',
+    },
+    {
+      question: 'Is there a need to increase IT Support Staff to maintain the system?',
+      answer: 'Not necessarily. Modern case management systems are designed to be low-maintenance, often requiring minimal IT support. Cloud-based solutions further reduce the need for in-house maintenance',
+    },
+    {
+      question: 'How long does Case Management Implementation take?',
+      answer: 'Implementing a case management system typically takes 3-6 months, depending on user requirements. Using agile methodology and a design thinking process, the implementation is streamlined and user-focused, ensuring a flexible and efficient setup that meets specific needs.',
     },
   ];  
   
