@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { motion } from "framer-motion";
 import SRMSForm from '../../../../../public/Images/srms-form.png';
 import SRMSDashboard from '../../../../../public/Images/srms-dash.png';
+import SRMSList from '../../../../../public/Images/srms-list.png';
 
 export default function ScreenshotSection() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -48,15 +49,15 @@ export default function ScreenshotSection() {
       </div>
       <div className='flex flex-col md:flex-row justify-center gap-12 py-10'>
         <div className='flex flex-col text-center gap-2'>
-          <h4 className='font-medium text-primary'>Service Request Dashboard</h4>
+          <h4 className='font-medium text-primary'>Service Request Portal</h4>
           <Image
             className='rounded-xl shadow-2xl cursor-pointer transition-transform duration-300 ease-in-out transform hover:scale-105'
-            src={SRMSDashboard}
+            src={SRMSList}
             height={400}
             width={600}
-            alt="SRMS Dashboard Screenshot"
+            alt="SRMS Portal Screenshot"
             quality={100}
-            onClick={() => openModal(SRMSDashboard.src)}
+            onClick={() => openModal(SRMSList.src)}
           />
         </div>
         <div className='flex flex-col text-center gap-2'>
@@ -64,7 +65,7 @@ export default function ScreenshotSection() {
           <Image
             className='rounded-xl shadow-2xl cursor-pointer transition-transform duration-300 ease-in-out transform hover:scale-105'
             src={SRMSForm}
-            height={400}
+            height={200}
             width={600}
             alt="Service Request Form Screenshot"
             quality={100}
