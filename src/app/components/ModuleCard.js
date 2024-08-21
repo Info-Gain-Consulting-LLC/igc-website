@@ -21,7 +21,7 @@ export default function ModuleCard({ id, title, Component, content }) {
                         layoutId={selectedId} 
                         className='fixed inset-0 max-h-screen z-50 flex items-center justify-center p-4 bg-black bg-opacity-5'
                     >
-                        <motion.div className='bg-white rounded-xl shadow-lg p-8 relative max-w-3xl w-full max-h-[900px] overflow-auto'>
+                        <motion.div className='bg-white rounded-xl shadow-lg p-8 relative max-w-3xl w-full max-h-screen overflow-auto'>
                             <div className='sticky top-0 bg-white z-10 flex justify-between items-center mb-4'>
                                 <div className='flex gap-4 items-center'>
                                     {Component && <Component className={'h-12 w-12 stroke-primary'} />}

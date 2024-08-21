@@ -35,7 +35,7 @@ export default function ContactUs({ setShowContact, handleFormSubmit }) {
             <p className="p-2 text-black font-medium">We would love to hear from you!</p>
           </div>
         </motion.div>
-        <div className="p-5 my-5 lg:my-10 mx-5 md:mx-20 lg:mx-32 md:px-10 md:py-5 rounded-3xl bg-primary">
+        <div className="p-5 my-5 lg:my-10 mx-5 md:mx-20 lg:mx-32 md:px-10 md:py-5 rounded-3xl bg-primary lg:overflow-auto z-50">
           <ContactForm isPopUp={true} onFormSubmit={handleFormSubmit} />
         </div>
         <div className="absolute top-5 right-3 md:-right-2 transform -translate-y-1/2 text-white z-10 md:p-4">
