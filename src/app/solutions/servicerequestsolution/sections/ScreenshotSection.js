@@ -2,7 +2,7 @@
 import Image from 'next/image';
 import React, { useState } from 'react';
 import { motion } from "framer-motion";
-import CMSCaseIntake from '../../../../../public/Images/CMSCaseintake.PNG';
+import SRMSForm from '../../../../../public/Images/srms-form.png';
 import SRMSDashboard from '../../../../../public/Images/srms-dash.png';
 
 export default function ScreenshotSection() {
@@ -54,21 +54,21 @@ export default function ScreenshotSection() {
             src={SRMSDashboard}
             height={400}
             width={600}
-            alt="CMS Dashboard Screenshot"
+            alt="SRMS Dashboard Screenshot"
             quality={100}
             onClick={() => openModal(SRMSDashboard.src)}
           />
         </div>
         <div className='flex flex-col text-center gap-2'>
-          <h4 className='font-medium text-primary'>CMS Case Intake</h4>
+          <h4 className='font-medium text-primary'>Service Request Form</h4>
           <Image
             className='rounded-xl shadow-2xl cursor-pointer transition-transform duration-300 ease-in-out transform hover:scale-105'
-            src={CMSCaseIntake}
+            src={SRMSForm}
             height={400}
             width={600}
-            alt="CMS Case Intake Screenshot"
+            alt="Service Request Form Screenshot"
             quality={100}
-            onClick={() => openModal(CMSCaseIntake.src)}
+            onClick={() => openModal(SRMSForm.src)}
           />
         </div>
       </div>
@@ -86,7 +86,7 @@ export default function ScreenshotSection() {
         <div className='fixed inset-0 flex items-center justify-center bg-black bg-opacity-75 z-50'>
           <div className='relative'>
             <button
-              className='absolute top-2 right-2 text-primary md:text-white text-4xl font-bold hover:text-black'
+              className='absolute top-2 right-2 text-primary text-4xl font-bold hover:text-black'
               onClick={closeModal}
             >
               &times;
