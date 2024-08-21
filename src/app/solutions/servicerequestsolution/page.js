@@ -1,5 +1,9 @@
 import { WEBSITE_HOST_URL } from '@/app/lib/constants';
 import React from 'react'
+import HeaderSection from './sections/HeaderSection';
+import Breadcrumb from '@/app/components/Breadcrumb';
+import FeaturesSection from './sections/FeaturesSection';
+import CallToAction from '@/app/components/CallToAction';
 
 const meta ={
     title: "Info Gain Consulting Service Request Management Solution",
@@ -36,6 +40,16 @@ const meta ={
 
 export default function ServiceRequestManagementSolution() {
   return (
-    <div>page</div>
+    <main className='flex flex-col'>
+        <HeaderSection />
+        <Breadcrumb />
+        <FeaturesSection />
+        <CallToAction 
+          className={'bg-black py-16 px-10 lg:px-20 mx-10 lg:mx-20'}
+          isLink={false}
+          text={'If you are interested in implementing our Service Request Solution in your organization, you can contact us today for a free consultation and demo. We will help you set up the platform according to your needs and preferences and provide you with training and support along the way.'} 
+          button={'Contact Us'}
+        />
+    </main>
   )
 }

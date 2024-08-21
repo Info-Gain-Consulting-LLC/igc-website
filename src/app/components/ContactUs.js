@@ -10,10 +10,10 @@ export default function ContactUs({ setShowContact, handleFormSubmit }) {
   return (
     <div className="fixed inset-0 flex justify-center items-center bg-gray-900 bg-opacity-50 z-50">
       <motion.div 
-        className="relative flex flex-col lg:flex-row rounded-[20px] text-center bg-white max-h-screen overflow-y-auto"
+        className="relative flex flex-col lg:flex-row rounded-[20px] text-center bg-white max-h-screen 2xl:max-h-[900px] overflow-y-auto"
         initial={{ opacity: 0 ,y:-100 }}
         whileInView={{ opacity: 1, y:0 }}
-        transition={{ duration: 1.5, delay: 0.2 }}
+        transition={{ duration: 1.5, delay: 0.2 }}  
       >
         <div className="absolute inset-0 bg-gradient-to-tl from-primaryopacity2 to-transparent rounded-bl-[20px] md:rounded-bl-none md:rounded-tr-[20px] rounded-br-[20px]"></div>
         <motion.div 
