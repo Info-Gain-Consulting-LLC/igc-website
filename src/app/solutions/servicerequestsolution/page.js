@@ -4,7 +4,7 @@ import React from 'react'
 const meta ={
     title: "Info Gain Consulting Service Request Management Solution",
     description: "Welcome to our comprehensive Service Request Solution which provides a platform for employees to efficiently request services within your organization.",
-    image: `${WEBSITE_HOST_URL}/srmslogo.svg`
+    image: `${WEBSITE_HOST_URL}/Images/srms.png`
   }
   export const metadata = {
     title: meta.title,

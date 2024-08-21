@@ -12,7 +12,7 @@ import Breadcrumb from '@/app/components/Breadcrumb';
 const meta ={
     title: "Info Gain Consulting Case Management Solution",
     description: "Welcome to our comprehensive Case Management Solution, designed to streamline the handling of cases within your organization or institution.",
-    image: `${WEBSITE_HOST_URL}/cmslogo.svg`
+    image: `${WEBSITE_HOST_URL}/Images/cms.png`
   }
   export const metadata = {
     title: meta.title,
