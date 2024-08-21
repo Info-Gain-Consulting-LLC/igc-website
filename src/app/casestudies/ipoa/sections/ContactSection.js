@@ -54,7 +54,7 @@ export default function ContactSection() {
             className='flex flex-col justify-center md:w-1/2 gap-10'>
             <p>To receive a free white paper on Case Management Systems and learn how Info Gain can help transform your organization&apos;s operations, click on the link below <span className='cursor-pointer text-primary font-semibold hover:text-black' onClick={()=>setShowContact(true)}>Case Management System White Paper</span> or contact us at <Link className='text-primary font-semibold hover:text-black' href="mailto:enquiries@infogainconsulting.com">enquiries@infogainconsulting.com</Link></p>
             <p>Transform your case management process today with Info Gain Consulting</p>
-            <p>Take a look at our <Link className='text-primary font-semibold hover:text-black' href={'/solutions/1'}>Case Management Solution</Link></p>
+            <p>Take a look at our <Link className='text-primary font-semibold hover:text-black' href={'/solutions/casemanagementsolution'}>Case Management Solution</Link></p>
             <div className='flex flex-col text-primary gap-3'>
                 <p className='text-black'>For more information contact:</p>
                 <Link className="hover:text-black font-semibold" href={'https://www.linkedin.com/in/skioko/'}>Shadrack Kioko</Link>
