@@ -108,6 +108,13 @@ export default function Home() {
             description={'Welcome to our comprehensive Case Management Solution, designed to streamline the handling of cases within your organization or institution.'}
             link={'/solutions/casemanagementsolution'}
           />
+          <SolutionsCard
+            id={4}
+            icon={<Service className="h-12 w-12 stroke-primary group-hover/card:stroke-white" />}
+            title={'Service Request'}
+            description={'Our Service Request Solution provides a comprehensive platform for employees to efficiently request services within your organization.'}
+            link={'/solutions/servicerequestsolution'}
+          />
           {solutions.map((solution) => {
             const Icon = iconComponents[solution.icon];
             return (

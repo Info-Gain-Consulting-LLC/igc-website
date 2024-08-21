@@ -1,66 +1,77 @@
 "use client"
-import React from 'react';
-import { motion } from "framer-motion";
-import SectionHeader from '@/app/components/SectionHeader';
-import FeatureItem from '@/app/components/FeatureItem';
-import { Blend, CircleCheckBig, HandCoins } from 'lucide-react';
-import Workflow from '@/app/assets/Workflow';
+import Business from '@/app/assets/Business'
+import Computer from '@/app/assets/Computer'
+import Mobile from '@/app/assets/Mobile'
+import ModuleCard from '@/app/components/ModuleCard'
+import SectionHeader from '@/app/components/SectionHeader'
+import React from 'react'
+import { motion } from "framer-motion"
+import Workflow from '@/app/assets/Workflow'
+import { BookText } from 'lucide-react'
 
-const featuresData = [
-  {
-    title: "Streamlined Process",
-    description: "By simplifying and automating the service request process, our solution reduces manual effort and streamlines workflows. This saves time and resources for both requestors and service providers.",
-    component: Workflow
-  },
-  {
-    title: "Improved Transparency",
-    description: "By providing requestors with visibility into their request status throughout the process, our solution enhances transparency and trust. This also helps avoid confusion and miscommunication between requestors and service providers.",
-    component: Blend
-  },
-  {
-    title: "Efficient Resource Allocation",
-    description: "By assigning requests to the appropriate personnel based on their expertise and availability, our solution optimizes resource allocation and ensures quality service delivery. This also helps avoid delays and bottlenecks in the process.",
-    component: HandCoins
-  },
-  {
-    title: "Enhanced Accountability",
-    description: "By maintaining an audit trail of request approvals and actions taken, our solution facilitates accountability and trackability to ensure compliance with organizational policies and regulations.",
-    component: CircleCheckBig
-  }
+const moduleContent = [
+    {
+        id: 1,
+        title: 'Customizable Service Apps',
+        content: `<div> 
+                    <p>Users can easily create custom service apps tailored to their specific needs using PowerApps. These apps can be designed to streamline processes such as ticket management, request tracking, and service delivery.</p> 
+                  </div>`,
+        Component: Mobile,
+    },
+    {
+        id: 2,
+        title: ' Automated Workflows',
+        content: `<div>
+                    <p>Power Automate enables the automation of routine tasks and workflows, reducing manual intervention and accelerating service delivery. Users can automate approval processes, notifications, and data updates to ensure smooth operations.</p>
+                  </div>`,
+        Component: Workflow,
+    },
+    {
+        id: 3,
+        title: 'Integrated Knowledge Base',
+        content: `<div>
+                    <p>SharePoint integration allows users to access a centralized knowledge base containing articles, guides, and FAQs to facilitate self-service and troubleshooting. This helps to reduce support ticket volumes and empowers users to find solutions independently</p>
+                  </div>`,
+        Component: BookText,
+    },
+    {
+        id: 4,
+        title: 'Public-Facing Portal',
+        content: `<div>
+                    <p>The solution includes a public-facing portal where customers, partners, or external stakeholders can submit service requests, track their status, and access relevant information. This enhances transparency and collaboration while providing a seamless experience for external users.</p>
+                  </div>`,
+        Component: Computer,
+    },
+    {
+        id: 5,
+        title: ' Analytics and Reporting',
+        content: `<div>
+                    <p>Built-in analytics and reporting capabilities provide valuable insights into service performance, user satisfaction, and operational efficiency. Users can gain actionable intelligence to identify trends, optimize processes, and make data-driven decisions.</p>
+                  </div>`,
+        Component: Business,
+    },
 ];
 
-
 export default function FeaturesSection() {
-  const sectionVariants = {
-    hidden:{
-        opacity: 0,
-    },
-    visible:{
-        opacity: 1,
-        transition: {
-            when: 'beforeChildren',
-            staggerChildren:0.2,
-        }
-    }
-  }
-  
   return (
-    <div className='flex flex-col text-center md:text-left'>
-      <SectionHeader text={'Key features and benefits'}/>
-      <motion.div
-        variants={sectionVariants}
-        initial="hidden"
-        whileInView="visible"  
-        className='grid grid-cols-1 md:grid-cols-2 items-center justify-center p-10 lg:px-20 md:gap-2'>
-        {featuresData.map((feature, index) => (
-          <FeatureItem 
-            key={index}
-            Component={feature.component} 
-            title={feature.title}
-            description={feature.description}
-          />
-        ))}
-      </motion.div>
+    <div className='flex flex-col'>
+        <SectionHeader text={'Key Features and Functionality'}/>
+        <motion.div 
+            initial={{ opacity: 0 ,y:100 }}
+            whileInView={{ opacity: 1, y:0 }}
+            transition={{ duration: 1.5, delay: 0.2 }}
+            className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 xl:gap-20 py-10 px-10 lg:px-20'>
+            {moduleContent.map((module, index) => (
+                    <ModuleCard 
+                        key={index}
+                        id={module.id}
+                        title={module.title}
+                        content={module.content}
+                        Component={module.Component}
+                    />
+                ))
+            }
+        </motion.div>
     </div>
-  );
+  )
 }

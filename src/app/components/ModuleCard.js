@@ -12,7 +12,7 @@ export default function ModuleCard({ id, title, Component, content }) {
                 onClick={() => setSelectedId(id)}
                 className='flex flex-col justify-center items-center text-center rounded-xl shadow-lg bg-white hover:bg-primary group cursor-pointer p-4'
             >
-                {Component && <Component className={'h-12 w-12 stroke-primary group-hover:stroke-white'} />}
+                {Component && <Component className={'h-12 w-12 stroke-primary stroke-1 group-hover:stroke-white'} />}
                 <motion.h2 className='text-lg font-semibold text-primary group-hover:text-white mt-4'>{title}</motion.h2>
             </motion.div>
             <AnimatePresence>
