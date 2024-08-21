@@ -3,7 +3,7 @@ import Image from 'next/image';
 import React, { useState } from 'react';
 import { motion } from "framer-motion";
 import CMSCaseIntake from '../../../../../public/Images/CMSCaseintake.PNG';
-import CMSDashboard from '../../../../../public/Images/cms-dash.png';
+import SRMSDashboard from '../../../../../public/Images/srms-dash.png';
 
 export default function ScreenshotSection() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -40,23 +40,23 @@ export default function ScreenshotSection() {
     <div className='flex flex-col bg-white py-5 px-10 lg:px-20'>
       <div className='text-center'>
         <h4 className='font-medium'>
-          Are you looking for a way to improve your case management processes and outcomes? Do you want to reduce the time and effort spent on handling cases from various sources and scenarios?
+          Are you looking for a way to improve your employee satisfaction and retention? Do you want to streamline your internal service request process and make it more efficient and transparent?
         </h4>
         <h4 className='font-medium'>
-          Take a look at our <span className='font-bold'>Case Management Software</span>
+          Take a look at our <span className='font-bold'>Service Request Management Software</span>
         </h4>
       </div>
       <div className='flex flex-col md:flex-row justify-center gap-12 py-10'>
         <div className='flex flex-col text-center gap-2'>
-          <h4 className='font-medium text-primary'>CMS Dashboard</h4>
+          <h4 className='font-medium text-primary'>Service Request Dashboard</h4>
           <Image
             className='rounded-xl shadow-2xl cursor-pointer transition-transform duration-300 ease-in-out transform hover:scale-105'
-            src={CMSDashboard}
+            src={SRMSDashboard}
             height={400}
             width={600}
             alt="CMS Dashboard Screenshot"
             quality={100}
-            onClick={() => openModal(CMSDashboard.src)}
+            onClick={() => openModal(SRMSDashboard.src)}
           />
         </div>
         <div className='flex flex-col text-center gap-2'>
@@ -78,7 +78,7 @@ export default function ScreenshotSection() {
         whileInView="visible"
         className='flex justify-center text-center text-white bg-primary p-10'
       >
-        <p>Our Case Management Solution is a powerful tool that can help you capture, manage, and resolve cases more efficiently and effectively. Whether you are dealing with public submissions, internal complaints, or ticket management systems, our solution can help you handle them with ease.</p>
+        <p>Our Service Request Solution is a web-based platform that allows your employees to submit service requests for various needs, such as travel allowance, equipment procurement, IT support, etc. The platform provides a user-friendly portal where employees can log in and choose from a list of predefined services categorized by department. Once they submit their request, it undergoes an internal approval workflow, starting with the head of the division for initial approval. After that, the request is assigned to a supervisor and an officer responsible for actioning and fulfilling the request.</p>
       </motion.div>
 
       {/* Modal for full-screen image */}

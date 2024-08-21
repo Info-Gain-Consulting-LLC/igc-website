@@ -4,6 +4,7 @@ import HeaderSection from './sections/HeaderSection';
 import Breadcrumb from '@/app/components/Breadcrumb';
 import FeaturesSection from './sections/FeaturesSection';
 import CallToAction from '@/app/components/CallToAction';
+import ScreenshotSection from './sections/ScreenshotSection';
 
 const meta ={
     title: "Info Gain Consulting Service Request Management Solution",
@@ -43,6 +44,7 @@ export default function ServiceRequestManagementSolution() {
     <main className='flex flex-col'>
         <HeaderSection />
         <Breadcrumb />
+        <ScreenshotSection />
         <FeaturesSection />
         <CallToAction 
           className={'bg-black py-16 px-10 lg:px-20 mx-10 lg:mx-20'}
