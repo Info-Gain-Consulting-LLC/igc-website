@@ -3,7 +3,6 @@ import Image from 'next/image';
 import React, { useState } from 'react';
 import { motion } from "framer-motion";
 import SRMSForm from '../../../../../public/Images/srms-form.png';
-import SRMSDashboard from '../../../../../public/Images/srms-dash.png';
 import SRMSList from '../../../../../public/Images/srms-list.png';
 
 export default function ScreenshotSection() {
@@ -87,7 +86,7 @@ export default function ScreenshotSection() {
         <div className='fixed inset-0 flex items-center justify-center bg-black bg-opacity-75 z-50'>
           <div className='relative'>
             <button
-              className='absolute top-2 right-2 text-primary text-4xl font-bold hover:text-black'
+              className='absolute top-2 right-2 text-black text-4xl font-bold hover:text-white'
               onClick={closeModal}
             >
               &times;
