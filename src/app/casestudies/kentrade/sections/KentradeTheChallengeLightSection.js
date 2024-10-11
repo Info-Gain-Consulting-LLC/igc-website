@@ -34,7 +34,7 @@ export default function KentradeTheChallengeLightSection() {
             <SectionHeader text={'The Challenge'}/>
             <p><Link className='hover:text-primary hover:font-medium' href={'https://kentrade.go.ke/'}>KenTrade</Link> is a vital organization responsible for <span className='text-primary font-medium'>managing the Kenya TradeNet System, a Single Window platform designed to streamline and simplify trade processes.     </span></p>
             <p>By providing a centralized platform for trade documentation and integration with Partner Government Agencies (PGAs), <span className='text-primary font-medium'>KenTrade plays a key role in facilitating cross-border trade in Kenya.</span></p>
-            <p>The organization faced significant challenges that hindered KenTrade's ability to achieve its goal of seamless, efficient, and transparent trade facilitation.</p>
+            <p>The organization faced significant challenges that hindered KenTrade&apos;s ability to achieve its goal of seamless, efficient, and transparent trade facilitation.</p>
         </motion.div>
         <div className='md:w-1/2'>
             <Image

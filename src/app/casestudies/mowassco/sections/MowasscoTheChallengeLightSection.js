@@ -35,7 +35,7 @@ export default function MowasscoTheChallengeLightSection() {
             <p>With a <span className='text-primary font-medium'>growing population and increasing demand for efficient water management,</span><Link className='hover:text-primary hover:font-medium' href={'https://www.worldbank.org/en/home'}>MOWASSCO</Link> recognized the need to improve its business processes and modernize its ICT infrastructure.</p>
             <p>MOWASSCO faced several operational and technological challenges that created bottlenecks in service delivery:</p>
             <ul>
-                <li><span className='text-primary font-medium'>Disjointed Systems:</span> MOWASSCO's ERP system was standalone, with no integration between critical modules such as billing, HR, procurement, and customer service.</li>
+                <li><span className='text-primary font-medium'>Disjointed Systems:</span> MOWASSCO&apos;s ERP system was standalone, with no integration between critical modules such as billing, HR, procurement, and customer service.</li>
             </ul>
         </motion.div>
         <div className='md:w-1/2'>
