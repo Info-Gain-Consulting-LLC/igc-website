@@ -6,6 +6,7 @@ import CaseStudyHero from '../../../public/Images/casestudy.jpg';
 import CaseStudyCard from '../components/CaseStudyCard';
 import IPOA from '../../../public/Images/ipoa.png';
 import Kentrade from '../../../public/Images/kentrade.png';
+import Mowassco from '../../../public/Images/mowassco.png';
 import { WEBSITE_HOST_URL } from '../lib/constants';
 
 const meta ={
@@ -72,6 +73,12 @@ export default function CaseStudies() {
                     title={"Business Process Mapping (BPM) Case Study: KenTrade"} 
                     description={'Contracting agency: Trade Mark Africa'}
                     link={'/casestudies/kentrade'}
+                />
+                <CaseStudyCard 
+                    image={Mowassco} 
+                    title={"Business Process Mapping (BPM) and ERP Upgrade Case Study: Mombasa Water Supply and Sanitation Company Limited"} 
+                    description={'Contracting agency: The World Bank-  Kenya Water Security and Climate Resilience Project'}
+                    link={'/casestudies/mowassco'}
                 />
             </div>
         </div>

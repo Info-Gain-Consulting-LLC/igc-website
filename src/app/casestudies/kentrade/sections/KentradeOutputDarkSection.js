@@ -44,7 +44,7 @@ export default function KentradeOutputDarkSection() {
                 <p>Vendors underwent rigorous evaluation of BI tools and ERP systems, ensuring their technical expertise and capacity to handle complex integrations and ICT infrastructure upgrades.</p>
             </div>
             <div>
-                <h3 className='font-semibold'>Project Management and Implementation:: </h3>
+                <h3 className='font-semibold'>Project Management and Implementation: </h3>
                 <p>The project implemented ERP and BI tools in phases, piloting with select PGAs before full rollout. The team coordinated ICT infrastructure upgrades for effective deployment.</p>
             </div>
             <div>

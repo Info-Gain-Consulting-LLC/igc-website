@@ -183,8 +183,8 @@ setShowNotification(false);
                             <h3 className="uppercase font-bold">USA</h3>
                             <div className="flex flex-col p-2 hover:bg-primaryopacity2">
                                 <h4 className="text-black font-semibold">Address:</h4>
-                                <Link className="pt-2 hover:text-black hover:font-medium" href="https://goo.gl/maps/GtnJWJHzQ7iSVQFW6" target="_blank" rel="noopener">
-                                    1640 Boro Pl #502<br/>Mclean, VA 22102. USA
+                                <Link className="pt-2 hover:text-black hover:font-medium" href="https://www.google.com/maps/place/1751+Pinnacle+Dr+6th+floor,+Tysons,+VA+22102,+USA/@38.9210906,-77.2285495,17z/data=!3m1!4b1!4m6!3m5!1s0x89b64aee2393f941:0x4d7545b2bed6785a!8m2!3d38.9210906!4d-77.2285495!16s%2Fg%2F11mbng9xds?entry=ttu&g_ep=EgoyMDI0MTAwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">
+                                    1751 Pinnacle Dr 6th Floor<br/>Mclean, VA 22102-4903. USA
                                 </Link>
                             </div>
                             <div className="flex flex-col p-2 hover:bg-primaryopacity2">

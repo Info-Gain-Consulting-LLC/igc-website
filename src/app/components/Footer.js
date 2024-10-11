@@ -35,7 +35,7 @@ export default function Footer() {
                 <Link className="text-center hover:text-black" href="https://maps.app.goo.gl/iGArzT6vWRK86J9HA">Parkside Villas<br/>Muthaiga North Road<br/>Nairobi, Kenya</Link>
                 <p>Contact: <Link href="tel:+254727140583" className=" hover:text-black hover:border-b-2 hover:border-b-white">+254-727-140-583</Link></p>
                 <Link href="mailto:enquiries@infogainconsulting.com" className=" hover:text-black hover:font-medium ">enquiries@infogainconsulting.com</Link>
-                <Link className="pt-2 text-center hover:text-black " href="https://goo.gl/maps/GtnJWJHzQ7iSVQFW6" target="_blank" rel="noopener">1640 Boro Pl #502<br/>Mclean, VA 22102. USA</Link>
+                <Link className="pt-2 text-center hover:text-black " href="https://www.google.com/maps/place/1751+Pinnacle+Dr+6th+floor,+Tysons,+VA+22102,+USA/@38.9210906,-77.2285495,17z/data=!3m1!4b1!4m6!3m5!1s0x89b64aee2393f941:0x4d7545b2bed6785a!8m2!3d38.9210906!4d-77.2285495!16s%2Fg%2F11mbng9xds?entry=ttu&g_ep=EgoyMDI0MTAwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">1751 Pinnacle Dr 6th Floor<br/>Mclean, VA 22102-4903. USA</Link>
                 <p>Contact: <Link href="tel:+1-703-755-0821 " className=" hover:text-black hover:border-b-2 hover:border-b-white">+1-703-755-0821 </Link></p>
             </div>
         </div>

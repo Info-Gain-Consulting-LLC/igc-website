@@ -55,7 +55,6 @@ export default function KentradeContactSection() {
             className='flex flex-col justify-center md:w-1/2 gap-10'>
             <p>To receive a free white paper on Business Process Mapping and IT Consulting, contact us at <Link className='text-primary font-semibold hover:text-black' href="mailto:enquiries@infogainconsulting.com">enquiries@infogainconsulting.com</Link></p>
             <p>Transform your business process today with Info Gain Consulting</p>
-            <p>Take a look at our <Link className='text-primary font-semibold hover:text-black' href={'/solutions/casemanagementsolution'}>Case Management Solution</Link></p>
             <div className='flex flex-col text-primary gap-3'>
                 <p className='text-black'>For more information contact:</p>
                 <Link className="hover:text-black font-semibold" href={'https://www.linkedin.com/in/skioko/'}>Shadrack Kioko</Link>
