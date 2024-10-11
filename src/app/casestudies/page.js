@@ -5,6 +5,7 @@ import SectionHeader from '../components/SectionHeader';
 import CaseStudyHero from '../../../public/Images/casestudy.jpg';
 import CaseStudyCard from '../components/CaseStudyCard';
 import IPOA from '../../../public/Images/ipoa.png';
+import Kentrade from '../../../public/Images/kentrade.png';
 import { WEBSITE_HOST_URL } from '../lib/constants';
 
 const meta ={
@@ -59,11 +60,18 @@ export default function CaseStudies() {
             <div className="absolute inset-0" style={{ background: 'linear-gradient(to top left, rgba(57, 75, 144, 0.15), rgba(0, 0, 0, 0))' }}></div>
             <Breadcrumb/>
             <SectionHeader text={'Info Gain Consulting Case Studies'} />
-            <div className='grid grid-cols-1 lg:grid-cols-2 p-5 md:px-10 lg:px-20'>
+            <div className='grid grid-cols-1 lg:grid-cols-2 gap-10 p-5 md:px-10 lg:px-20'>
                 <CaseStudyCard 
                     image={IPOA} 
                     title={"Case Management Case Study: Independent Policing Oversight Authority"} 
                     description={'Contracting agency: US State Department, Bureau of International Narcotics and Law Enforcement Affairs (INL)'}
+                    link={'/casestudies/ipoa'}
+                />
+                <CaseStudyCard 
+                    image={Kentrade} 
+                    title={"Business Process Mapping (BPM) Case Study: KenTrade"} 
+                    description={'Contracting agency: Trade Mark Africa'}
+                    link={'/casestudies/kentrade'}
                 />
             </div>
         </div>
