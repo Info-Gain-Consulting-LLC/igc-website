@@ -24,7 +24,7 @@ export default function MowasscoOutputLightSection() {
     }
   return (
     <div className='flex flex-col md:flex-row py-16 px-10 lg:px-20 gap-10 lg:h-[550px]'>
-        <div className='md: w-1/2'>
+        <div className='md:w-1/2'>
             <SectionHeader text={'Output'} />
             <Image
                 src={MowasscoOutputLight}

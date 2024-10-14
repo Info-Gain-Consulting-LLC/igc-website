@@ -40,7 +40,7 @@ export default function MowasscoClientOverviewSection() {
             variants={sectionVariants}
             initial="hidden"
             whileInView="visible"
-            className='flex flex-col md:w-1/2 gap-5 p-10'
+            className='flex flex-col md:w-1/2 gap-5 md:p-10'
         >
             <p><span className='font-bold'>Client: </span><Link className='hover:font-medium hover:text-black' href={'https://www.mombasawater.co.ke/'}>Mombasa Water Supply and Sanitation Company Limited</Link></p>
             <p><span className='font-bold'>Mandate: </span>To enhance water supply and sanitation services, establish, manage, facilitating efficient resource allocation, real-time monitoring of water quality and distribution, and improved customer service delivery.</p>

@@ -40,7 +40,7 @@ export default function KentradeClientOverviewSection() {
             variants={sectionVariants}
             initial="hidden"
             whileInView="visible"
-            className='flex flex-col md:w-1/2 gap-5 p-10'
+            className='flex flex-col md:w-1/2 gap-5 md:p-10'
         >
             <p><span className='font-bold'>Client: </span><Link className='hover:font-medium hover:text-black' href={'https://kentrade.go.ke/'}>Kenya Trade Network Agency (KENTRADE)</Link></p>
             <p><span className='font-bold'>Mandate: </span>To facilitate cross border trade and establish, manage and implement the National Electronic Single Window System (Trade Facilitation Platform).</p>
