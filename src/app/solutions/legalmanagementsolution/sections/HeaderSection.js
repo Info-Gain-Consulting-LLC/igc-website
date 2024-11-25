@@ -6,7 +6,7 @@ import React, { useState } from 'react'
 import { motion } from "framer-motion"
 import SectionHeader from '@/app/components/SectionHeader';
 import Image from 'next/image'
-import backgroundImage from '../../../../../public/Images/casemanagement.jpg'
+import backgroundImage from '../../../../../public/Images/legalmanagement.jpg'
 
 export default function HeaderSection() {
     const [showContact, setShowContact] = useState(false);
