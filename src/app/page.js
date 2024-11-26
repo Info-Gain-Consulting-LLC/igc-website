@@ -19,6 +19,7 @@ import solutionsData from "./data/solutions.json"
 import MessageNotification from "./components/MessageNotification";
 import ContactUs from "./components/ContactUs";
 import YoutubeEmbed from "./components/YoutubeEmbed";
+import { Scale } from "lucide-react";
 
 export default function Home() {
   const [solutions, setSolutions] = useState([]);
@@ -114,6 +115,13 @@ export default function Home() {
             title={'Service Request'}
             description={'Our Service Request Solution provides a comprehensive platform for employees to efficiently request services within your organization.'}
             link={'/solutions/servicerequestsolution'}
+          />
+          <SolutionsCard
+            id={7}
+            icon={<Scale className="h-12 w-12 stroke-1 stroke-primary group-hover/card:stroke-white" />}
+            title={'Legal Management'}
+            description={'Our Legal Management System is a comprehensive platform designed to optimize and automate the workflows of legal firms and departments'}
+            link={'/solutions/legalmanagementsolution'}
           />
           {solutions.map((solution) => {
             const Icon = iconComponents[solution.icon];

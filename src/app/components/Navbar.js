@@ -129,6 +129,14 @@ setShowNotification(false);
                             >
                                 Service Request
                             </motion.div>
+                            <motion.div
+                                variants={navVariants}
+                                whileHover={{x:2}}
+                                onClick={() => handleSolutionClick('legalmanagementsolution')}
+                                className="py-2 px-4 text-primary hover:bg-primaryopacity2  cursor-pointer"
+                            >
+                                Legal Management
+                            </motion.div>
                         {navs.map((nav, index) => (
                             <motion.div
                                 variants={navVariants}
