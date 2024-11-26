@@ -1,53 +1,138 @@
 "use client"
-import Business from '@/app/assets/Business';
-import Organization from '@/app/assets/Organization';
-import Phone from '@/app/assets/Phone';
-import ItemTab from '@/app/components/ItemTab';
-import SectionHeader from '@/app/components/SectionHeader'
-import React from 'react'
-import { motion } from "framer-motion"
-import Whistleblower from '@/app/assets/Whistleblower';
+import React, { useState } from 'react';
+import { motion } from "framer-motion";
+import { Scale, Building2, UserSquare2, GalleryVerticalEnd } from 'lucide-react';
+import SectionHeader from '@/app/components/SectionHeader';
+import ContactUs from '@/app/components/ContactUs';
+import MessageNotification from '@/app/components/MessageNotification';
 
-const benefitItems = [
-    {
-        title: "Government Agencies",
-        description: `From government agencies focused on law enforcement to whistleblowers in institutions, the case management system serves the need to enhance accountability and transparency. 
-                      Government Institutions that use case management include – Police Oversight Institutions, Anti-corruption, Judiciary, Auditor-General, National Police, and other law enforcement agencies`,
-        Component: Organization
-    },
-    {
-        title: "Whistleblowing",
-        description: "The case management system supports whistleblowing initiatives within institutions, ensuring secure and anonymous reporting mechanisms to foster accountability and transparency.",
-        Component: Whistleblower
-    },
-    {
-        title: "Customer Service Centers",
-        description: "You can capture cases from multiple channels and sources, such as web forms, emails, letters, phone calls, social media, and more. You can also import cases from existing systems and databases.",
-        Component: Phone
-    },
+const clientTypes = [
+  {
+    title: "Law Firms",
+    icon: Building2,
+    benefits: [
+      "Streamline daily operations",
+      "Improve client relationships",
+      "Enhance service delivery",
+      "Centralize case management",
+      "Automate billing processes"
+    ]
+  },
+  {
+    title: "Corporate Legal Departments",
+    icon: GalleryVerticalEnd,
+    benefits: [
+      "Manage internal legal matters",
+      "Track departmental workflow",
+      "Maintain compliance records",
+      "Streamline document management",
+      "Monitor legal expenses"
+    ]
+  },
+  {
+    title: "Legal Practitioners",
+    icon: UserSquare2,
+    benefits: [
+      "Organize case portfolios",
+      "Streamline billing",
+      "Track court schedules",
+      "Manage client communications",
+      "Access case files remotely"
+    ]
+  }
 ];
 
-export default function ClientSection() {
+const ClientCard = ({ title, Icon, benefits }) => {
   return (
-    <div className='flex flex-col py-5'>
-        <div>
-            <SectionHeader className={'text-center md:text-left'} text={'Who Can Benefit from Our Solution?'}/> 
-            <p className='text-center font-semibold p-5'>Our Case Management Solution is suitable for any organization or institution that needs to handle cases from various sources and scenarios. Some of the sectors that can benefit from our solution are:</p>
+    <motion.div 
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5 }}
+      className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300"
+    >
+      <div className="flex items-center gap-4 mb-6">
+        <div className="p-3 rounded-lg bg-primary/10">
+          <Icon className="w-8 h-8 text-primary" />
         </div>
+        <h3 className="text-xl font-bold text-gray-800">{title}</h3>
+      </div>
+      
+      <ul className="space-y-3">
+        {benefits.map((benefit, index) => (
+          <motion.li 
+            key={index}
+            initial={{ opacity: 0, x: -20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.3, delay: index * 0.1 }}
+            className="flex items-center gap-3"
+          >
+            <div className="h-1.5 w-1.5 rounded-full bg-primary flex-shrink-0" />
+            <span className="text-gray-600">{benefit}</span>
+          </motion.li>
+        ))}
+      </ul>
+    </motion.div>
+  );
+};
+
+export default function ClientsSection() {
+    const [showContact, setShowContact] = useState(false);
+    const [showNotification, setShowNotification] = useState(false);
+
+    const handleFormSubmit = () => {
+        // Show the notification after form submission
+        setShowContact(false);
+        setShowNotification(true);
+    };
+  return (
+    <section className="py-16 bg-gray-50">
+        <SectionHeader text={' Who Can Benefit?'}/>
+      <div className="max-w-7xl mx-auto">
         <motion.div 
-            initial={{ opacity: 0 ,y:100 }}
-            whileInView={{ opacity: 1, y:0 }}
-            transition={{ duration: 1.5, delay: 0.2 }}
-            className='grid grid-cols-1 md:grid-cols-2 gap-10 py-5 px-10 lg:px-20'>
-            {benefitItems.map((item, index) => (
-                <ItemTab
-                    key={index}
-                    Component={item.Component}
-                    title={item.title}
-                    description={item.description}
-                    />
-            ))}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+          className="text-center mb-12"
+        >
+          <p className="font-medium max-w-7xl mx-auto">
+            Our Legal Management System is designed to serve various legal professionals and organizations, 
+            providing tailored solutions for their specific needs.
+          </p>
         </motion.div>
-    </div>
-  )
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {clientTypes.map((client, index) => (
+            <ClientCard
+              key={index}
+              title={client.title}
+              Icon={client.icon}
+              benefits={client.benefits}
+            />
+          ))}
+        </div>
+
+        <motion.div 
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+          className="mt-12 p-6 bg-white rounded-xl shadow-lg"
+        >
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+            <div className="flex items-center gap-4">
+              <Scale className="w-8 h-8 text-primary" />
+              <div className="text-left">
+                <h3 className="text-xl font-bold text-gray-800">Ready to Transform Your Legal Practice?</h3>
+                <p className="text-gray-600">Get started with our comprehensive legal management solution</p>
+              </div>
+            </div>
+            <button className="px-6 py-3 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors duration-300 font-semibold" onClick={() => setShowContact(true)}>
+              Request Demo
+            </button>
+          </div>
+        </motion.div>
+        {showContact && <ContactUs setShowContact={setShowContact} handleFormSubmit={handleFormSubmit} />}
+        {showNotification && <MessageNotification handleCloseClick={handleCloseClick} />}
+      </div>
+    </section>
+  );
 }

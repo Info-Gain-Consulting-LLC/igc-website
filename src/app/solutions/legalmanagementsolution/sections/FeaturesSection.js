@@ -1,91 +1,100 @@
 "use client"
 import React from 'react';
 import { motion } from "framer-motion";
+import { Scale, Briefcase, Users, FileText, Calculator, Shield, LineChart, Workflow } from 'lucide-react';
 import SectionHeader from '@/app/components/SectionHeader';
-import FeatureItem from '@/app/components/FeatureItem';
-import Case from '@/app/assets/Case';
-import Workflow from '@/app/assets/Workflow';
-import Centralized from '@/app/assets/Centralized';
-import Ict from '@/app/assets/Ict';
-import CaseResolution from '@/app/assets/CaseResolution';
-import Communication from '@/app/assets/Communication';
-import Business from '@/app/assets/Business';
-import Security from '@/app/assets/Security';
 
 const featuresData = [
   {
-    title: "Efficient Case Capture",
-    description: "You can capture cases from multiple channels and sources, such as web forms, emails, letters, phone calls, social media, and more. You can also import cases from existing systems and databases.",
-    component: Case
+    title: "Comprehensive Modules",
+    description: "Specialized modules for conveyancing, litigation with court attendance memos, company registration, succession planning, and general file management. Each module is tailored to streamline specific legal processes and workflows.",
+    icon: Briefcase
   },
   {
-    title: "Flexible Workflow Management",
-    description: "You can customize your case handling workflows to suit your specific needs and preferences. You can define the steps, roles, responsibilities, and deadlines for each case type and scenario.",
-    component: Workflow
+    title: "Centralized Case Management",
+    description: "Store and manage all legal cases in a unified system with instant access to case histories, documents, and updates. Our centralized repository ensures efficient organization and quick retrieval of critical information.",
+    icon: FileText
   },
   {
-    title: "Centralized Case Repository",
-    description: "You can store and access all your cases in one place, with a clear overview of their status, history, and details. You can also search, filter, and sort cases by various criteria.",
-    component: Centralized
+    title: "Client Portal Integration",
+    description: "Empower clients with a dedicated portal to submit requests, track case status in real-time, and communicate securely with your legal team. Enhance client satisfaction through transparent and accessible service delivery.",
+    icon: Users
   },
   {
-    title: "Automated Case Routing",
-    description: "You can automate the routing of cases to the right department or person for resolution, based on predefined rules and criteria. You can also assign cases manually or reassign them as needed.",
-    component: Ict
+    title: "Customizable Workflows",
+    description: "Design and implement tailored processes for each legal service type. Easily assign roles, set responsibilities, and track deadlines while maintaining flexibility to adapt to your firm's specific requirements.",
+    icon: Workflow
   },
   {
-    title: "Collaborative Case Resolution",
-    description: "You can work together with your team members on resolving cases, by sharing information, documents, notes, and feedback. You can also communicate with external stakeholders, such as customers, complainants, or regulators.",
-    component: CaseResolution
+    title: "Efficient Billing System",
+    description: "Automate invoice generation based on case activities, track payments, and maintain clear financial records. Streamline your billing process while ensuring accurate and timely client billing.",
+    icon: Calculator
   },
   {
-    title: "Integrated Communication Tools",
-    description: "You can integrate various communication tools with our solution, such as email, chat, SMS, voice calls, and more. You can also send automated notifications and reminders to keep everyone updated on the case progress.",
-    component: Communication
+    title: "Advanced Security & Compliance",
+    description: "Protect sensitive legal data with robust encryption and access controls. Ensure compliance with legal and data protection standards while maintaining the confidentiality of client information.",
+    icon: Shield
   },
   {
-    title: "Comprehensive Reporting and Analytics",
-    description: "You can generate and view various reports and analytics on your case management performance, such as case volume, resolution time, satisfaction rate, quality score, and more. You can also identify areas for improvement and optimization.",
-    component: Business
+    title: "Performance Analytics",
+    description: "Generate comprehensive reports on case progress, billing efficiency, and client engagement. Leverage powerful insights to optimize operations and enhance client satisfaction through data-driven decision making.",
+    icon: LineChart
   },
   {
-    title: "Security and Compliance",
-    description: "You can ensure the security and compliance of your case data and processes, by using our robust security features and data encryption. You can also comply with relevant regulations and standards, such as GDPR, HIPAA, PCI DSS, etc.",
-    component: Security
+    title: "Multi-Channel Accessibility",
+    description: "Access and manage cases seamlessly across web applications, mobile platforms, and the client portal. Ensure continuous connectivity and efficient case management regardless of location or device.",
+    icon: Scale
   }
 ];
 
-export default function FeaturesSection() {
-  const sectionVariants = {
-    hidden:{
-        opacity: 0,
-    },
-    visible:{
-        opacity: 1,
-        transition: {
-            when: 'beforeChildren',
-            staggerChildren:0.2,
-        }
-    }
-  }
-  
+const FeatureItem = ({ Icon, title, description }) => {
   return (
-    <div className='flex flex-col text-center md:text-left'>
+    <motion.div 
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5 }}
+      className="flex flex-col p-6 hover:bg-gray-50 rounded-xl transition-all duration-300"
+    >
+      <div className="flex items-start space-x-4">
+        <div className="p-3 rounded-lg bg-primary/10 text-primary">
+          <Icon className="w-6 h-6" />
+        </div>
+        <div className="flex-1">
+          <h3 className="text-lg font-semibold text-primary mb-2">{title}</h3>
+          <p className="text-gray-600 leading-relaxed">{description}</p>
+        </div>
+      </div>
+    </motion.div>
+  );
+};
+
+export default function FeaturesSection() {
+  return (
+    <section className="py-10">
       <SectionHeader text={'Key features and benefits'}/>
-      <motion.div
-        variants={sectionVariants}
-        initial="hidden"
-        whileInView="visible"  
-        className='grid grid-cols-1 md:grid-cols-2 items-center justify-center p-10 lg:px-20 md:gap-2'>
-        {featuresData.map((feature, index) => (
-          <FeatureItem 
-            key={index}
-            Component={feature.component} 
-            title={feature.title}
-            description={feature.description}
-          />
-        ))}
-      </motion.div>
-    </div>
+      <div className="px-10 mx-auto">
+        <motion.div 
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+          className="text-center mb-5"
+        >
+          <p className="font-medium mx-auto">
+            Our Legal Management System provides comprehensive tools and features designed to streamline your legal operations and enhance client service delivery.
+          </p>
+        </motion.div>
+        
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6">
+          {featuresData.map((feature, index) => (
+            <FeatureItem
+              key={index}
+              Icon={feature.icon}
+              title={feature.title}
+              description={feature.description}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
   );
 }
