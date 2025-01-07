@@ -1,82 +1,10 @@
 [
     {
       "id": 1,
-      "title": "Senior Full-Stack Software Developer",
-      "location": "Nairobi, Kenya",
-      "applicationDeadline": "Friday, June 28 2024",
-      "date": "2024-05-29",
-      "content": [
-        {
-          "type": "heading",
-          "level": 2,
-          "content": "Company Overview"
-        },
-        {
-          "type": "paragraph",
-          "content": "Info Gain Consulting (IGC) is a Capability Maturity Model Integration (CMMI) Level 3-appraised, 8(a) certified Small Business headquartered in the Washington, DC area. We have operations in Kenya since 2016. IGC is a leading<a href=\"/#solutions\"> <strong>Technology Consulting and Program Management</strong></a> company specializing in solving business problems using technology. We are committed to delivering innovative solutions that drive the success of our clients. Our team values creativity, collaboration, and continuous learning, and we are looking for a talented Senior Full-Stack Software Developer to join our growing team."
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "content": "Job Summary"
-        },
-        {
-          "type": "paragraph",
-          "content": "As a Senior Full-Stack Software Developer at IGC, you will play a pivotal role in designing, developing, and maintaining high-quality software solutions. You will work closely with cross-functional teams to deliver robust and scalable applications that meet our clients' needs. Your expertise in both front-end and back-end development will be crucial in driving our technical projects forward."
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "content": "Key Responsibilities"
-        },
-        {
-          "type": "paragraph",
-          "content": "<strong>Design and Development:</strong> Lead the design, development, and implementation of web applications and services from concept to deployment.<br><strong>Front-End Development:</strong> Create responsive and user-friendly web interfaces using modern frameworks and libraries such as React, Angular, or Vue.js.<br><strong>Back-End Development:</strong> Develop scalable server-side applications and APIs using technologies such as Node.js, Python, Ruby on Rails, or Java.<br><strong>Database Management:</strong> Design and manage relational and NoSQL databases, ensuring data integrity and performance optimization.<br><strong>Code Quality:</strong> Write clean, maintainable, and well-documented code, following best practices and coding standards.<br><strong>Technical Leadership:</strong> Mentor junior developers, conduct code reviews, and provide guidance on best practices and architectural decisions.<br><strong>Collaboration:</strong> Work closely with product managers, designers, and other stakeholders to gather requirements, define technical specifications, and deliver high-quality solutions.<br><strong>Testing and Debugging:</strong> Develop and maintain automated tests, conduct manual testing, and debug complex issues to ensure software reliability.<br><strong>Continuous Improvement:</strong> Stay up-to-date with emerging technologies, industry trends, and best practices to continuously improve our development processes and tools."
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "content": "Qualifications"
-        },
-        {
-          "type": "paragraph",
-          "content": "<strong>Education:</strong> Bachelor's or Master’s degree in Computer Science, Engineering, or a related field.<br><strong>Experience:</strong> Minimum of 5 years of experience in full-stack software development.<br><strong>Technical Skills:</strong><br> <strong>Proficiency in front-end technologies:</strong> HTML, CSS, JavaScript, and modern frameworks (React, Angular, Vue.js).<br> <strong>Strong back-end development skills:</strong> in languages such as Node.js, Python, Ruby, or Java.<br> <strong>Experience with database design and management:</strong> (SQL, NoSQL).<br> <strong>Familiarity with version control systems:</strong> (e.g., Git).<br> <strong>Knowledge of cloud platforms:</strong> (AWS, Azure, GCP) and containerization (Docker, Kubernetes).<br><strong>Soft Skills:</strong><br> <strong>Excellent problem-solving and analytical skills.</strong><br> <strong>Strong communication and collaboration abilities.</strong><br> <strong>Ability to work independently and as part of a team.</strong><br> <strong>Leadership and mentoring capabilities.</strong>"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "content": "Preferred Qualifications"
-        },
-        {
-          "type": "paragraph",
-          "content": "• Experience with microservices architecture.<br>• Familiarity with DevOps practices and CI/CD pipelines.<br>• Knowledge of security best practices in software development.<br>• Experience with Agile/Scrum methodologies."
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "content": "What We Offer"
-        },
-        {
-          "type": "paragraph",
-          "content": "Competitive salary and performance-based bonuses.<br>Comprehensive health, dental, and vision insurance.<br>Generous paid time off and holidays.<br>Professional development opportunities and budget for training and conferences.<br>Flexible work hours and remote work options.<br>Collaborative and inclusive work environment."
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "content": "How to Apply"
-        },
-        {
-          "type": "paragraph",
-          "content": "Interested candidates are encouraged to submit their resume, cover letter, and portfolio (if applicable) to <strong>hiring@infogainconsulting.com</strong> with the subject line “Senior Full-Stack Software Developer Application – [Your Name]”."
-        }
-      ]
-    },
-    {
-      "id": 2,
       "title": "Proposal Writing Intern",
       "location": "Nairobi, Kenya",
-      "applicationDeadline": "Thursday, June 20, 2024",
-      "date": "2024-06-11",
+      "applicationDeadline": "Wednesday, January 15, 2025",
+      "date": "2025-01-06",
       "content": [
         {
           "type": "heading",
@@ -178,6 +106,114 @@
           "content": "Take the next step in your career and gain valuable experience in proposal writing. Apply today and become a part of our dedicated and talented team at Info Gain Consulting (IGC)."
         }
       ]
+    },
+    {
+      "id": 2,
+      "title": "Digital Marketing Intern",
+      "location": "Nairobi, Kenya",
+      "applicationDeadline": "Wednesday, January 15, 2025",
+      "date": "2025-01-06",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "content": "Company Overview"
+        },
+        {
+          "type": "paragraph",
+          "content": "Info Gain Consulting (IGC) is a Capability Maturity Model Integration (CMMI) Level 3-appraised, 8(a) certified Small Business headquartered in the Washington, DC area. We have operations in Kenya since 2016. IGC is a leading <strong><a href=\"/#solutions\">Technology Consulting and Program Management</a></strong> company specializing in solving business problems using technology. We are committed to delivering innovative solutions that drive the success of our clients. Our team values creativity, collaboration, and continuous learning, and we are looking for a talented Digital Marketing Intern to join our growing team."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "content": "Job Summary"
+        },
+        {
+          "type": "paragraph",
+          "content": "As a Digital Marketing Intern at IGC, you will play a pivotal role in supporting our digital marketing initiatives and campaigns. You will work closely with our marketing team to create engaging content, manage social media presence, and implement digital marketing strategies. Your creativity and digital marketing skills will be crucial in driving our marketing projects forward."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": "Key Responsibilities"
+        },
+        {
+          "type": "paragraph",
+          "content": "<strong>Content Creation:</strong> Develop and create engaging content for various digital platforms, including website content, blog posts, and marketing materials.<br><strong>Social Media Marketing:</strong> Manage company social media accounts, create and schedule posts, monitor engagement, and analyze performance metrics.<br><strong>Display Advertising:</strong> Assist in creating and managing digital advertising campaigns across various platforms, monitor performance, and optimize for better results.<br><strong>Digital Marketing Campaign Planning:</strong> Support the planning and execution of digital marketing campaigns, track KPIs, and contribute to strategy development.<br><strong>Analytics:</strong> Monitor and analyze marketing metrics and create performance reports.<br><strong>Email Marketing:</strong> Help create and manage email marketing campaigns.<br><strong>Research:</strong> Conduct market research and competitor analysis.<br><strong>Support Activities:</strong> Assist in other marketing activities as needed."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": "Qualifications"
+        },
+        {
+          "type": "paragraph",
+          "content": "<strong>Education:</strong> Completed a degree in Marketing, Digital Marketing, Communications, Business, or a related field.<br><strong>Experience:</strong> Strong understanding of digital marketing principles; prior experience in digital marketing is a plus."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": "Technical Skills"
+        },
+        {
+          "type": "paragraph",
+          "content": "<strong>Proficiency in social media management tools and platforms.</strong><br><strong>Experience with digital marketing analytics tools.</strong><br><strong>Ability to create engaging digital content.</strong>"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": "Soft Skills"
+        },
+        {
+          "type": "paragraph",
+          "content": "<strong>Written & Verbal communication skills.</strong><br><strong>Excellent problem-solving and organizational skills.</strong><br><strong>Strong communication and collaboration abilities.</strong><br><strong>Ability to work independently and as part of a team.</strong>"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": "Preferred Qualifications"
+        },
+        {
+          "type": "paragraph",
+          "content": "• Experience with digital marketing tools and platforms.<br>• Familiarity with SEO and SEM principles.<br>• Experience with content management systems."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": "What We Offer"
+        },
+        {
+          "type": "paragraph",
+          "content": "• Competitive salary.<br>• Generous paid time off and holidays.<br>• Professional development opportunities and budget for training and conferences.<br>• Flexible work hours and remote work options.<br>• Collaborative, inclusive & supportive work environment.<br>• Hands-on experience working on real projects within a dynamic and growing company.<br>• Mentorship and guidance from experienced professionals in the field.<br>• Opportunities to develop and refine your digital marketing skills.<br>• Potential for future full-time employment based on performance and company needs."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": "How to Apply"
+        },
+        {
+          "type": "paragraph",
+          "content": "Interested candidates are encouraged to submit their resume, cover letter, and portfolio to <strong>hiring@infogainconsulting.com</strong> with the subject line 'Digital Marketing Intern Application – [Your Name]'."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": "Equal Opportunity Employer"
+        },
+        {
+          "type": "paragraph",
+          "content": "Info Gain Consulting (IGC) is an equal opportunity employer and values diversity in our workforce. We encourage all qualified individuals to apply."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": "Join Us"
+        },
+        {
+          "type": "paragraph",
+          "content": "Take the next step in your career and gain valuable experience in digital marketing. Apply today and become a part of our dedicated and talented team at Info Gain Consulting (IGC)."
+        }
+      ]
     }
-  ]
+]
   
