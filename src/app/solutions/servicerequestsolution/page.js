@@ -48,6 +48,13 @@ export default function ServiceRequestManagementSolution() {
         <Breadcrumb />
         <ScreenshotSection />
         <BenefitsSection />
+        <CallToAction 
+          className={'bg-primary py-16 px-10 lg:px-20 mx-10 lg:mx-20'} 
+          isLink={true}
+          text={'Explore Our  Service Request Management Solution on Microsoft Marketplace'} 
+          button={'Microsoft Marketplace'} 
+          link={'https://appsource.microsoft.com/en-us/product/dynamics-365/infogainconsulting1579888783808.service_hub_solution'}
+          />
         <FeaturesSection />
         <CallToAction 
           className={'bg-black py-16 px-10 lg:px-20 mx-10 lg:mx-20'}

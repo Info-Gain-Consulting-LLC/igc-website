@@ -42,7 +42,7 @@ const meta ={
     
   };
 
-export default function CaseManagementSolution() {
+export default function LegalManagementSolution() {
   return (
     <main className='flex flex-col'>
         <HeaderSection />
@@ -53,7 +53,7 @@ export default function CaseManagementSolution() {
           isLink={true}
           text={'Explore Our Legal Management Solution on Microsoft Marketplace'} 
           button={'Microsoft Marketplace'} 
-          link={'https://appsource.microsoft.com/en-us/product/dynamics-365/infogainconsulting1579888783808.case_management_gov'}
+          link={'https://appsource.microsoft.com/en-us/product/dynamics-365/infogainconsulting1579888783808.legalmanagementsolution'}
           />
         <ClientSection />
         <HowItWorksSection />
