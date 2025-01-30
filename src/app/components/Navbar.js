@@ -137,6 +137,14 @@ setShowNotification(false);
                             >
                                 Legal Management
                             </motion.div>
+                            <motion.div
+                                variants={navVariants}
+                                whileHover={{x:2}}
+                                onClick={() => handleSolutionClick('clearingandforwardingsolution')}
+                                className="py-2 px-4 text-primary hover:bg-primaryopacity2  cursor-pointer"
+                            >
+                                Clearing and Forwarding
+                            </motion.div>
                         {navs.map((nav, index) => (
                             <motion.div
                                 variants={navVariants}
