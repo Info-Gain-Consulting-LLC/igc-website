@@ -41,7 +41,7 @@ export default function Footer() {
         </div>
         <div className="flex flex-col md:flex-row justify-center relative">
             <div className="relative z-10">
-                <p className="p-5 text-center"> &copy;2024 Info Gain Consulting. All Rights Reserved </p> 
+                <p className="p-5 text-center"> &copy;2025 Info Gain Consulting. All Rights Reserved </p> 
             </div>
             <div className=" flex items-center justify-center gap-1">
                 <LinkedIn className={'h-5 w-5 fill-black hover:fill-white hover:stroke-white cursor-pointer'}/> 
