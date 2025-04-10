@@ -107,7 +107,7 @@ export default function PrivacyPolicy() {
                 <p className='text-primary font-medium py-2 md:text-justify'>
                     If you have any questions or concerns about this Privacy Policy, please contact us at
                 </p>
-                <Link className="pt-2 text-primary font-semibold hover:text-black cursor-pointer z-50" href="https://goo.gl/maps/GtnJWJHzQ7iSVQFW6" target="_blank" rel="noopener">1640 Boro Pl #502<br/>Mclean, VA 22102. USA</Link>
+                <Link className="pt-2 text-primary font-semibold hover:text-black cursor-pointer z-50" href="https://maps.app.goo.gl/iGArzT6vWRK86J9HA" target="_blank" rel="noopener">Parkside Villas<br/>Muthaiga North Road<br/>Nairobi, Kenya</Link>
                 <Link href="tel:+1-703-755-0821 " className=" text-primary font-semibold hover:text-black hover:border-b-white z-50">+1-703-755-0821 </Link>
                 <h3 className='text-primary font-semibold cursor-pointer'>ask@momentum.biz</h3>
             </div>
