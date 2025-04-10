@@ -65,7 +65,7 @@ export default function TermsAndConditions() {
                         <span className="font-bold">Effective Date: 01/04/2025</span>
                     </p>
                     <p className='text-primary font-medium md:text-justify mt-4'>
-                        Welcome to the IGC Contract Management System (the "Application"), developed by Info Gain Consulting ("we", "us", "our") and delivered via the Microsoft Dynamics 365 platform. By accessing or using this Application, you ("User", "you") agree to be bound by the following Terms and Conditions.
+                        Welcome to the IGC Contract Management System (the &quot;Application&quot;), developed by Info Gain Consulting (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) and delivered via the Microsoft Dynamics 365 platform. By accessing or using this Application, you (&quot;User&quot;, &quot;you&quot;) agree to be bound by the following Terms and Conditions.
                     </p>
                 </div>
 
