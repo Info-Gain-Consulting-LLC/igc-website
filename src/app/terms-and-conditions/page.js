@@ -89,12 +89,12 @@ export default function TermsAndConditions() {
 
                 <ParagraphHeader text={'3. Data and Privacy'} />
                 <p className='text-primary font-medium py-2 md:text-justify'>
-                    All data entered and processed through the Application remains the property of the user or client organization. We are committed to maintaining the confidentiality and security of such data in accordance with Microsoft's compliance standards and applicable data protection laws.
+                    All data entered and processed through the Application remains the property of the user or client organization. We are committed to maintaining the confidentiality and security of such data in accordance with Microsoft&apos;s compliance standards and applicable data protection laws.
                 </p>
 
                 <ParagraphHeader text={'4. Integration with Microsoft Services'} />
                 <p className='text-primary font-medium py-2 md:text-justify'>
-                    This Application is built on PowerApps Model-Driven apps and utilizes components of Microsoft Dataverse and Dynamics 365 Customer Service. Use of Microsoft services is subject to Microsoft's own Terms of Use and Service Level Agreements. Users must ensure appropriate licensing through Microsoft 365.
+                    This Application is built on PowerApps Model-Driven apps and utilizes components of Microsoft Dataverse and Dynamics 365 Customer Service. Use of Microsoft services is subject to Microsoft&apos;s own Terms of Use and Service Level Agreements. Users must ensure appropriate licensing through Microsoft 365.
                 </p>
 
                 <ParagraphHeader text={'5. Intellectual Property'} />
