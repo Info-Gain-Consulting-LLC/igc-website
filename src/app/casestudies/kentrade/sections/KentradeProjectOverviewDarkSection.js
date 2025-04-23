@@ -39,7 +39,6 @@ export default function KentradeProjectOverviewDarkSection() {
             initial="hidden"
             whileInView="visible"
             className='flex flex-col gap-5 md:w-1/2'>
-            <p>The primary problems identified included:</p>
             <ul className='list-disc list-inside'>
                 <li>Situational Analysis: Info Gain conducted detailed questionnaires, workshops, and site surveys to understand the current operations at KenTrade and its PGAs. </li>
                 <li>Gap Analysis: The current state of the system was compared to the desired state, identifying key gaps in system performance, integration needs, and ICT capacity.</li>
