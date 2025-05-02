@@ -1,4 +1,5 @@
 import { Montserrat } from 'next/font/google'
+import { GoogleAnalytics } from '@next/third-parties/google'
 import "./globals.css";
 
 //Components
@@ -8,7 +9,7 @@ import { WEBSITE_HOST_URL } from './lib/constants';
 
 const montserrat = Montserrat({ subsets: ['latin'] })
 
-const meta ={
+const meta = {
   title: "Info Gain Consulting",
   description: "Official Site for Info Gain Consulting KE Solutions",
   image: `${WEBSITE_HOST_URL}/igcmeta.png`
@@ -39,12 +40,15 @@ export const metadata = {
   alternatives: {
     canonical: WEBSITE_HOST_URL
   }
-  
+
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <GoogleAnalytics gtmId="AW-1020992012" />
+      </head>
       <body className={montserrat.className}>
         <Navbar />
         {children}
