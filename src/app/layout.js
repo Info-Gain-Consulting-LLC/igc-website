@@ -46,10 +46,8 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <head>
-        <GoogleAnalytics gtmId="AW-1020992012" />
-      </head>
       <body className={montserrat.className}>
+        <GoogleAnalytics gtmId="AW-1020992012" />
         <Navbar />
         {children}
         <Footer />
