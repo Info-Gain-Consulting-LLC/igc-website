@@ -89,7 +89,7 @@ export default function TestimonialSpotlight({ clients }) {
               
               <div className="flex-1 z-10">
                 <p className="text-lg md:text-xl italic font-medium text-gray-700">
-                  "{clients[featuredIndex].testimonial}"
+                &quot;{clients[featuredIndex].testimonial}&quot;
                 </p>
                 <div className="mt-4 flex flex-col">
                   <span className="text-primary font-bold">

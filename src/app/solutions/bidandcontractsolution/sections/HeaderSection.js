@@ -60,7 +60,7 @@ export default function HeaderSection() {
                     whileInView="visible"
                     className='flex flex-col justify-center lg:w-3/4 gap-10 px-10 lg:px-20'
                 >
-                    <h4 className='text-xl font-semibold'>Welcome to Info Gain Consulting's revolutionary Bid and Contract Management solution, your ultimate tool for streamlining procurement processes.</h4>
+                    <h4 className='text-xl font-semibold'>Welcome to Info Gain Consulting&apos;s revolutionary Bid and Contract Management solution, your ultimate tool for streamlining procurement processes.</h4>
                     <Button type='SECONDARY' className={'text-black lg:w-1/3 xl:w-1/5 hover:bg-primary hover:text-white hover:border-2 hover:border-white'} name={'Request a Demo'} onClick={() => setShowContact(true)} />
                 </motion.div>
                 {showContact && <ContactUs setShowContact={setShowContact} handleFormSubmit={handleFormSubmit} />}
