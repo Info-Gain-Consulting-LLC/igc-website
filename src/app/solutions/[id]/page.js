@@ -8,7 +8,8 @@ import { WEBSITE_HOST_URL } from '@/app/lib/constants';
 import SolutionsContent from '@/app/components/SolutionsContent';
 import RequestDemo from '@/app/components/RequestDemo';
 
-export async function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   // Read route params
   const id = params.id;
 
@@ -81,7 +82,8 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export default function Page({params}) {
+export default async function Page(props) {
+  const params = await props.params;
   const solutionId = params.id;
 
   // Find the selected solution data from the solutionsData array based on the solutionId

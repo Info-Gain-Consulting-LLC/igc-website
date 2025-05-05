@@ -8,71 +8,38 @@ import SolutionsContent from '@/app/components/SolutionsContent';
 import { WEBSITE_HOST_URL } from '@/app/lib/constants';
 import JobDetailsHeader from '@/app/components/JobDetailsHeader';
 
-export async function generateMetadata({ params }) {
-    // Read route params
-    const id = params.id;
+export async function generateMetadata(props) {
+  const params = await props.params;
+  // Read route params
+  const id = params.id;
 
-    // Fetch data
-    const selectedJob = jobs.find(
-      (job) => job.id === parseInt(id)
-    );
-  
-    // Check if the Job is not found
-    if (!selectedJob) {
-      return {
+  // Fetch data
+  const selectedJob = jobs.find(
+    (job) => job.id === parseInt(id)
+  );
+
+  // Check if the Job is not found
+  if (!selectedJob) {
+    return {
+      title: 'Job Not Found',
+      description: 'The requested Job does not exist.',
+      openGraph: {
         title: 'Job Not Found',
         description: 'The requested Job does not exist.',
-        openGraph: {
-          title: 'Job Not Found',
-          description: 'The requested Job does not exist.',
-          type: 'website',
-          locale: 'en_US',
-          url: WEBSITE_HOST_URL,
-          site_name: 'Info Gain Consulting',
-          images: [
-            {
-              url: `${WEBSITE_HOST_URL}/igcmeta.png`,
-            }
-          ]
-        },
-        twitter: {
-          title: 'Job Not Found',
-          description: 'The requested Job does not exist.',
-          images: `${WEBSITE_HOST_URL}/igcmeta.png`,
-          card: 'summary_large_image',
-        },
-        alternatives: {
-          canonical: WEBSITE_HOST_URL
-        }
-      };
-    }
-  
-    const meta = {
-      title: `Info Gain Consulting ${selectedJob.title}`,
-      description: selectedJob.title + 'Role Details',
-      image: `${WEBSITE_HOST_URL}/igcmeta.png`
-    };
-  
-    return {
-      title: meta.title,
-      description: meta.description,
-      openGraph: {
-        title: meta.title,
-        description: meta.description,
         type: 'website',
         locale: 'en_US',
-        url: `${WEBSITE_HOST_URL}/careers/${id}`,
-        site_name: meta.title,
+        url: WEBSITE_HOST_URL,
+        site_name: 'Info Gain Consulting',
         images: [
           {
-            url: meta.image,
+            url: `${WEBSITE_HOST_URL}/igcmeta.png`,
           }
         ]
       },
       twitter: {
-        title: meta.title,
-        description: meta.description,
-        images: meta.image,
+        title: 'Job Not Found',
+        description: 'The requested Job does not exist.',
+        images: `${WEBSITE_HOST_URL}/igcmeta.png`,
         card: 'summary_large_image',
       },
       alternatives: {
@@ -80,11 +47,46 @@ export async function generateMetadata({ params }) {
       }
     };
   }
-export default function page({params}) {
-    const id = params.id;
-    const selectedJob = jobs.find(
-        (job) => job.id === parseInt(id)
-      );
+
+  const meta = {
+    title: `Info Gain Consulting ${selectedJob.title}`,
+    description: selectedJob.title + 'Role Details',
+    image: `${WEBSITE_HOST_URL}/igcmeta.png`
+  };
+
+  return {
+    title: meta.title,
+    description: meta.description,
+    openGraph: {
+      title: meta.title,
+      description: meta.description,
+      type: 'website',
+      locale: 'en_US',
+      url: `${WEBSITE_HOST_URL}/careers/${id}`,
+      site_name: meta.title,
+      images: [
+        {
+          url: meta.image,
+        }
+      ]
+    },
+    twitter: {
+      title: meta.title,
+      description: meta.description,
+      images: meta.image,
+      card: 'summary_large_image',
+    },
+    alternatives: {
+      canonical: WEBSITE_HOST_URL
+    }
+  };
+}
+export default async function page(props) {
+  const params = await props.params;
+  const id = params.id;
+  const selectedJob = jobs.find(
+      (job) => job.id === parseInt(id)
+    );
   return (
     <main className="flex flex-col">
         <div className="relative overflow-hidden md:h-[300px]">
