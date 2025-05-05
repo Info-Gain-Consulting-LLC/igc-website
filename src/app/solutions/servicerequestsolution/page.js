@@ -1,3 +1,4 @@
+// src/app/solutions/servicerequestsolution/page.js
 import { WEBSITE_HOST_URL } from '@/app/lib/constants';
 import React from 'react'
 import HeaderSection from './sections/HeaderSection';
@@ -7,6 +8,8 @@ import ScreenshotSection from './sections/ScreenshotSection';
 import BenefitsSection from './sections/BenefitsSection';
 import FeaturesSection from './sections/FeaturesSection';
 import FAQsSection from './sections/FAQsSection';
+import TestimonialSpotlight from '@/app/components/TestimonialSpotlight';
+import clientsData from '@/app/data/clients'; // Import clients data
 
 const meta ={
     title: "Info Gain Consulting Service Request Management Solution",
@@ -42,6 +45,9 @@ const meta ={
   };
 
 export default function ServiceRequestManagementSolution() {
+  // Get clients for this specific solution
+  const solutionClients = clientsData.servicerequestsolution;
+  
   return (
     <main className='flex flex-col'>
         <HeaderSection />
@@ -51,11 +57,13 @@ export default function ServiceRequestManagementSolution() {
         <CallToAction 
           className={'bg-primary py-16 px-10 lg:px-20 mx-10 lg:mx-20'} 
           isLink={true}
-          text={'Explore Our  Service Request Management Solution on Microsoft Marketplace'} 
+          text={'Explore Our Service Request Management Solution on Microsoft Marketplace'} 
           button={'Microsoft Marketplace'} 
           link={'https://appsource.microsoft.com/en-us/product/dynamics-365/infogainconsulting1579888783808.service_hub_solution'}
           />
         <FeaturesSection />
+        {/* Add the testimonial spotlight section */}
+        <TestimonialSpotlight clients={solutionClients} />
         <CallToAction 
           className={'bg-black py-16 px-10 lg:px-20 mx-10 lg:mx-20'}
           isLink={false}

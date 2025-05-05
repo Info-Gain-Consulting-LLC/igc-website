@@ -1,3 +1,4 @@
+// src/app/solutions/legalmanagementsolution/page.js
 import React from 'react'
 import HeaderSection from './sections/HeaderSection'
 import ScreenshotSection from './sections/ScreenshotSection'
@@ -8,6 +9,8 @@ import ClientSection from './sections/ClientSection';
 import HowItWorksSection from './sections/HowItWorksSection';
 import FAQsSection from './sections/FAQsSection';
 import Breadcrumb from '@/app/components/Breadcrumb';
+import TestimonialSpotlight from '@/app/components/TestimonialSpotlight';
+import clientsData from '@/app/data/clients'; // Import clients data
 
 const meta ={
     title: "Info Gain Consulting Legal Management Solution",
@@ -43,6 +46,9 @@ const meta ={
   };
 
 export default function LegalManagementSolution() {
+  // Get clients for this specific solution
+  const solutionClients = clientsData.legalmanagementsolution;
+  
   return (
     <main className='flex flex-col'>
         <HeaderSection />
@@ -57,6 +63,8 @@ export default function LegalManagementSolution() {
           />
         <ClientSection />
         <HowItWorksSection />
+        {/* Add the testimonial spotlight section */}
+        <TestimonialSpotlight clients={solutionClients} />
         <CallToAction 
           className={'bg-black py-16 px-10 lg:px-20 mx-10 lg:mx-20'}
           isLink={false}
