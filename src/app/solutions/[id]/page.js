@@ -29,7 +29,7 @@ export async function generateMetadata(props) {
         type: 'website',
         locale: 'en_US',
         url: WEBSITE_HOST_URL,
-        site_name: 'Info Gain Consulting',
+        siteName: 'Info Gain Consulting',
         images: [
           {
             url: `${WEBSITE_HOST_URL}/igcmeta.png`,
@@ -42,7 +42,7 @@ export async function generateMetadata(props) {
         images: `${WEBSITE_HOST_URL}/igcmeta.png`,
         card: 'summary_large_image',
       },
-      alternatives: {
+      alternates: {
         canonical: WEBSITE_HOST_URL
       }
     };
@@ -63,7 +63,7 @@ export async function generateMetadata(props) {
       type: 'website',
       locale: 'en_US',
       url: `${WEBSITE_HOST_URL}/solutions/${id}`,
-      site_name: meta.title,
+      siteName: meta.title,
       images: [
         {
           url: meta.image,
@@ -73,10 +73,10 @@ export async function generateMetadata(props) {
     twitter: {
       title: meta.title,
       description: meta.description,
-      images: meta.image,
+      images: [meta.image],
       card: 'summary_large_image',
     },
-    alternatives: {
+    alternates: {
       canonical: WEBSITE_HOST_URL
     }
   };

@@ -25,7 +25,7 @@ export const metadata = {
     type: 'website',
     locale: 'en_US',
     url: `${WEBSITE_HOST_URL}/casestudies/ipoa`,
-    site_name: meta.title,
+    siteName: meta.title,
     images: [
       {
         url: meta.image,
@@ -35,10 +35,10 @@ export const metadata = {
   twitter: {
     title: meta.title,
     description: meta.description,
-    images: meta.image,
+    images: [meta.image],
     card: 'summary_large_image',
   },
-  alternatives: {
+  alternates: {
     canonical: WEBSITE_HOST_URL
   }
   

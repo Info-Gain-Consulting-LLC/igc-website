@@ -24,7 +24,7 @@ export const metadata = {
     type: 'website',
     locale: 'en_US',
     url: WEBSITE_HOST_URL,
-    site_name: meta.title,
+    siteName: meta.title, // Changed from siteName to siteName for Next.js 15
     images: [
       {
         url: meta.image,
@@ -34,13 +34,12 @@ export const metadata = {
   twitter: {
     title: meta.title,
     description: meta.description,
-    images: meta.image,
+    images: [meta.image],
     card: 'summary_large_image',
   },
-  alternatives: {
+  alternates: { // Changed from alternates to alternates for Next.js 15
     canonical: WEBSITE_HOST_URL
   }
-
 };
 
 export default function RootLayout({ children }) {

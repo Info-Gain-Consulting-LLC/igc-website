@@ -1,11 +1,8 @@
 "use client";
 import { useEffect, useState } from "react";
-import { NextSeo } from 'next-seo';
 import { motion } from "framer-motion"
-//import Video from 'next-video';
 import Image from "next/image";
 import Hero from "../../public/Images/hero.jpg"
-//import CompanyProfile from "../../videos/IGCCompanyProfile.mp4"
 import SolutionsCard from "./components/SolutionsCard";
 import SectionHeader from "./components/SectionHeader";
 import ContactForm from "./components/ContactForm";
@@ -48,13 +45,10 @@ export default function Home() {
   const handleCloseClick = () => {
     setShowNotification(false);
   }
+  
   return (
     <main className="flex flex-col">
-      <NextSeo
-            title="Info Gain Consulting Kenya Solutions"
-            description="Official Site for Info Gain Consulting KE Solutions"
-        />
-     <div className="relative overflow-hidden md:h-[200px] xl:h-[300px]">
+      <div className="relative overflow-hidden md:h-[200px] xl:h-[300px]">
         <Image
           src={Hero}
           className="w-full"
@@ -84,7 +78,6 @@ export default function Home() {
             </div>
             <div className="md:w-1/2 mt-6 md:mt-0">
               <div className="flex justify-center w-full">
-                {/*<Video src={CompanyProfile} accentColor="#394B90" className=' max-w-[50vw]'/>*/}
                 <YoutubeEmbed embedId="uIq9JCmNE-c?si=osqMUOSxzMqu-M7c"/>
               </div>
             </div>
@@ -131,12 +124,12 @@ export default function Home() {
             link={'/solutions/clearingandforwardingsolution'}
           />
           {solutions.map((solution) => {
-            const Icon = iconComponents[solution.icon];
+            const IconComponent = iconComponents[solution.icon];
             return (
                 <SolutionsCard
                   key={solution.id}
                   id={solution.id}
-                  icon={<Icon className="h-12 w-12 stroke-primary group-hover/card:stroke-white" />}
+                  icon={<IconComponent className="h-12 w-12 stroke-primary group-hover/card:stroke-white" />}
                   title={solution.title}
                   description={solution.description}
                   link={`/solutions/${solution.id}`}
@@ -150,7 +143,7 @@ export default function Home() {
       <ContactForm onFormSubmit={handleFormSubmit} />
       {showContact && <ContactUs handleFormSubmit={handleFormSubmit} setShowContact={setShowContact} /> }
     </div>
-    {showNotification && <MessageNotification handleCloseClick={()=>handleCloseClick()} />}
+    {showNotification && <MessageNotification handleCloseClick={handleCloseClick} />}
     </main>
   );
 }

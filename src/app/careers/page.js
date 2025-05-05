@@ -22,7 +22,7 @@ const meta ={
       type: 'website',
       locale: 'en_US',
       url: `${WEBSITE_HOST_URL}/careers`,
-      site_name: meta.title,
+      siteName: meta.title,
       images: [
         {
           url: meta.image,
@@ -32,10 +32,10 @@ const meta ={
     twitter: {
       title: meta.title,
       description: meta.description,
-      images: meta.image,
+      images: [meta.image],
       card: 'summary_large_image',
     },
-    alternatives: {
+    alternates: {
       canonical: WEBSITE_HOST_URL
     }
     
