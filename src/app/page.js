@@ -103,6 +103,20 @@ export default function Home() {
             link={'/solutions/casemanagementsolution'}
           />
           <SolutionsCard
+            id={2}
+            icon={<Bid className="h-12 w-12 stroke-primary group-hover/card:stroke-white" />}
+            title={'Bid and Contract'}
+            description={'Welcome to Info Gain Consulting revolutionary Bid and Contract Management solution, your ultimate tool for streamlining procurement processes.'}
+            link={'/solutions/bidandcontractsolution'}
+          />
+          <SolutionsCard
+            id={3}
+            icon={<Grants className="h-12 w-12 stroke-primary group-hover/card:stroke-white" />}
+            title={'Sub-Delegation and Grants'}
+            description={'Discover the Sub-Delegation and Grants Solution: Revolutionizing project management with Microsoft technology for streamlined grant processes.'}
+            link={'/solutions/subdelegationandgrantssolution'}
+          />
+          <SolutionsCard
             id={4}
             icon={<Service className="h-12 w-12 stroke-primary group-hover/card:stroke-white" />}
             title={'Service Request'}

@@ -124,6 +124,22 @@ setShowNotification(false);
                             <motion.div
                                 variants={navVariants}
                                 whileHover={{x:2}}
+                                onClick={() => handleSolutionClick('bidandcontractsolution')}
+                                className="py-2 px-4 text-primary hover:bg-primaryopacity2  cursor-pointer"
+                            >
+                                Bid and Contract
+                            </motion.div>
+                            <motion.div
+                                variants={navVariants}
+                                whileHover={{x:2}}
+                                onClick={() => handleSolutionClick('subdelegationandgrantssolution')}
+                                className="py-2 px-4 text-primary hover:bg-primaryopacity2  cursor-pointer"
+                            >
+                                Sub-Delegation and Grants
+                            </motion.div>
+                            <motion.div
+                                variants={navVariants}
+                                whileHover={{x:2}}
                                 onClick={() => handleSolutionClick('servicerequestsolution')}
                                 className="py-2 px-4 text-primary hover:bg-primaryopacity2  cursor-pointer"
                             >
@@ -279,10 +295,42 @@ setShowNotification(false);
                         <motion.div
                             variants={navVariants}
                             whileHover={{x:2}}
+                            onClick={() => handleSolutionClick('bidandcontractsolution')}
+                            className="py-2 px-4 text-primary hover:text-black cursor-pointer"
+                          >
+                              Bid and Contract
+                          </motion.div>
+                        <motion.div
+                            variants={navVariants}
+                            whileHover={{x:2}}
+                            onClick={() => handleSolutionClick('subdelegationandgrantssolution')}
+                            className="py-2 px-4 text-primary hover:text-black cursor-pointer"
+                          >
+                              Sub-Delegation and Grants
+                          </motion.div>
+                        <motion.div
+                            variants={navVariants}
+                            whileHover={{x:2}}
                             onClick={() => handleSolutionClick('servicerequestsolution')}
                             className="py-2 px-4 text-primary hover:text-black cursor-pointer"
                           >
                               Service Request
+                          </motion.div>
+                        <motion.div
+                            variants={navVariants}
+                            whileHover={{x:2}}
+                            onClick={() => handleSolutionClick('legalmanagementsolution')}
+                            className="py-2 px-4 text-primary hover:text-black cursor-pointer"
+                          >
+                              Legal Management
+                          </motion.div>
+                        <motion.div
+                            variants={navVariants}
+                            whileHover={{x:2}}
+                            onClick={() => handleSolutionClick('clearingandforwardingsolution')}
+                            className="py-2 px-4 text-primary hover:text-black cursor-pointer"
+                          >
+                              Clearing and Forwarding
                           </motion.div>
                       {navs.map((nav, index) => (
                           <motion.div

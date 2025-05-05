@@ -1,0 +1,71 @@
+"use client"
+import Button from '@/app/components/Button'
+import ContactUs from '@/app/components/ContactUs';
+import MessageNotification from '@/app/components/MessageNotification';
+import React, { useState } from 'react'
+import { motion } from "framer-motion"
+import SectionHeader from '@/app/components/SectionHeader';
+import Image from 'next/image'
+import backgroundImage from '../../../../../public/Images/bidandcontract.jpg'
+
+export default function HeaderSection() {
+    const [showContact, setShowContact] = useState(false);
+    const [showNotification, setShowNotification] = useState(false);
+
+    const handleFormSubmit = () => {
+        // Show the notification after form submission
+        setShowContact(false);
+        setShowNotification(true);
+    };
+
+    const handleCloseClick = () => {
+        setShowNotification(false);
+    };
+
+    const sectionVariants = {
+        hidden: {
+            opacity: 0,
+            y: '-100px',
+        },
+        visible: {
+            opacity: 1,
+            y: 0,
+            transition: {
+                duration: 1.5,
+                delay: 0.2,
+                when: 'beforeChildren',
+                staggerChildren: 0.2,
+            }
+        }
+    };
+
+    return (
+        <div className='relative flex flex-col text-white text-center md:text-left py-16 gap-10'>
+            {/* Background Image */}
+            <Image 
+                src={backgroundImage} 
+                alt="Background Image"
+                layout="fill" 
+                objectFit="cover" 
+                quality={100}
+                className='z-0'
+            />
+            {/* Overlay */}
+            <div className='absolute inset-0 bg-primary opacity-70 z-10'></div>
+            <div className='relative z-20'>
+                <SectionHeader text={'Bid and Contract Management Solution'} className={'text-white'} />
+                <motion.div
+                    variants={sectionVariants}
+                    initial="hidden"
+                    whileInView="visible"
+                    className='flex flex-col justify-center lg:w-3/4 gap-10 px-10 lg:px-20'
+                >
+                    <h4 className='text-xl font-semibold'>Welcome to Info Gain Consulting's revolutionary Bid and Contract Management solution, your ultimate tool for streamlining procurement processes.</h4>
+                    <Button type='SECONDARY' className={'text-black lg:w-1/3 xl:w-1/5 hover:bg-primary hover:text-white hover:border-2 hover:border-white'} name={'Request a Demo'} onClick={() => setShowContact(true)} />
+                </motion.div>
+                {showContact && <ContactUs setShowContact={setShowContact} handleFormSubmit={handleFormSubmit} />}
+                {showNotification && <MessageNotification handleCloseClick={handleCloseClick} />}
+            </div>
+        </div>
+    )
+}

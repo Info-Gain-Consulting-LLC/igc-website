@@ -64,8 +64,7 @@ export default function CaseManagementSolution() {
           />
         <ClientSection />
         <HowItWorksSection />
-        {/* Add the testimonial spotlight section */}
-        <TestimonialSpotlight clients={solutionClients} />
+        {/* <TestimonialSpotlight clients={solutionClients} /> */}
         <CallToAction 
           className={'bg-black py-16 px-10 lg:px-20 mx-10 lg:mx-20'}
           isLink={false}
