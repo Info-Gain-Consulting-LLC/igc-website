@@ -137,6 +137,13 @@ export default function Home() {
             description={'Our Clearing and Forwarding Management System is a comprehensive platform designed to streamline cargo handling processes and automate documentation workflows'}
             link={'/solutions/clearingandforwardingsolution'}
           />
+          <SolutionsCard
+            id={6}
+            icon={<Business className="h-12 w-12 stroke-1 stroke-primary group-hover/card:stroke-white" />}
+            title={'Business Process Improvement'}
+            description={'Offering enhanced workflows through process reviews, software recommendations, and performance gap analyses.'}
+            link={'/solutions/businessprocessimprovement'}
+          />
           {solutions.map((solution) => {
             const IconComponent = iconComponents[solution.icon];
             return (
