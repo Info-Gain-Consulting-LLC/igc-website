@@ -60,7 +60,7 @@ export default function HeaderSection() {
                     whileInView="visible"
                     className='flex flex-col justify-center lg:w-3/4 gap-10 px-10 lg:px-20'
                 >
-                    <h4 className='text-xl font-semibold'>Comprehensive IT infrastructure solutions including data center setup, disaster recovery planning, and equipment installation to ensure your organization's technological resilience.</h4>
+                    <h4 className='text-xl font-semibold'>Comprehensive IT infrastructure solutions including data center setup, disaster recovery planning, and equipment installation to ensure your organization&apos;s technological resilience.</h4>
                     
                     <div className='grid grid-cols-1 sm:grid-cols-3 gap-6 text-center mt-6'>
                         <div className='bg-white/20 backdrop-blur-sm rounded-lg p-4 shadow-lg'>
