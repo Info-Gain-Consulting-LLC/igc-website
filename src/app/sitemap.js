@@ -24,6 +24,7 @@ export default function sitemap() {
         '/solutions/subdelegationandgrantssolution',
         '/solutions/legalmanagementsolution',
         '/solutions/clearingandforwardingsolution',
+        '/solutions/ictinfrastructure',
         '/solutions/businessprocessimprovement',
         '/casestudies',
         '/casestudies/ipoa',

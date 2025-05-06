@@ -1,42 +1,5 @@
 {
     "solutions": [
-      {
-        "id": 5,
-        "title": "ICT Infrastructure",
-        "icon": "ict",
-        "description": "Offering comprehensive IT infrastructure solutions including data center setup and equipment installation.",
-        "date": "2024-04-05",
-        "sections": [
-          {
-            "type": "heading",
-            "level": 3,
-            "content": "Data Center and Disaster Recovery Sites"
-          },
-          {
-            "type": "paragraph",
-            "content": "Our ICT Infrastructure service encompasses the construction and maintenance of robust data centers and disaster recovery sites. These facilities are designed to ensure the continuous operation of critical IT systems, even in the event of unexpected disruptions or disasters. We employ cutting-edge technologies and best practices to create resilient infrastructure that meets the highest standards of reliability and security."
-          },
-          
-          {
-            "type": "heading",
-            "level": 3,
-            "content": "Equipment Installation"
-          },
-          {
-            "type": "paragraph",
-            "content": "We specialize in the installation and configuration of a wide range of IT equipment, including servers, storage solutions, firewalls, routers, switches, power supply units, cooling systems, and networking devices. Our experienced technicians ensure that all equipment is set up correctly and optimized for performance, allowing your organization to leverage technology effectively to achieve its objectives."
-          },
-          {
-            "type": "heading",
-            "level": 3,
-            "content": "Infrastructure Assessment"
-          },
-          {
-            "type": "paragraph",
-            "content": "As part of our ICT Infrastructure service, we conduct comprehensive assessments of existing IT infrastructure to identify strengths, weaknesses, and areas for improvement. Our experts analyze factors such as system performance, security vulnerabilities, scalability, and compliance with industry standards. Based on our findings, we provide tailored recommendations to optimize and enhance your infrastructure to meet your organization's evolving needs."
-          }
-        ]
-      }
     ]
   }
   

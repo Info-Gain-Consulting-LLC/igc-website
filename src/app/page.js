@@ -138,6 +138,13 @@ export default function Home() {
             link={'/solutions/clearingandforwardingsolution'}
           />
           <SolutionsCard
+            id={5}
+            icon={<Business className="h-12 w-12 stroke-1 stroke-primary group-hover/card:stroke-white" />}
+            title={'ICT Infrastructure'}
+            description={'Offering comprehensive IT infrastructure solutions including data center setup and equipment installation.'}
+            link={'/solutions/ictinfrastructure'}
+          />
+          <SolutionsCard
             id={6}
             icon={<Business className="h-12 w-12 stroke-1 stroke-primary group-hover/card:stroke-white" />}
             title={'Business Process Improvement'}

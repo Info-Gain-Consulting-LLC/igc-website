@@ -164,6 +164,14 @@ setShowNotification(false);
                             <motion.div
                                 variants={navVariants}
                                 whileHover={{x:2}}
+                                onClick={() => handleSolutionClick('ictinfrastructure')}
+                                className="py-2 px-4 text-primary hover:bg-primaryopacity2  cursor-pointer"
+                            >
+                                ICT Infrastructure
+                            </motion.div>
+                            <motion.div
+                                variants={navVariants}
+                                whileHover={{x:2}}
                                 onClick={() => handleSolutionClick('businessprocessimprovement')}
                                 className="py-2 px-4 text-primary hover:bg-primaryopacity2  cursor-pointer"
                             >
@@ -339,6 +347,14 @@ setShowNotification(false);
                             className="py-2 px-4 text-primary hover:text-black cursor-pointer"
                           >
                               Clearing and Forwarding
+                          </motion.div>
+                        <motion.div
+                            variants={navVariants}
+                            whileHover={{x:2}}
+                            onClick={() => handleSolutionClick('ictinfrastructure')}
+                            className="py-2 px-4 text-primary hover:text-black cursor-pointer"
+                          >
+                              ICT Infrastructure
                           </motion.div>
                         <motion.div
                             variants={navVariants}
