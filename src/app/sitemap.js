@@ -15,7 +15,24 @@ export default function sitemap() {
         lastModified: date,
         changeFrequency: 'daily',
     }))
-    const routes = ['','/solutions','/solutions/casemanagementsolution', '/solutions/servicerequestsolution','/casestudies','/casestudies/ipoa','/casestudies/mowassco','/casestudies/kentrade','/careers','/privacypolicy'].map((route)=>({
+    const routes = [
+        '',
+        '/solutions',
+        '/solutions/casemanagementsolution',
+        '/solutions/bidandcontractsolution', 
+        '/solutions/servicerequestsolution',
+        '/solutions/subdelegationandgrantssolution',
+        '/solutions/legalmanagementsolution',
+        '/solutions/clearingandforwardingsolution',
+        '/solutions/businessprocessimprovement',
+        '/casestudies',
+        '/casestudies/ipoa',
+        '/casestudies/mowassco',
+        '/casestudies/kentrade',
+        '/careers',
+        '/privacypolicy'
+    ]
+    .map((route)=>({
         url: `${WEBSITE_HOST_URL}${route}`,
         lastModified: new Date().toISOString(),
         changeFrequency: 'daily',

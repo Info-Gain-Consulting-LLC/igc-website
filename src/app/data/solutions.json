@@ -36,43 +36,6 @@
             "content": "As part of our ICT Infrastructure service, we conduct comprehensive assessments of existing IT infrastructure to identify strengths, weaknesses, and areas for improvement. Our experts analyze factors such as system performance, security vulnerabilities, scalability, and compliance with industry standards. Based on our findings, we provide tailored recommendations to optimize and enhance your infrastructure to meet your organization's evolving needs."
           }
         ]
-      },
-      {
-        "id": 6,
-        "title": "Business Process Improvement",
-        "icon": "business",
-        "description": "Offering enhanced workflows through process reviews, software recommendations, and performance gap analyses.",
-        "date": "2024-04-05",
-        "sections": [
-          {
-            "type": "heading",
-            "level": 3,
-            "content": "Process Review"
-          },
-          {
-            "type": "paragraph",
-            "content": "Our Business Process Improvement service involves a thorough review of your organization's business processes and workflows. We work closely with your team to document existing processes, identify inefficiencies, and pinpoint areas for improvement. Through detailed analysis and stakeholder consultation, we develop strategies and recommendations to streamline operations, reduce costs, and enhance overall efficiency."
-          },
-          
-          {
-            "type": "heading",
-            "level": 3,
-            "content": "Software System Recommendation"
-          },
-          {
-            "type": "paragraph",
-            "content": "We assist organizations in selecting and implementing software systems that align with their strategic objectives and operational requirements. Our experts conduct technical assessments of available software solutions, evaluating factors such as functionality, scalability, cost-effectiveness, and security. Based on our analysis, we recommend the most suitable software systems tailored to your organization's specific needs, ensuring seamless integration and optimal performance."
-          },
-          {
-            "type": "heading",
-            "level": 3,
-            "content": "Baseline Study and Gap Analysis"
-          },
-          {
-            "type": "paragraph",
-            "content": "As part of our Business Process Improvement service, we conduct baseline studies and gap analyses to identify discrepancies between current and desired performance levels. By benchmarking key performance indicators and comparing them against industry standards and best practices, we uncover areas where improvements are needed. Our comprehensive approach enables us to develop targeted strategies and action plans to bridge the gaps and drive organizational growth and success."
-          }
-        ]
       }
     ]
   }

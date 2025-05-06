@@ -31,7 +31,7 @@ export default function ApproachSection() {
   ];
 
   return (
-    <section className="py-16 px-10 lg:px-20">
+    <section className="py-10 px-10 lg:px-20">
       <SectionHeader text="Our Approach" />
       
       <div className="grid md:grid-cols-2 gap-10 mt-8">
@@ -62,8 +62,7 @@ export default function ApproachSection() {
           <Image
             src={approachImage}
             alt="Business Process Consulting Team"
-            fill
-            className="object-cover"
+            className="object-fit"
           />
           <div className="absolute inset-0 bg-primary/10"></div>
         </motion.div>
