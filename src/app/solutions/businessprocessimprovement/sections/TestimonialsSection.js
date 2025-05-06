@@ -46,7 +46,7 @@ export default function TestimonialsSection() {
               </div>
               
               <p className="text-gray-700 italic mb-6 relative z-10">
-                "{testimonial.quote}"
+              &quot;{testimonial.quote}&quot;
               </p>
               
               <div className="flex items-center gap-3">

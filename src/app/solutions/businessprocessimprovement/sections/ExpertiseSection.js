@@ -137,7 +137,7 @@ export default function ExpertiseSection() {
       >
         <h3 className="text-2xl font-bold text-primary mb-4">Our Consultants</h3>
         <p className="text-gray-700 max-w-4xl mx-auto">
-          Info Gain's business process improvement consultants bring an average of 15+ years of industry experience, combining deep technical expertise with practical implementation knowledge. Our team includes certified professionals in Lean Six Sigma, Business Process Management (BPM), and Change Management, ensuring that you receive expert guidance throughout your transformation journey.
+          Info Gain&apos;s business process improvement consultants bring an average of 15+ years of industry experience, combining deep technical expertise with practical implementation knowledge. Our team includes certified professionals in Lean Six Sigma, Business Process Management (BPM), and Change Management, ensuring that you receive expert guidance throughout your transformation journey.
         </p>
       </motion.div>
     </section>
