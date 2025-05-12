@@ -59,7 +59,7 @@ export default function ClearingAndForwardingManagementSolution() {
           isLink={true}
           text={'Explore Our Clearing and Forwarding Management Solution on Microsoft Marketplace'} 
           button={'Microsoft Marketplace'} 
-          link={'https://appsource.microsoft.com/en-us/product/dynamics-365/infogainconsulting1579888783808.clearingandforwardingmanagementsolution'}
+          link={'https://appsource.microsoft.com/en-us/product/dynamics-365/infogainconsulting1579888783808.clearingandforwardingsolution'}
           />
         <ClientSection />
         <HowItWorksSection />
