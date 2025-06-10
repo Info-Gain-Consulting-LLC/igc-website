@@ -5,8 +5,8 @@ import React from 'react'
 export default function FAQsSection() {
   const faqItems = [
     {
-      question: 'What is the Clearing and Forwarding Management System?',
-      answer: 'The Clearing and Forwarding Management System is a comprehensive platform designed to automate and streamline cargo handling processes. It includes specialized modules for file management, shipping line coordination, documentation handling, cargo tracking, and integrated billing features.',
+      question: 'What is the Cargowise360 System?',
+      answer: 'The Cargowise360 System is a comprehensive platform designed to automate and streamline cargo handling processes. It includes specialized modules for file management, shipping line coordination, documentation handling, cargo tracking, and integrated billing features.',
     },
     {
       question: 'What types of organizations can benefit from this system?',
@@ -34,7 +34,7 @@ export default function FAQsSection() {
     },
     {
       question: 'How accessible is the system across different channels?',
-      answer: 'The Clearing and Forwarding Management System is accessible through multiple channels including web portal, mobile app, email, phone, and secure messaging. Users can access and manage cargo files seamlessly regardless of their location.',
+      answer: 'The Cargowise360 System is accessible through multiple channels including web portal, mobile app, email, phone, and secure messaging. Users can access and manage cargo files seamlessly regardless of their location.',
     },
     {
       question: 'What kind of reporting capabilities are available?',

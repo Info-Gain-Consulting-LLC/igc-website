@@ -133,9 +133,9 @@ export default function Home() {
           <SolutionsCard
             id={8}
             icon={<Truck className="h-12 w-12 stroke-1 stroke-primary group-hover/card:stroke-white" />}
-            title={'Clearing & Forwarding Management'}
-            description={'Our Clearing and Forwarding Management System is a comprehensive platform designed to streamline cargo handling processes and automate documentation workflows'}
-            link={'/solutions/clearingandforwardingsolution'}
+            title={'Cargowise360'}
+            description={'Our Cargowise360 System is a comprehensive platform designed to streamline cargo handling processes and automate documentation workflows'}
+            link={'/solutions/cargowise360'}
           />
           <SolutionsCard
             id={5}

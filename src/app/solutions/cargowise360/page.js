@@ -13,8 +13,8 @@ import TestimonialSpotlight from '@/app/components/TestimonialSpotlight';
 import clientsData from '@/app/data/clients'; // Import clients data
 
 const meta ={
-    title: "Info Gain Consulting Clearing and Forwarding Management Solution",
-    description: "Welcome to our comprehensive Clearing and Forwarding Management Solution, designed to streamline the handling of Clearing and Forwarding matters within your organization or institution.",
+    title: "Info Gain Consulting Cargowise360 Solution",
+    description: "Welcome to our comprehensive Cargowise360 Solution, designed to streamline the handling of Clearing and Forwarding matters within your organization or institution.",
     image: `${WEBSITE_HOST_URL}/Images/cfms.png`
   }
   export const metadata = {
@@ -25,7 +25,7 @@ const meta ={
       description: meta.description,
       type: 'website',
       locale: 'en_US',
-      url: `${WEBSITE_HOST_URL}/solutions/clearingandforwardingmanagementsolution`,
+      url: `${WEBSITE_HOST_URL}/solutions/cargowise360`,
       siteName: meta.title,
       images: [
         {
@@ -57,7 +57,7 @@ export default function ClearingAndForwardingManagementSolution() {
         <CallToAction 
           className={'bg-primary py-16 px-10 lg:px-20 mx-10 lg:mx-20'} 
           isLink={true}
-          text={'Explore Our Clearing and Forwarding Management Solution on Microsoft Marketplace'} 
+          text={'Explore Our Cargowise360 Solution on Microsoft Marketplace'} 
           button={'Microsoft Marketplace'} 
           link={'https://appsource.microsoft.com/en-us/product/dynamics-365/infogainconsulting1579888783808.clearingandforwardingsolution'}
           />
@@ -68,7 +68,7 @@ export default function ClearingAndForwardingManagementSolution() {
         <CallToAction 
           className={'bg-black py-16 px-10 lg:px-20 mx-10 lg:mx-20'}
           isLink={false}
-          text={'If you are interested in learning more about our Clearing and Forwarding Management Solution or want to request a demo, please contact us today. We would love to hear from you and show you how our solution can optimize and automate the workflows of your firm and departments.'} 
+          text={'If you are interested in learning more about our Cargowise360 system or want to request a demo, please contact us today. We would love to hear from you and show you how our solution can optimize and automate the workflows of your firm and departments.'} 
           button={'Contact Us'}
         />
         <FAQsSection />
