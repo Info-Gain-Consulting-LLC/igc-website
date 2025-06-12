@@ -7,6 +7,7 @@ import { motion } from "framer-motion"
 import SectionHeader from '@/app/components/SectionHeader';
 import Image from 'next/image'
 import backgroundImage from '../../../../../public/Images/legalmanagement.jpg'
+import Link from 'next/link';
 
 export default function HeaderSection() {
     const [showContact, setShowContact] = useState(false);
@@ -57,7 +58,22 @@ export default function HeaderSection() {
                     className='flex flex-col justify-center lg:w-3/4 gap-10 px-10 lg:px-20'
                 >
                     <h4 className='text-xl font-semibold'>Welcome to our comprehensive LawPro360 Solution, a comprehensive platform designed to optimize and automate the workflows of legal firms and departments</h4>
-                    <Button type='SECONDARY' className={'text-black lg:w-1/3 xl:w-1/5 hover:bg-primary hover:text-white hover:border-2 hover:border-white'} name={'Request a Demo'} onClick={() => setShowContact(true)} />
+                     <div className='flex flex-col sm:flex-row gap-4 items-center md:items-start'>
+                        <Button 
+                            type='SECONDARY' 
+                            className={'text-black lg:w-auto px-8 hover:bg-primary hover:text-white hover:border-2 hover:border-white'} 
+                            name={'Request a Demo'} 
+                            onClick={() => setShowContact(true)} 
+                        />
+                        <Link
+                            href="https://legal.igc.co.ke/" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            className='bg-white border md:text-lg text-black px-8 py-2 rounded-full font-semibold text-center transition-all duration-300 hover:bg-primary hover:text-white hover:border-2 hover:border-white lg:w-auto'
+                        >
+                            Start Trial
+                        </Link>
+                    </div>
                 </motion.div>
                 {showContact && <ContactUs setShowContact={setShowContact} handleFormSubmit={handleFormSubmit} />}
                 {showNotification && <MessageNotification handleCloseClick={handleCloseClick} />}
