@@ -1,4 +1,4 @@
-// src/app/solutions/legalmanagementsolution/page.js
+// src/app/solutions/lawpro360/page.js
 import React from 'react'
 import HeaderSection from './sections/HeaderSection'
 import ScreenshotSection from './sections/ScreenshotSection'
@@ -13,8 +13,8 @@ import TestimonialSpotlight from '@/app/components/TestimonialSpotlight';
 import clientsData from '@/app/data/clients'; // Import clients data
 
 const meta ={
-    title: "Info Gain Consulting Legal Management Solution",
-    description: "Welcome to our comprehensive Legal Management Solution, designed to streamline the handling of legal matters within your organization or institution.",
+    title: "Info Gain Consulting LawPro360 Solution",
+    description: "Welcome to our comprehensive LawPro360 Solution, designed to streamline the handling of legal matters within your organization or institution.",
     image: `${WEBSITE_HOST_URL}/Images/lms.png`
   }
   export const metadata = {
@@ -25,7 +25,7 @@ const meta ={
       description: meta.description,
       type: 'website',
       locale: 'en_US',
-      url: `${WEBSITE_HOST_URL}/solutions/legalmanagementsolution`,
+      url: `${WEBSITE_HOST_URL}/solutions/lawpro360`,
       siteName: meta.title,
       images: [
         {
@@ -47,7 +47,7 @@ const meta ={
 
 export default function LegalManagementSolution() {
   // Get clients for this specific solution
-  const solutionClients = clientsData.legalmanagementsolution;
+  const solutionClients = clientsData.lawpro360;
   
   return (
     <main className='flex flex-col'>
@@ -57,7 +57,7 @@ export default function LegalManagementSolution() {
         <CallToAction 
           className={'bg-primary py-16 px-10 lg:px-20 mx-10 lg:mx-20'} 
           isLink={true}
-          text={'Explore Our Legal Management Solution on Microsoft Marketplace'} 
+          text={'Explore Our LawPro360 Solution on Microsoft Marketplace'} 
           button={'Microsoft Marketplace'} 
           link={'https://appsource.microsoft.com/en-us/product/dynamics-365/infogainconsulting1579888783808.legalmanagementsolution'}
           />
@@ -67,7 +67,7 @@ export default function LegalManagementSolution() {
         <CallToAction 
           className={'bg-black py-16 px-10 lg:px-20 mx-10 lg:mx-20'}
           isLink={false}
-          text={'If you are interested in learning more about our Legal Management Solution or want to request a demo, please contact us today. We would love to hear from you and show you how our solution can optimize and automate the workflows of your firm and departments.'} 
+          text={'If you are interested in learning more about our LawPro360 Solution or want to request a demo, please contact us today. We would love to hear from you and show you how our solution can optimize and automate the workflows of your firm and departments.'} 
           button={'Contact Us'}
         />
         <FAQsSection />

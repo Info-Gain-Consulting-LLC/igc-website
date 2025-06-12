@@ -126,9 +126,9 @@ export default function Home() {
           <SolutionsCard
             id={7}
             icon={<Scale className="h-12 w-12 stroke-1 stroke-primary group-hover/card:stroke-white" />}
-            title={'Legal Management'}
-            description={'Our Legal Management System is a comprehensive platform designed to optimize and automate the workflows of legal firms and departments'}
-            link={'/solutions/legalmanagementsolution'}
+            title={'LawPro360'}
+            description={'Our LawPro360 System is a comprehensive platform designed to optimize and automate the workflows of legal firms and departments'}
+            link={'/solutions/lawpro360'}
           />
           <SolutionsCard
             id={8}

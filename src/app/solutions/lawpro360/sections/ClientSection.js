@@ -95,7 +95,7 @@ export default function ClientsSection() {
           className="text-center mb-12"
         >
           <p className="font-medium max-w-7xl mx-auto">
-            Our Legal Management System is designed to serve various legal professionals and organizations, 
+            Our LawPro360 System is designed to serve various legal professionals and organizations, 
             providing tailored solutions for their specific needs.
           </p>
         </motion.div>
@@ -122,7 +122,7 @@ export default function ClientsSection() {
               <Scale className="w-8 h-8 text-primary" />
               <div className="text-left">
                 <h3 className="text-xl font-bold text-gray-800">Ready to Transform Your Legal Practice?</h3>
-                <p className="text-gray-600">Get started with our comprehensive legal management solution</p>
+                <p className="text-gray-600">Get started with our comprehensive LawPro360 solution</p>
               </div>
             </div>
             <button className="px-6 py-3 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors duration-300 font-semibold" onClick={() => setShowContact(true)}>

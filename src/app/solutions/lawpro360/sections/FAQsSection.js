@@ -5,8 +5,8 @@ import React from 'react'
 export default function FAQsSection() {
   const faqItems = [
     {
-      question: 'What is the Legal Management System?',
-      answer: 'The Legal Management System is a comprehensive platform designed to optimize and automate legal firm workflows. It includes specialized modules for conveyancing, litigation, company registration, succession planning, and general file management, along with integrated billing and client portal features.',
+      question: 'What is the LawPro360 System?',
+      answer: 'The LawPro360 System is a comprehensive platform designed to optimize and automate legal firm workflows. It includes specialized modules for conveyancing, litigation, company registration, succession planning, and general file management, along with integrated billing and client portal features.',
     },
     {
       question: 'What types of legal practices can benefit from this system?',
@@ -34,7 +34,7 @@ export default function FAQsSection() {
     },
     {
       question: 'How accessible is the system across different devices?',
-      answer: 'The Legal Management System is accessible across multiple channels including web applications and mobile platforms. Users can access and manage cases seamlessly regardless of their location or device, ensuring continuous connectivity and efficient case management.',
+      answer: 'The LawPro360 System is accessible across multiple channels including web applications and mobile platforms. Users can access and manage cases seamlessly regardless of their location or device, ensuring continuous connectivity and efficient case management.',
     },
     {
       question: 'What kind of reporting and analytics are available?',

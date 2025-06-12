@@ -38,7 +38,7 @@ const moduleContent = [
     },
     {
         id: 3,
-        title: 'Legal Management Module',
+        title: 'LawPro360 Module',
         content: `<div>
                     <p>Based on investigation recommendation, cases are forwarded to legal team for review and legal opinion. Opinion process workflow recommends either to return the file for gaps to be filled or initiate court process. This module also determines court appointment, attendance schedule and captures proceedings states. It also has calendaring, bring up notifications and document management.</p>
                   </div>`,

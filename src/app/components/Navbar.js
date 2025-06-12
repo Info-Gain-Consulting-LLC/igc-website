@@ -148,18 +148,18 @@ setShowNotification(false);
                             <motion.div
                                 variants={navVariants}
                                 whileHover={{x:2}}
-                                onClick={() => handleSolutionClick('legalmanagementsolution')}
+                                onClick={() => handleSolutionClick('lawpro360')}
                                 className="py-2 px-4 text-primary hover:bg-primaryopacity2  cursor-pointer"
                             >
-                                Legal Management
+                                LawPro360
                             </motion.div>
                             <motion.div
                                 variants={navVariants}
                                 whileHover={{x:2}}
-                                onClick={() => handleSolutionClick('clearingandforwardingsolution')}
+                                onClick={() => handleSolutionClick('cargowise360')}
                                 className="py-2 px-4 text-primary hover:bg-primaryopacity2  cursor-pointer"
                             >
-                                Clearing and Forwarding
+                                Cargowise360
                             </motion.div>
                             <motion.div
                                 variants={navVariants}
@@ -335,18 +335,18 @@ setShowNotification(false);
                         <motion.div
                             variants={navVariants}
                             whileHover={{x:2}}
-                            onClick={() => handleSolutionClick('legalmanagementsolution')}
+                            onClick={() => handleSolutionClick('lawpro360')}
                             className="py-2 px-4 text-primary hover:text-black cursor-pointer"
                           >
-                              Legal Management
+                              LawPro360
                           </motion.div>
                         <motion.div
                             variants={navVariants}
                             whileHover={{x:2}}
-                            onClick={() => handleSolutionClick('clearingandforwardingsolution')}
+                            onClick={() => handleSolutionClick('cargowise360')}
                             className="py-2 px-4 text-primary hover:text-black cursor-pointer"
                           >
-                              Clearing and Forwarding
+                              Cargowise360
                           </motion.div>
                         <motion.div
                             variants={navVariants}

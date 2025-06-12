@@ -80,7 +80,7 @@ export default function FeaturesSection() {
           className="text-center mb-5"
         >
           <p className="font-medium mx-auto">
-            Our Legal Management System provides comprehensive tools and features designed to streamline your legal operations and enhance client service delivery.
+            Our LawPro360 System provides comprehensive tools and features designed to streamline your legal operations and enhance client service delivery.
           </p>
         </motion.div>
         

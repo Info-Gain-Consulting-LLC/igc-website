@@ -28,7 +28,7 @@ const clientsData = {
       },
     ],
     
-    legalmanagementsolution: [
+    lawpro360: [
       {
         name: "CN Karanja Advocates",
         logo: "/Images/clients/cnk_logo.png",
