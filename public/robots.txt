@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://igc.co.ke
+
+# Sitemaps
+Sitemap: https://igc.co.ke/sitemap.xml
