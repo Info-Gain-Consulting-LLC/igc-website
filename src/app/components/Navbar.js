@@ -156,10 +156,10 @@ setShowNotification(false);
                             <motion.div
                                 variants={navVariants}
                                 whileHover={{x:2}}
-                                onClick={() => handleSolutionClick('cargowise360')}
+                                onClick={() => handleSolutionClick('cargoforward360')}
                                 className="py-2 px-4 text-primary hover:bg-primaryopacity2  cursor-pointer"
                             >
-                                Cargowise360
+                                CargoForward360
                             </motion.div>
                             <motion.div
                                 variants={navVariants}
@@ -343,10 +343,10 @@ setShowNotification(false);
                         <motion.div
                             variants={navVariants}
                             whileHover={{x:2}}
-                            onClick={() => handleSolutionClick('cargowise360')}
+                            onClick={() => handleSolutionClick('cargoforward360')}
                             className="py-2 px-4 text-primary hover:text-black cursor-pointer"
                           >
-                              Cargowise360
+                              CargoForward360
                           </motion.div>
                         <motion.div
                             variants={navVariants}

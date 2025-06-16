@@ -99,7 +99,7 @@ export default function ClientsSection() {
           className="text-center mb-12"
         >
           <p className="font-medium max-w-7xl mx-auto">
-            Our Cargowise360 System is designed to serve various stakeholders in the logistics chain,
+            Our CargoForward360 System is designed to serve various stakeholders in the logistics chain,
             providing tailored solutions for their specific operational needs.
           </p>
         </motion.div>

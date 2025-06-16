@@ -111,7 +111,7 @@ export default function HowItWorksSection() {
         <SectionHeader text={'How it works'}/>
         <div className='px-10 lg:px-20 py-5 text-center'>
             <h2 className='text-xl text-primary font-bold p-2'>Cargo Management Process</h2>
-            <p className='font-medium p-2'>Access your Cargowise360 system through multiple channels:</p>
+            <p className='font-medium p-2'>Access your CargoForward360 system through multiple channels:</p>
             <div className='flex flex-col md:flex-row gap-5 md:gap-10 justify-center items-center font-medium p-2'>
                 <motion.div
                     whileHover={{y:-5}}

@@ -56,14 +56,14 @@ export default function HeaderSection() {
             {/* Overlay */}
             <div className='absolute inset-0 bg-primary opacity-70 z-10'></div>
             <div className='relative z-20'>
-                <SectionHeader text={'Cargowise360 Solution'} className={'text-white'} />
+                <SectionHeader text={'CargoForward360 Solution'} className={'text-white'} />
                 <motion.div
                     variants={sectionVariants}
                     initial="hidden"
                     whileInView="visible"
                     className='flex flex-col justify-center lg:w-3/4 gap-10 px-10 lg:px-20'
                 >
-                    <h4 className='text-xl font-semibold'>Welcome to our cutting-edge Cargowise360 Solution, a powerful platform designed to streamline cargo handling processes and enhance operational efficiency</h4>
+                    <h4 className='text-xl font-semibold'>Welcome to our cutting-edge CargoForward360 Solution, a powerful platform designed to streamline cargo handling processes and enhance operational efficiency</h4>
                     
                     {/* Button Container */}
                     <div className='flex flex-col sm:flex-row gap-4 items-center md:items-start'>

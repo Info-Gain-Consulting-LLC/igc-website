@@ -23,7 +23,7 @@ export default function sitemap() {
         '/solutions/servicerequestsolution',
         '/solutions/subdelegationandgrantssolution',
         '/solutions/lawpro360',
-        '/solutions/cargowise360',
+        '/solutions/cargoforward360',
         '/solutions/ictinfrastructure',
         '/solutions/businessprocessimprovement',
         '/casestudies',
