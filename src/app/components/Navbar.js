@@ -177,6 +177,14 @@ setShowNotification(false);
                             >
                                 Business Process Improvement
                             </motion.div>
+                            <motion.div
+                                variants={navVariants}
+                                whileHover={{x:2}}
+                                onClick={() => handleSolutionClick('dataanalyticsandvisualization')}
+                                className="py-2 px-4 text-primary hover:bg-primaryopacity2  cursor-pointer"
+                            >
+                                Data Analytics & Visualization
+                            </motion.div>
                         {navs.map((nav, index) => (
                             <motion.div
                                 variants={navVariants}
@@ -363,6 +371,14 @@ setShowNotification(false);
                             className="py-2 px-4 text-primary hover:text-black cursor-pointer"
                           >
                               Business Process Improvement
+                          </motion.div>
+                        <motion.div
+                            variants={navVariants}
+                            whileHover={{x:2}}
+                            onClick={() => handleSolutionClick('dataanalyticsandvisualization')}
+                            className="py-2 px-4 text-primary hover:text-black cursor-pointer"
+                          >
+                              Data Analytics & Visualization
                           </motion.div>
                       {navs.map((nav, index) => (
                           <motion.div
