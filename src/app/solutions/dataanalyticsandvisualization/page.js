@@ -160,6 +160,21 @@ export default function DataAnalyticsVisualizationPage() {
             icon: Users,
             image: "/Images/dashboards/people-analytics-dashboard.png",
             delay: 0.4
+        },
+        {
+            title: "Employment Analytics Dashboard",
+            description: "Advanced employment data analysis with demographic breakdowns, educational insights, and comprehensive workforce statistics across multiple dimensions.",
+            features: [
+                "Multi-dimensional filtering by education, age, and gender",
+                "Interactive demographic visualizations",
+                "Employment trend analysis by age groups",
+                "Educational attainment impact assessment",
+                "Gender-based employment distribution",
+                "Comprehensive statistical reporting"
+            ],
+            icon: BarChart3,
+            image: "/Images/dashboards/employment-analytics-dashboard.jpg",
+            delay: 0.6
         }
     ];
 
