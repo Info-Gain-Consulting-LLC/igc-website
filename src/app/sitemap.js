@@ -26,6 +26,7 @@ export default function sitemap() {
         '/solutions/cargoforward360',
         '/solutions/ictinfrastructure',
         '/solutions/businessprocessimprovement',
+        '/solutions/dataanalyticsandvisualization',
         '/casestudies',
         '/casestudies/ipoa',
         '/casestudies/mowassco',
