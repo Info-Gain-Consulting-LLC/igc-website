@@ -19,6 +19,10 @@ export default function HeaderSection() {
         setShowNotification(true);
     };
 
+    const handleCloseClick = () => {
+        setShowNotification(false);
+    }
+
     const sectionVariants = {
         hidden: {
             opacity: 0,
@@ -39,11 +43,11 @@ export default function HeaderSection() {
     return (
         <div className='relative flex flex-col text-white text-center md:text-left py-16 gap-10'>
             {/* Background Image */}
-            <Image 
-                src={backgroundImage} 
+            <Image
+                src={backgroundImage}
                 alt="Background Image"
-                layout="fill" 
-                objectFit="cover" 
+                layout="fill"
+                objectFit="cover"
                 quality={100}
                 className='z-0'
             />
@@ -58,16 +62,16 @@ export default function HeaderSection() {
                     className='flex flex-col justify-center lg:w-3/4 gap-10 px-10 lg:px-20'
                 >
                     <h4 className='text-xl font-semibold'>Welcome to our comprehensive LawPro360 Solution, a comprehensive platform designed to optimize and automate the workflows of legal firms and departments</h4>
-                     <div className='flex flex-col sm:flex-row gap-4 items-center md:items-start'>
-                        <Button 
-                            type='SECONDARY' 
-                            className={'text-black lg:w-auto px-8 hover:bg-primary hover:text-white hover:border-2 hover:border-white'} 
-                            name={'Request a Demo'} 
-                            onClick={() => setShowContact(true)} 
+                    <div className='flex flex-col sm:flex-row gap-4 items-center md:items-start'>
+                        <Button
+                            type='SECONDARY'
+                            className={'text-black lg:w-auto px-8 hover:bg-primary hover:text-white hover:border-2 hover:border-white'}
+                            name={'Request a Demo'}
+                            onClick={() => setShowContact(true)}
                         />
                         <Link
-                            href="https://legal.igc.co.ke/" 
-                            target="_blank" 
+                            href="https://legal.igc.co.ke/"
+                            target="_blank"
                             rel="noopener noreferrer"
                             className='bg-white border md:text-lg text-black px-8 py-2 rounded-full font-semibold text-center transition-all duration-300 hover:bg-primary hover:text-white hover:border-2 hover:border-white lg:w-auto'
                         >

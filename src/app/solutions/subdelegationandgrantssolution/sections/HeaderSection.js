@@ -42,11 +42,11 @@ export default function HeaderSection() {
     return (
         <div className='relative flex flex-col text-white text-center md:text-left py-16 gap-10'>
             {/* Background Image */}
-            <Image 
-                src={backgroundImage} 
+            <Image
+                src={backgroundImage}
                 alt="Background Image"
-                layout="fill" 
-                objectFit="cover" 
+                layout="fill"
+                objectFit="cover"
                 quality={100}
                 className='z-0'
             />

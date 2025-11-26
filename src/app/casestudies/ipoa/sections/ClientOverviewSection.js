@@ -39,7 +39,7 @@ export default function ClientOverviewSection() {
             <p><span className='font-bold'>Contracting Agency: </span><Link className='hover:font-medium hover:text-black' href={'https://www.state.gov/bureaus-offices/under-secretary-for-civilian-security-democracy-and-human-rights/bureau-of-international-narcotics-and-law-enforcement-affairs/'}>US State Department, Bureau of International Narcotics and Law Enforcement Affairs (INL)</Link></p>
             <span className='font-bold'>Services: </span>
             <ul className='list-disc list-inside'>
-                <li><Link className='hover:font-medium hover:text-black' href={'/solutions/1'}>Case Management System</Link></li>
+                <li><Link className='hover:font-medium hover:text-black' href={'/solutions/casemanagementsolution'}>Case Management System</Link></li>
                 <li>Enterprise Resource Planning System (ERP)</li>
                 <li>Customer Relationship Management System (CRM)</li>
                 <li>Business Intelligence (BI)</li>
