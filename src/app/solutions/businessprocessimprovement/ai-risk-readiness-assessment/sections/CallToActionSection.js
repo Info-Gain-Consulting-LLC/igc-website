@@ -48,8 +48,8 @@ export default function CTASection() {
             <Image
                 src={backgroundImage}
                 alt="CTA Background"
-                layout="fill"
-                objectFit="cover"
+                fill
+                style={{ objectFit: 'cover' }}
                 quality={100}
                 className='z-0'
             />

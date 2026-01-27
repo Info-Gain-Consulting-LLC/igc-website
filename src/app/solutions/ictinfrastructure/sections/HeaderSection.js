@@ -45,8 +45,8 @@ export default function HeaderSection() {
             <Image 
                 src={backgroundImage} 
                 alt="ICT Infrastructure Background"
-                layout="fill" 
-                objectFit="cover" 
+                fill 
+                style={{ objectFit: 'cover' }} 
                 quality={100}
                 className='z-0'
             />

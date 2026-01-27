@@ -29,8 +29,8 @@ export default function HeaderSection() {
             <Image
                 src={backgroundImage}
                 alt="Healthcare AI Governance Background"
-                layout="fill"
-                objectFit="cover"
+                fill
+                style={{ objectFit: 'cover' }}
                 quality={100}
                 className='z-0'
             />
