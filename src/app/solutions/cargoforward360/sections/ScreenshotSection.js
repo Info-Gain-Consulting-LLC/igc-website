@@ -2,7 +2,7 @@
 import Image from 'next/image';
 import React, { useState } from 'react';
 import { motion } from "framer-motion";
-import CMSCaseIntake from '../../../../../public/Images/CMSCaseintake.PNG';
+import CMSCaseIntake from '../../../../../public/Images/CMSCaseintake.png';
 import CMSDashboard from '../../../../../public/Images/cms-dash.png';
 
 export default function ScreenshotSection() {

@@ -3,7 +3,7 @@ import SectionHeader from '@/app/components/SectionHeader'
 import Image from 'next/image'
 import React from 'react'
 import { motion } from "framer-motion"
-import CMSCaseIntake from '../../../../../public/Images/CMSCaseintake.PNG'
+import CMSCaseIntake from '../../../../../public/Images/CMSCaseintake.png'
 
 export default function TheResultsSection() {
     const sectionVariants = {

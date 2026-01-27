@@ -2,7 +2,6 @@
 import Image from 'next/image'
 import React from 'react'
 import { motion } from "framer-motion"
-import CMSDashboard from '../../../../../public/Images/CMSdashboard.PNG'
 import OutputDark from '../../../../../public/Images/OutputDark.svg'
 
 export default function KentradeOutputDarkSection() {
