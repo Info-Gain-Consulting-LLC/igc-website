@@ -2,7 +2,7 @@
 import Image from 'next/image'
 import React from 'react'
 import { motion } from "framer-motion"
-import CMSDashboard from '../../../../../public/Images/CMSdashboard.png'
+import CMSDashboard from '../../../../../public/Images/cms-dashboard.png'
 
 export default function TheResultsSectionDark() {
     const sectionVariants = {
