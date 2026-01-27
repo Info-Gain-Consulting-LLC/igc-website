@@ -328,7 +328,7 @@ export default function ContentSection() {
                     consultationText="I'm interested in a free 30-min assessment call"
                     showConsultationCheckbox={true}
                     coverContent={<FormCoverContent />}
-                    downloadUrl="/whitepapers/Healthcare-AI-Governance-and-Data-Protection-Assessment.pdf"
+                    downloadUrl="/whitepapers/Healthcare-AI-Governance-and-Data-Protection-Assessment-Guide.pdf"
                 />
             </div>
         </section>
