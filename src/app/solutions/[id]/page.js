@@ -1,4 +1,5 @@
 import React from 'react';
+import { notFound } from 'next/navigation';
 import Image from "next/image";
 import SolutionHero from "../../../../public/Images/solutions.jpg";
 import SectionHeader from "../../components/SectionHeader";
@@ -93,7 +94,7 @@ export default async function Page(props) {
 
   if (!selectedSolution) {
     // Handle the case when the solution is not found
-    return <div>Solution not found</div>;
+    notFound();
   }
 
   const { title, sections } = selectedSolution;

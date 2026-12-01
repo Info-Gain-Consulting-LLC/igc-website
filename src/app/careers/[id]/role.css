@@ -1,0 +1,90 @@
+.career-role-page { --role-rule: #d4dcec; }
+.role-hero { padding-block: 33px 45px; }
+.role-breadcrumb { display: flex; flex-wrap: wrap; gap: 8px 10px; font-size: 13px; line-height: 1.7; color: #526079; }
+.role-breadcrumb a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.role-opening { display: grid; grid-template-columns: 1.65fr 1fr; gap: 80px; align-items: end; padding-top: 43px; }
+.role-listing-type { font-size: 14px; line-height: 1.7; color: #526079; margin-bottom: 20px !important; }
+.role-opening h1 { font-size: clamp(43px,4.6vw,65px); color: var(--home-blue); font-weight: 600; line-height: 1.08; letter-spacing: -.045em; text-wrap: balance; }
+.role-facts { margin: 0; padding-bottom: 3px; display: grid; gap: 18px; font-size: 14px; line-height: 1.65; }
+.role-facts dt { font-size: 12px; color: #526079; margin-bottom: 5px; }
+.role-facts dd { margin: 0; }
+.role-deadline-notice { display: flex; align-items: center; justify-content: space-between; gap: 45px; margin-top: 35px; padding: 25px 30px; background: var(--home-mist); border-radius: 4px 4px 30px 4px; }
+.role-deadline-notice h2 { font-size: 21px; font-weight: 500; line-height: 1.4; letter-spacing: -.02em; }
+.role-deadline-notice p { font-size: 14px; line-height: 1.75; color: #526079; max-width: 73ch; margin-top: 9px; }
+.role-deadline-notice .home-text-link { flex-shrink: 0; font-size: 14px; }
+.role-open-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 30px; margin-top: 30px; }
+.role-reading-layout { display: grid; grid-template-columns: 245px minmax(0,1fr); gap: 85px; padding-bottom: 75px; }
+.role-sidebar { align-self: start; position: sticky; top: 28px; }
+.role-sidebar nav > p { font-size: 13px; color: #526079; line-height: 1.7; padding-bottom: 17px; }
+.role-sidebar nav > a { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 48px; padding-block: 12px; border-top: 1px solid var(--role-rule); font-size: 14px; line-height: 1.5; }
+.role-sidebar nav > a svg { flex-shrink: 0; }
+.role-sidebar nav > a:hover { color: var(--home-blue); text-decoration: underline; text-underline-offset: 4px; }
+.role-sidebar-contact { margin-top: 25px; padding-top: 22px; border-top: 1px solid var(--role-rule); }
+.role-sidebar-contact p { font-size: 13px; line-height: 1.7; color: #526079; }
+.role-sidebar-contact a { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-size: 13px; line-height: 1.6; color: var(--home-blue); }
+.role-sidebar-contact a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.role-description { min-width: 0; max-width: 76ch; }
+.role-description .role-original-note { font-size: 13px; color: #526079; margin: 0 0 24px; }
+.role-description > section { scroll-margin-top: 24px; padding-top: 27px; border-top: 1px solid var(--role-rule); margin-bottom: 38px; }
+.role-description > section:focus-visible { outline: 3px solid var(--home-orange); outline-offset: 8px; }
+.role-description > section:last-child { margin-bottom: 0; }
+.role-description h2 { font-size: 28px; font-weight: 550; line-height: 1.25; letter-spacing: -.025em; margin-bottom: 20px; }
+.role-description p, .role-description li { font-size: 16px; line-height: 1.85; color: #526079; }
+.role-description p { max-width: 70ch; }
+.role-description p + p { margin-top: 18px; }
+.role-description strong { color: var(--home-ink); font-weight: 550; }
+.role-description ul { list-style: disc; margin: 0; padding-left: 21px; max-width: 70ch; }
+.role-description li { padding-left: 3px; }
+.role-description li + li { margin-top: 15px; }
+.role-description a { color: var(--home-blue); text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.role-description a:hover { text-decoration-thickness: 2px; }
+.role-description .role-application-context { font-size: 14px; line-height: 1.75; color: var(--home-ink); margin-bottom: 18px; }
+.role-other-opportunities { padding-block: 55px 65px; background: var(--home-mist); }
+.role-other-heading { display: flex; justify-content: space-between; align-items: end; gap: 35px; margin-bottom: 30px; }
+.role-other-heading h2 { font-size: 34px; font-weight: 550; line-height: 1.2; letter-spacing: -.035em; }
+.role-other-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+.role-other-grid > a { position: relative; padding: 23px 40px 0 0; border-top: 1px solid #bcc9e3; }
+.role-other-grid span { font-size: 13px; line-height: 1.7; color: #526079; }
+.role-other-grid h3 { font-size: 25px; line-height: 1.35; letter-spacing: -.025em; font-weight: 500; margin-top: 14px; }
+.role-other-grid p { color: #526079; font-size: 14px; line-height: 1.7; margin-top: 12px; }
+.role-other-grid svg { position: absolute; right: 0; top: 25px; }
+.role-other-grid > a:hover h3 { text-decoration: underline; text-underline-offset: 5px; }
+@media (max-width:1100px) {
+  .role-opening { gap: 45px; }
+  .role-opening h1 { font-size: 51px; }
+  .role-reading-layout { grid-template-columns: 215px minmax(0,1fr); gap: 45px; }
+}
+@media (max-width:900px) {
+  .role-opening { grid-template-columns: 1fr; gap: 27px; padding-top: 35px; }
+  .role-opening h1 { font-size: 56px; max-width: 20ch; }
+  .role-facts { grid-template-columns: .7fr 1.3fr; gap: 30px; }
+  .role-reading-layout { grid-template-columns: 1fr; gap: 35px; }
+  .role-sidebar { position: static; }
+  .role-sidebar nav { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0 25px; }
+  .role-sidebar nav > p { grid-column: 1 / -1; }
+  .role-sidebar-contact { margin-top: 18px; padding-top: 17px; display: flex; flex-wrap: wrap; align-items: center; gap: 0 25px; }
+  .role-description { max-width: 76ch; }
+}
+@media (max-width:600px) {
+  .role-hero { padding-block: 24px 30px; }
+  .role-breadcrumb { font-size: 12px; gap: 6px 8px; }
+  .role-opening { padding-top: 28px; gap: 25px; }
+  .role-listing-type { font-size: 13px; margin-bottom: 17px !important; }
+  .role-opening h1 { font-size: clamp(36px,10.5vw,49px); }
+  .role-facts { grid-template-columns: 1fr; gap: 18px; font-size: 14px; }
+  .role-deadline-notice { flex-direction: column; align-items: start; gap: 12px; padding: 23px; margin-top: 25px; }
+  .role-deadline-notice h2 { font-size: 21px; }
+  .role-deadline-notice p { font-size: 13px; }
+  .role-reading-layout { gap: 30px; padding-bottom: 50px; }
+  .role-sidebar nav { grid-template-columns: 1fr 1fr; gap: 0 22px; }
+  .role-sidebar nav > a { font-size: 13px; gap: 12px; min-height: 52px; }
+  .role-description h2 { font-size: 25px; }
+  .role-description p, .role-description li { font-size: 15px; line-height: 1.8; }
+  .role-description > section { padding-top: 22px; margin-bottom: 30px; }
+  .role-description li + li { margin-top: 13px; }
+  .role-other-opportunities { padding-block: 45px; }
+  .role-other-heading { flex-direction: column; align-items: start; gap: 20px; }
+  .role-other-heading h2 { font-size: 31px; }
+  .role-other-grid { grid-template-columns: 1fr; gap: 28px; }
+  .role-other-grid h3 { font-size: 23px; }
+}

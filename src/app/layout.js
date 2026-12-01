@@ -1,13 +1,14 @@
 import { Montserrat } from 'next/font/google'
 import { GoogleAnalytics } from '@next/third-parties/google'
 import "./globals.css";
+import "lenis/dist/lenis.css";
 
 //Components
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
+import { SiteHeader, SiteFooter } from "./components/HomeChrome";
+import SmoothScrollProvider from "./components/SmoothScrollProvider";
 import { WEBSITE_HOST_URL } from './lib/constants';
 
-const montserrat = Montserrat({ subsets: ['latin'] })
+const montserrat = Montserrat({ subsets: ['latin'], variable: '--font-igc' })
 
 const meta = {
   title: "Info Gain Consulting",
@@ -45,11 +46,13 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={montserrat.className}>
+      <body id="site-top" className={`${montserrat.className} ${montserrat.variable}`}>
         <GoogleAnalytics gtmId="AW-1020992012" />
-        <Navbar />
-        {children}
-        <Footer />
+        <SmoothScrollProvider>
+          <SiteHeader />
+          {children}
+          <SiteFooter />
+        </SmoothScrollProvider>
       </body>
     </html>
   );
