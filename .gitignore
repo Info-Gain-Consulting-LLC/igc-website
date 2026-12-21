@@ -41,3 +41,7 @@ videos/*
 !videos/*.js
 !videos/*.ts
 public/_next-video
+
+# Local design reviews and browser test artifacts
+/.impeccable/
+/.playwright-mcp/

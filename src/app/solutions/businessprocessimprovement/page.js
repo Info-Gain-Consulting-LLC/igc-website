@@ -1,73 +1,29 @@
-import React from 'react'
-import HeaderSection from './sections/HeaderSection'
-import ApproachSection from './sections/ApproachSection'
-import { WEBSITE_HOST_URL } from '@/app/lib/constants';
-import MethodologySection from './sections/MethodologySection';
-import ExpertiseSection from './sections/ExpertiseSection';
-import CaseStudiesSection from './sections/CaseStudiesSection';
-import ConsultationProcessSection from './sections/ConsultationProcessSection';
-import CallToAction from '@/app/components/CallToAction';
-import Breadcrumb from '@/app/components/Breadcrumb';
-import TestimonialsSection from './sections/TestimonialsSection';
-import FAQsSection from './sections/FAQsSection';
+﻿import Image from "next/image";
+import Link from "next/link";
+import { ArrowDown, ArrowUpRight, Plus } from "lucide-react";
+import { WEBSITE_HOST_URL } from "@/app/lib/constants";
+import { processApproach, processMethodology, processIndustries, processCapabilities, consultationSteps, processFAQs } from "./processContent";
+import "../../home.css";
+import "./process-improvement.css";
 
-const meta ={
-    title: "Info Gain Consulting Business Process Improvement Service",
-    description: "Strategic business process optimization through expert analysis, process mapping, and performance improvement consulting.",
-    image: `${WEBSITE_HOST_URL}/Images/bpi.png`
-  }
-  export const metadata = {
-    title: meta.title,
-    description: meta.description,
-    openGraph: {
-      title: meta.title,
-      description: meta.description,
-      type: 'website',
-      locale: 'en_US',
-      url: `${WEBSITE_HOST_URL}/solutions/businessprocessimprovementsolution`,
-      siteName: meta.title,
-      images: [
-        {
-          url: meta.image,
-        }
-      ]
-    },
-    twitter: {
-      title: meta.title,
-      description: meta.description,
-      images: [meta.image],
-      card: 'summary_large_image',
-    },
-    alternates: {
-      canonical: WEBSITE_HOST_URL
-    }
-    
-  };
-
+const title = "Business process improvement | Info Gain Consulting";
+const description = "Understand your workflows, identify gaps and plan practical improvements with IGC’s business process improvement consulting.";
+const canonical = `${WEBSITE_HOST_URL}/solutions/businessprocessimprovement`;
+export const metadata = {
+  title, description, alternates: { canonical },
+  openGraph: { title, description, url: canonical, type: "website", images: [{ url: `${WEBSITE_HOST_URL}/Images/businessprocess.jpg` }] },
+  twitter: { card: "summary_large_image", title, description, images: [`${WEBSITE_HOST_URL}/Images/businessprocess.jpg`] },
+};
 export default function BusinessProcessImprovementSolution() {
-  return (
-    <main className='flex flex-col'>
-        <HeaderSection />
-        <Breadcrumb />
-        <ApproachSection />
-        <MethodologySection />
-        <ExpertiseSection />
-        <CallToAction 
-          className={'bg-primary py-16 px-10 lg:px-20 mx-10 lg:mx-20'} 
-          isLink={false}
-          text={'Schedule a free consultation to discuss your organization\'s business process challenges and discover how our team can help you transform your operations.'} 
-          button={'Schedule Consultation'} 
-        />
-        <CaseStudiesSection />
-        <TestimonialsSection />
-        <ConsultationProcessSection />
-        <CallToAction 
-          className={'bg-black py-16 px-10 lg:px-20 mx-10 lg:mx-20'}
-          isLink={false}
-          text={'Ready to optimize your business processes? Our expert consultants are ready to help you identify inefficiencies, streamline operations, and implement transformative solutions.'} 
-          button={'Contact Us'}
-        />
-        <FAQsSection />
-    </main>
-  )
+  return <main className="igc-home process-page" id="main-content">
+    <section className="process-hero home-container" aria-labelledby="process-title"><nav className="process-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/solutions">Our solutions</Link><span aria-hidden="true">/</span><span aria-current="page">Business process improvement</span></nav><div className="process-opening"><div className="process-hero-copy"><p className="process-service-name">Business process improvement</p><h1 id="process-title">Better processes.<br />Built around people.</h1><p className="process-lead">Understand how work happens today. Identify the gaps, redesign the workflow and build a practical roadmap for change with the people who use it.</p><div className="process-actions"><Link href="/#contact" className="home-button">Discuss your processes<ArrowUpRight size={18} aria-hidden="true" /></Link><a href="#process-approach" className="home-text-link">Explore our approach<ArrowDown size={18} aria-hidden="true" /></a></div></div><figure className="process-visual"><div className="process-photo"><Image src="/Images/businessprocess.jpg" alt="Team reviewing process performance and planning improvements together" width={1500} height={1000} priority sizes="(max-width: 900px) 100vw, 50vw" /></div><figcaption><p>Understand the work.<br />Make change practical.</p></figcaption></figure></div></section>
+    <section className="process-evidence home-container" aria-labelledby="process-evidence-title"><div className="process-section-heading"><h2 id="process-evidence-title">Real organizations.<br />Practical deliverables.</h2><p>Explore documented work across trade, utilities and public oversight.</p></div><div className="process-evidence-grid"><Link href="/casestudies/kentrade" className="process-primary-case"><Image src="/Images/clients/kentrade_logo.png" alt="KenTrade" width={180} height={80} /><h3>A roadmap for<br />connected trade systems.</h3><p>IGC’s situational and gap analysis reports mapped system limitations and provided a roadmap for system integration, ERP deployment and business intelligence at KenTrade.</p><span>Read the KenTrade case study<ArrowUpRight size={19} aria-hidden="true" /></span></Link><div className="process-other-cases"><Link href="/casestudies/mowassco"><p className="process-case-client">Mombasa Water</p><h3>Documenting the work<br />behind essential services.</h3><p>Documented business processes across billing, finance, HR and technical operations to inform the scope of an integrated ERP system.</p><span>Read the MOWASSCO case study<ArrowUpRight size={18} aria-hidden="true" /></span></Link><Link href="/casestudies/ipoa"><p className="process-case-client">Independent Policing Oversight Authority</p><h3>Connecting case work<br />and operational insight.</h3><p>Integrated records, complaints, investigations and legal processes, with a dashboard for monitoring case progress and performance.</p><span>Read the IPOA case study<ArrowUpRight size={18} aria-hidden="true" /></span></Link></div></div></section>
+    <section className="process-approach" id="process-approach" aria-labelledby="process-approach-title" tabIndex={-1}><div className="home-container"><div className="process-section-heading"><h2 id="process-approach-title">Understand first.<br />Improve together.</h2><p>We work with your team to connect process changes to your objectives and implementation capabilities.</p></div><ol className="process-stages">{processApproach.map((step,index) => <li key={step.title}><span className="process-stage-number" aria-hidden="true">0{index + 1}</span><h3>{step.title}</h3><p>{step.description}</p></li>)}</ol></div></section>
+    <section className="process-methodology home-container process-split" aria-labelledby="process-methodology-title"><div className="process-section-intro"><h2 id="process-methodology-title">From understanding<br />to implementation.</h2><p>Explore the six phases of an engagement, from the current-state review to performance measurement and continuous improvement.</p></div><div className="process-methodology-list">{processMethodology.map(step => <details key={step.number}><summary><span className="process-step-number" aria-hidden="true">{step.number}</span><span>{step.title}</span><Plus size={20} aria-hidden="true" /></summary><div className="process-detail-body"><p>{step.description}</p><ul>{step.points.map(point => <li key={point}>{point}</li>)}</ul></div></details>)}</div></section>
+    <section className="process-expertise" aria-labelledby="process-expertise-title"><div className="home-container"><div className="process-section-heading"><h2 id="process-expertise-title">The skills behind<br />the improvement.</h2><p>Bring process knowledge, data and the people side of change into the same engagement.</p></div><div className="process-capability-list">{processCapabilities.map(item => <article key={item.title}><h3>{item.title}</h3><p>{item.description}</p></article>)}</div></div></section>
+    <section className="process-industries home-container process-split" aria-labelledby="process-industries-title"><div className="process-section-intro"><h2 id="process-industries-title">Your sector.<br />Your working reality.</h2><p>Apply process improvement to the workflows, services and responsibilities that matter in your organization.</p></div><div className="process-industry-list">{processIndustries.map(item => <details key={item.title}><summary>{item.title}<Plus size={20} aria-hidden="true" /></summary><p>{item.description}</p></details>)}</div></section>
+    <section className="process-consultation" aria-labelledby="process-consultation-title"><div className="home-container process-split"><div className="process-section-intro"><h2 id="process-consultation-title">Start with<br />a conversation.</h2><p>Understand the engagement before you commit. Our consultation process sets out the scope, deliverables and support.</p><Link href="/#contact" className="home-text-link">Discuss your processes<ArrowUpRight size={18} aria-hidden="true" /></Link></div><ol className="process-consultation-list">{consultationSteps.map((step,index) => <li key={step.title}><span className="process-step-number" aria-hidden="true">0{index + 1}</span><div><div className="process-consultation-heading"><h3>{step.title}</h3><span>{step.button}</span></div><p>{step.description}</p></div></li>)}</ol></div></section>
+    <section className="process-faq home-container process-split" aria-labelledby="process-faq-title"><h2 id="process-faq-title">Before we<br />get started.</h2><div className="process-faq-list">{processFAQs.map(item => <details key={item.question}><summary>{item.question}<Plus size={20} aria-hidden="true" /></summary><p>{item.answer}</p></details>)}</div></section>
+    <section className="process-contact" aria-labelledby="process-contact-title"><div className="home-container"><div><h2 id="process-contact-title">Start with what<br />could work better.</h2><p>Tell us where work slows down, what your team needs and what you want to change. We’ll explore the next step together.</p></div><Link href="/#contact" className="home-button">Discuss your processes<ArrowUpRight size={18} aria-hidden="true" /></Link></div></section>
+  </main>;
 }

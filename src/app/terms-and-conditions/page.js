@@ -1,139 +1,44 @@
-import Image from 'next/image'
-import React from 'react'
-import TermsImg from '../../../public/Images/terms.jpg'
-import Breadcrumb from '../components/Breadcrumb'
-import SectionHeader from '../components/SectionHeader'
-import Link from 'next/link'
-import { WEBSITE_HOST_URL } from '../lib/constants'
-import ParagraphHeader from '../components/ParagraphHeader'
+﻿import Link from "next/link";
+import { ArrowDown, ArrowUpRight, ChevronDown } from "lucide-react";
+import { WEBSITE_HOST_URL } from "../lib/constants";
+import { termsIntroduction, termsSections } from "./termsContent";
+import "../home.css";
+import "../privacypolicy/privacy.css";
 
-const meta = {
-  title: "Info Gain Consulting Terms and Conditions",
-  description: "Official Terms and Conditions for Info Gain Consulting",
-  image: `${WEBSITE_HOST_URL}/igcmeta.png`
-}
-
+const title = "Terms and Conditions | Info Gain Consulting";
+const description = "Terms and conditions of use for the IGC Contract Management System.";
+const canonical = `${WEBSITE_HOST_URL}/terms-and-conditions`;
 export const metadata = {
-  title: meta.title,
-  description: meta.description,
-  openGraph: {
-    title: meta.title,
-    description: meta.description,
-    type: 'website',
-    locale: 'en_US',
-    url: `${WEBSITE_HOST_URL}/termsandconditions`,
-    siteName: meta.title,
-    images: [
-      {
-        url: meta.image,
-      }
-    ]
-  },
-  twitter: {
-    title: meta.title,
-    description: meta.description,
-    images: [meta.image],
-    card: 'summary_large_image',
-  },
-  alternates: {
-    canonical: WEBSITE_HOST_URL
-  }
+  title, description, alternates: { canonical },
+  openGraph: { title, description, url: canonical, type: "website", images: [{ url: `${WEBSITE_HOST_URL}/igcmeta.png` }] },
+  twitter: { title, description, card: "summary_large_image", images: [`${WEBSITE_HOST_URL}/igcmeta.png`] },
 };
 
+function TermsLinks() {
+  return termsSections.map(section => <a href={`#${section.id}`} key={section.id}>{section.label}<ArrowDown size={14} aria-hidden="true" /></a>);
+}
+
 export default function TermsAndConditions() {
-  return (
-    <main className='flex flex-col'>
-        <div className="relative overflow-hidden md:h-[300px]">
-            <Image
-                src={TermsImg}
-                className="w-full object-cover object-center"
-                alt="Terms and Conditions Hero Image"
-                quality={100}
-            />
-            <div className="absolute inset-0 bg-gradient-to-tr from-primaryopacitypage to-transparent"></div>
-            <div className="absolute top-5 right-0 transform -translate-y-1/2 text-white z-10 p-4">
-                <h3 className="uppercase md:text-3xl lg:text-4xl font-extrabold">Terms and Conditions</h3>
-            </div>
-        </div>
-        <div className='relative flex flex-col pb-10'>
-            <div className="absolute inset-0" style={{ background: 'linear-gradient(to top left, rgba(57, 75, 144, 0.15), rgba(0, 0, 0, 0))' }}></div>
-            <Breadcrumb title={'Terms and Conditions'} />
-            <SectionHeader text={'IGC Contract Management System Terms and Conditions of use'} />
-            <div className='flex flex-col p-5 md:px-10 lg:px-20'>
-                <div className="mb-4">
-                    <p className='text-primary font-medium md:text-justify'>
-                        <span className="font-bold">Effective Date: 01/04/2025</span>
-                    </p>
-                    <p className='text-primary font-medium md:text-justify mt-4'>
-                        Welcome to the IGC Contract Management System (the &quot;Application&quot;), developed by Info Gain Consulting (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) and delivered via the Microsoft Dynamics 365 platform. By accessing or using this Application, you (&quot;User&quot;, &quot;you&quot;) agree to be bound by the following Terms and Conditions.
-                    </p>
-                </div>
-
-                <ParagraphHeader text={'1. Acceptance of Terms'} />
-                <p className='text-primary font-medium py-2 md:text-justify'>
-                    By accessing, installing, or using the Application, you acknowledge that you have read, understood, and agree to be bound by these Terms and Conditions and our Privacy Policy. If you do not agree with these terms, you should not use the Application.
-                </p>
-
-                <ParagraphHeader text={'2. Access and Use'} />
-                <p className='text-primary font-medium py-2 md:text-justify'>
-                    You are granted a non-exclusive, non-transferable, and revocable license to use the Application solely for internal business purposes related to contract lifecycle management.
-                </p>
-                <p className='text-primary font-medium py-2 md:text-justify'>
-                    You agree not to:
-                </p>
-                <ul className='list-disc list-inside'>
-                    <li className='text-primary font-medium md:text-justify py-1'>Use the Application for any unlawful purpose;</li>
-                    <li className='text-primary font-medium md:text-justify py-1'>Attempt to reverse-engineer, decompile, or copy any part of the Application;</li>
-                    <li className='text-primary font-medium md:text-justify py-1'>Interfere with or disrupt the security or functionality of the Application.</li>
-                </ul>
-
-                <ParagraphHeader text={'3. Data and Privacy'} />
-                <p className='text-primary font-medium py-2 md:text-justify'>
-                    All data entered and processed through the Application remains the property of the user or client organization. We are committed to maintaining the confidentiality and security of such data in accordance with Microsoft&apos;s compliance standards and applicable data protection laws.
-                </p>
-
-                <ParagraphHeader text={'4. Integration with Microsoft Services'} />
-                <p className='text-primary font-medium py-2 md:text-justify'>
-                    This Application is built on PowerApps Model-Driven apps and utilizes components of Microsoft Dataverse and Dynamics 365 Customer Service. Use of Microsoft services is subject to Microsoft&apos;s own Terms of Use and Service Level Agreements. Users must ensure appropriate licensing through Microsoft 365.
-                </p>
-
-                <ParagraphHeader text={'5. Intellectual Property'} />
-                <p className='text-primary font-medium py-2 md:text-justify'>
-                    All trademarks, logos, and content associated with the Application remain the intellectual property of Info Gain Consulting. No part of the Application may be reproduced, redistributed, or resold without our express written permission.
-                </p>
-
-                <ParagraphHeader text={'6. Support and Updates'} />
-                <p className='text-primary font-medium py-2 md:text-justify'>
-                    We may offer regular updates, performance improvements, or new features to the Application. Support is provided during business hours or as defined in the service-level agreement (SLA) applicable to your organization.
-                </p>
-
-                <ParagraphHeader text={'7. Limitation of Liability'} />
-                <p className='text-primary font-medium py-2 md:text-justify'>
-                    To the extent permitted by law, Info Gain Consulting will not be liable for any direct, indirect, incidental, or consequential damages arising from the use or inability to use the Application, including data loss or system downtime.
-                </p>
-
-                <ParagraphHeader text={'8. Termination'} />
-                <p className='text-primary font-medium py-2 md:text-justify'>
-                    We reserve the right to suspend or terminate access to the Application for any breach of these Terms and Conditions or misuse of the system.
-                </p>
-
-                <ParagraphHeader text={'9. Amendments'} />
-                <p className='text-primary font-medium py-2 md:text-justify'>
-                    We may revise these Terms from time to time. Continued use of the Application after any changes constitutes acceptance of the updated Terms.
-                </p>
-
-                <ParagraphHeader text={'10. Contact'} />
-                <p className='text-primary font-medium py-2 md:text-justify'>
-                    For questions, support, or to request a copy of our Privacy Policy, contact us at:
-                </p>
-                <div className="flex flex-col mt-2 z-50">
-                    <h3 className='text-primary font-semibold'>Info Gain Consulting</h3>
-                    <h3 className='text-primary font-semibold cursor-pointer mt-2'>Email: skioko@infogainconsulting.com</h3>
-                    <Link href="tel:+254727140583" className="text-primary font-semibold hover:text-black hover:border-b-white">Phone: +254 (727) 140-583</Link>
-                    <Link className=" text-primary font-semibold hover:text-black cursor-pointer z-50" href="https://maps.app.goo.gl/iGArzT6vWRK86J9HA" target="_blank" rel="noopener">Parkside Villas<br/>Muthaiga North Road<br/>Nairobi, Kenya</Link>
-                </div>
-            </div>
-        </div>
-    </main>
-  )
+  return <main className="igc-home privacy-page" id="main-content">
+    <section className="privacy-hero home-container" aria-labelledby="terms-title">
+      <nav className="privacy-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">Terms and conditions</span></nav>
+      <div className="privacy-opening"><h1 id="terms-title">Terms and conditions</h1><div><p>IGC Contract Management System</p><p className="privacy-effective">Effective date: 01/04/2025</p><p className="privacy-date-clarification">The day and month order needs confirmation. <a href="#terms-contact">Ask about this date</a>.</p><a className="privacy-scope-link" href="#terms-contact">Terms contact: skioko@infogainconsulting.com<ArrowDown size={14} aria-hidden="true" /></a></div></div>
+    </section>
+    <div className="privacy-reading-layout home-container">
+      <aside className="privacy-sidebar">
+        <nav className="privacy-desktop-index" aria-label="Terms sections"><p>On this page</p><TermsLinks /></nav>
+        <details className="privacy-mobile-index"><summary>On this page<ChevronDown size={19} aria-hidden="true" /></summary><nav aria-label="Terms sections"><TermsLinks /></nav></details>
+      </aside>
+      <article className="privacy-document" aria-label="IGC Contract Management System Terms and Conditions of use">
+        <p className="privacy-introduction">{termsIntroduction}</p>
+        {termsSections.map(section => <section id={section.id} key={section.id} tabIndex={-1} aria-labelledby={`${section.id}-title`}>
+          <h2 id={`${section.id}-title`}>{section.title}</h2>
+          {section.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+          {section.id === "terms-contact" && <p className="privacy-contact-context">This contact is listed for questions and support relating to the IGC Contract Management System terms. The separate privacy policy names the Case Management Solution; these documents do not explain whether that policy also applies to the Contract Management System.</p>}
+          {section.items && <ul>{section.items.map(item => <li key={item}>{item}</li>)}</ul>}
+          {section.id === "terms-contact" && <address className="privacy-contact-details"><p>Info Gain Consulting</p><a href="mailto:skioko@infogainconsulting.com">Email: skioko@infogainconsulting.com</a><a href="tel:+254727140583">Phone: +254 (727) 140-583</a><a href="https://maps.app.goo.gl/iGArzT6vWRK86J9HA" target="_blank" rel="noopener noreferrer">Parkside Villas<br />Muthaiga North Road<br />Nairobi, Kenya<span className="privacy-map-hint">Open map (opens in a new tab)<ArrowUpRight size={15} aria-hidden="true" /></span></a></address>}
+        </section>)}
+      </article>
+    </div>
+  </main>;
 }

@@ -91,7 +91,7 @@ setShowNotification(false);
 
   return (
     <>
-      <nav className="hidden lg:flex justify-between items-center px-10 xl:px-40 py-6 sticky top-0 z-50 bg-white shadow-md">
+      <nav data-site-header className="hidden lg:flex justify-between items-center px-10 xl:px-40 py-6 sticky top-0 z-50 bg-white shadow-md">
           <div className="flex items-center space-x-8 z-40">
               <Home className='h-8 w-8 fill-primary hover:fill-black cursor-pointer' onClick={handleHomeClick} />
               <div className="relative">
@@ -215,6 +215,7 @@ setShowNotification(false);
 
           <div className="flex items-center space-x-6 z-50">
               <Link className="text-primary hover:text-black" href={'/careers'}>Careers</Link>
+              <Link className="text-primary hover:text-black" href={'/insights'}>Insights</Link>
               {/*<Link className="text-primary hover:text-black" href={'#'}>The Team</Link>*/}
               <Link className="text-primary hover:text-black" href={'https://infogainconsulting.com/'}>About Us</Link>
               <div id="ContactUsNav" className="relative flex flex-col group">
@@ -262,7 +263,7 @@ setShowNotification(false);
       </nav>
 
       {/* Mobile Menu */}
-      <div className="block sticky lg:hidden z-50 top-0 right-0 left-0 bg-white py-3 border-b border-neutral-400 w-full">
+      <div data-site-header className="block sticky lg:hidden z-50 top-0 right-0 left-0 bg-white py-3 border-b border-neutral-400 w-full">
         <div className="flex items-center justify-between px-3 relative">
             <div>
                 {showMobileMenu ? 
@@ -395,6 +396,7 @@ setShowNotification(false);
               )}
               <Link onClick={() => setShowMobileMenu(false)} className="hover:text-black font-semibold text-primary transition-all duration-200 ease-out" href={'/casestudies'}>Case Studies</Link>
               <Link onClick={() => setShowMobileMenu(false)} className="hover:text-black font-semibold text-primary transition-all duration-200 ease-out" href={'/careers'}>Careers</Link>
+              <Link onClick={() => setShowMobileMenu(false)} className="hover:text-black font-semibold text-primary transition-all duration-200 ease-out" href={'/insights'}>Insights</Link>
               {/*<Link onClick={() => setShowMobileMenu(false)} className="hover:text-black font-semibold text-primary transition-all duration-200 ease-out" href={'#'}>The Team</Link>*/}
               <div className="cursor-pointer text-primary hover:text-black font-semibold" onClick={()=>setShowContact(true)}>Contact Us</div>
               <Link onClick={() => setShowMobileMenu(false)} className="hover:text-black font-semibold text-primary transition-all duration-200 ease-out" href={'https://infogainconsulting.com/'}>About Us</Link>

@@ -1,66 +1,28 @@
-import React from 'react'
-import HeaderSection from './sections/HeaderSection'
-import { WEBSITE_HOST_URL } from '@/app/lib/constants';
-import FeaturesSection from './sections/FeaturesSection';
-import CallToAction from '@/app/components/CallToAction';
-import ClientSection from './sections/ClientSection';
-import HowItWorksSection from './sections/HowItWorksSection';
-import FAQsSection from './sections/FAQsSection';
-import Breadcrumb from '@/app/components/Breadcrumb';
+﻿import Image from "next/image";
+import Link from "next/link";
+import { ArrowDown, ArrowUpRight, Plus } from "lucide-react";
+import { WEBSITE_HOST_URL } from "@/app/lib/constants";
+import { infrastructureServices, infrastructureDetails, infrastructureAudiences, infrastructureFAQs } from "./infrastructureContent";
+import "../../home.css";
+import "./infrastructure.css";
 
-const meta = {
-    title: "Info Gain Consulting ICT Infrastructure Solutions",
-    description: "Comprehensive ICT infrastructure solutions including data center setup, disaster recovery planning, and equipment installation services.",
-    image: `${WEBSITE_HOST_URL}/Images/ict.png`
-  }
-  export const metadata = {
-    title: meta.title,
-    description: meta.description,
-    openGraph: {
-      title: meta.title,
-      description: meta.description,
-      type: 'website',
-      locale: 'en_US',
-      url: `${WEBSITE_HOST_URL}/solutions/ictinfrastructure`,
-      siteName: meta.title,
-      images: [
-        {
-          url: meta.image,
-        }
-      ]
-    },
-    twitter: {
-      title: meta.title,
-      description: meta.description,
-      images: [meta.image],
-      card: 'summary_large_image',
-    },
-    alternates: {
-      canonical: WEBSITE_HOST_URL
-    }
-  };
-
+const title = "ICT infrastructure | Info Gain Consulting";
+const description = "Plan, build and improve data centers, networks, security and disaster recovery systems with IGC’s ICT infrastructure services.";
+const canonical = `${WEBSITE_HOST_URL}/solutions/ictinfrastructure`;
+export const metadata = {
+  title, description, alternates: { canonical },
+  openGraph: { title, description, url: canonical, type: "website", images: [{ url: `${WEBSITE_HOST_URL}/Images/ict-infrastructure.jpg` }] },
+  twitter: { card: "summary_large_image", title, description, images: [`${WEBSITE_HOST_URL}/Images/ict-infrastructure.jpg`] },
+};
 export default function ICTInfrastructureSolution() {
-  return (
-    <main className='flex flex-col'>
-        <HeaderSection />
-        <Breadcrumb />
-        <FeaturesSection />
-        <CallToAction 
-          className={'bg-primary py-16 px-10 lg:px-20 mx-10 lg:mx-20'} 
-          isLink={false}
-          text={'Explore our comprehensive ICT Infrastructure Solutions to build robust, secure, and scalable technological foundations for your organization.'} 
-          button={'Request a Consultation'} 
-        />
-        <ClientSection />
-        <HowItWorksSection />
-        <CallToAction 
-          className={'bg-black py-16 px-10 lg:px-20 mx-10 lg:mx-20'}
-          isLink={false}
-          text={'Ready to transform your ICT infrastructure? Contact us today to discuss how our solutions can enhance your organization\'s technological capabilities and resilience.'} 
-          button={'Contact Us'}
-        />
-        <FAQsSection />
-    </main>
-  )
+  return <main className="igc-home infrastructure-page" id="main-content">
+    <section className="infrastructure-hero home-container" aria-labelledby="infrastructure-title"><nav className="infrastructure-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/solutions">Our solutions</Link><span aria-hidden="true">/</span><span aria-current="page">ICT infrastructure</span></nav><div className="infrastructure-opening"><div className="infrastructure-hero-copy"><p className="infrastructure-service-name">ICT infrastructure services</p><h1 id="infrastructure-title">Built to support<br />the work ahead.</h1><p className="infrastructure-lead">Plan, build and improve your data centers, networks and recovery systems. Connect the technology your teams rely on with the security, capacity and support it needs.</p><div className="infrastructure-actions"><Link href="/#contact" className="home-button">Discuss your infrastructure<ArrowUpRight size={18} aria-hidden="true" /></Link><a href="#infrastructure-services" className="home-text-link">Explore our services<ArrowDown size={18} aria-hidden="true" /></a></div></div><figure className="infrastructure-visual"><div className="infrastructure-photo"><Image src="/Images/ict-infrastructure.jpg" alt="ICT professional reviewing infrastructure systems on a tablet" width={1500} height={844} priority sizes="(max-width: 900px) 100vw, 50vw" /></div><figcaption><p>The foundations behind<br />your everyday operations.</p></figcaption></figure></div></section>
+    <section className="infrastructure-services" id="infrastructure-services" aria-labelledby="infrastructure-services-title" tabIndex={-1}><div className="home-container"><div className="infrastructure-section-heading"><h2 id="infrastructure-services-title">The systems.<br />The connections.<br />The capacity to grow.</h2><p>Bring the physical environment, connectivity, security and data systems into a coordinated infrastructure plan.</p></div><div className="infrastructure-service-grid">{infrastructureServices.map(service => <article key={service.title}><h3>{service.title}</h3><p>{service.description}</p></article>)}</div></div></section>
+    <section className="infrastructure-delivery home-container infrastructure-split" aria-labelledby="infrastructure-delivery-title"><div className="infrastructure-section-intro"><h2 id="infrastructure-delivery-title">From assessment<br />to implementation.</h2><p>Explore the scope of each delivery area, from documenting your current environment to configuring systems and planning for recovery.</p></div><div className="infrastructure-detail-list">{infrastructureDetails.map(item => <details key={item.id}><summary>{item.title}<Plus size={20} aria-hidden="true" /></summary><div className="infrastructure-detail-body" dangerouslySetInnerHTML={{__html:item.content}} /></details>)}</div></section>
+    <section className="infrastructure-recovery" aria-labelledby="infrastructure-recovery-title"><div className="home-container infrastructure-split"><div><h2 id="infrastructure-recovery-title">Plan for interruption.<br />Before it happens.</h2><p>Define recovery objectives, set up backups and secondary systems, and test failover procedures around your critical services and data.</p></div><dl className="infrastructure-recovery-objectives"><div><dt>Recovery time objective <span>(RTO)</span></dt><dd>How quickly your critical services need to be restored after an interruption.</dd></div><div><dt>Recovery point objective <span>(RPO)</span></dt><dd>How much recent data your organization can afford to lose, expressed as a period of time.</dd></div></dl></div></section>
+    <section className="infrastructure-evidence home-container" aria-labelledby="infrastructure-evidence-title"><div className="infrastructure-evidence-client"><Image src="/Images/clients/ipoa_logo.png" alt="Independent Policing Oversight Authority" width={180} height={100} /><p>Independent Policing<br />Oversight Authority</p><span>Implementation in practice</span></div><div className="infrastructure-evidence-copy"><h2 id="infrastructure-evidence-title">Infrastructure behind<br />critical case work.</h2><p>As part of its work with IPOA, IGC built a Tier 3 data center and a redundancy site to strengthen data security and support regulatory requirements.</p><Link href="/casestudies/ipoa" className="home-text-link">Read the IPOA case study<ArrowUpRight size={18} aria-hidden="true" /></Link></div></section>
+    <section className="infrastructure-audiences" aria-labelledby="infrastructure-audiences-title"><div className="home-container infrastructure-split"><div className="infrastructure-section-intro"><h2 id="infrastructure-audiences-title">Your environment.<br />Your requirements.</h2><p>Match infrastructure planning to the services, information and operational responsibilities your organization manages.</p></div><div className="infrastructure-audience-list">{infrastructureAudiences.map(audience => <details key={audience.title}><summary>{audience.title}<Plus size={20} aria-hidden="true" /></summary><ul>{audience.benefits.map(benefit => <li key={benefit}>{benefit}</li>)}</ul></details>)}</div></div></section>
+    <section className="infrastructure-faq home-container infrastructure-split" aria-labelledby="infrastructure-faq-title"><h2 id="infrastructure-faq-title">Before we<br />get started.</h2><div className="infrastructure-faq-list">{infrastructureFAQs.map(item => <details key={item.question}><summary>{item.question}<Plus size={20} aria-hidden="true" /></summary><p>{item.answer}</p></details>)}</div></section>
+    <section className="infrastructure-contact" aria-labelledby="infrastructure-contact-title"><div className="home-container"><div><h2 id="infrastructure-contact-title">Let’s work through<br />your infrastructure.</h2><p>Tell us about your current systems, operational needs and plans for growth. We’ll explore the next step together.</p></div><Link href="/#contact" className="home-button">Discuss your infrastructure<ArrowUpRight size={18} aria-hidden="true" /></Link></div></section>
+  </main>;
 }

@@ -1,115 +1,49 @@
-import React from 'react';
-import jobs from '../../data/jobs.json';
-import Image from 'next/image';
-import CareersImage from '../../../../public/Images/careers.jpg'
-import Breadcrumb from '@/app/components/Breadcrumb';
-import SectionHeader from '@/app/components/SectionHeader';
-import SolutionsContent from '@/app/components/SolutionsContent';
-import { WEBSITE_HOST_URL } from '@/app/lib/constants';
-import JobDetailsHeader from '@/app/components/JobDetailsHeader';
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
+import jobs from "../../data/jobs.json";
+import { WEBSITE_HOST_URL } from "../../lib/constants";
+import { groupJobListings } from "../jobListings";
+import RoleContent, { buildRoleSections } from "./RoleContent";
+import "../../home.css";
+import "./role.css";
 
-export async function generateMetadata(props) {
-  const params = await props.params;
-  // Read route params
-  const id = params.id;
+export const revalidate = 3600;
+export function generateStaticParams() { return jobs.map(job => ({ id: String(job.id) })); }
+function findJob(id) { return jobs.find(job => String(job.id) === id); }
 
-  // Fetch data
-  const selectedJob = jobs.find(
-    (job) => job.id === parseInt(id)
-  );
-
-  // Check if the Job is not found
-  if (!selectedJob) {
-    return {
-      title: 'Job Not Found',
-      description: 'The requested Job does not exist.',
-      openGraph: {
-        title: 'Job Not Found',
-        description: 'The requested Job does not exist.',
-        type: 'website',
-        locale: 'en_US',
-        url: WEBSITE_HOST_URL,
-        siteName: 'Info Gain Consulting',
-        images: [
-          {
-            url: `${WEBSITE_HOST_URL}/igcmeta.png`,
-          }
-        ]
-      },
-      twitter: {
-        title: 'Job Not Found',
-        description: 'The requested Job does not exist.',
-        images: `${WEBSITE_HOST_URL}/igcmeta.png`,
-        card: 'summary_large_image',
-      },
-      alternates: {
-        canonical: WEBSITE_HOST_URL
-      }
-    };
-  }
-
-  const meta = {
-    title: `Info Gain Consulting ${selectedJob.title}`,
-    description: selectedJob.title + 'Role Details',
-    image: `${WEBSITE_HOST_URL}/igcmeta.png`
-  };
-
-  return {
-    title: meta.title,
-    description: meta.description,
-    openGraph: {
-      title: meta.title,
-      description: meta.description,
-      type: 'website',
-      locale: 'en_US',
-      url: `${WEBSITE_HOST_URL}/careers/${id}`,
-      siteName: meta.title,
-      images: [
-        {
-          url: meta.image,
-        }
-      ]
-    },
-    twitter: {
-      title: meta.title,
-      description: meta.description,
-      images: [meta.image],
-      card: 'summary_large_image',
-    },
-    alternates: {
-      canonical: WEBSITE_HOST_URL
-    }
-  };
+export async function generateMetadata({ params }) {
+  const { id } = await params;
+  const job = findJob(id);
+  if (!job) return { title: "Role not found | Info Gain Consulting", robots: { index: false, follow: false } };
+  const title = `${job.title} | Careers at Info Gain Consulting`;
+  const description = `Read the ${job.title} role description, requirements and original application instructions for ${job.location}.`;
+  const canonical = `${WEBSITE_HOST_URL}/careers/${job.id}`;
+  return { title, description, alternates: { canonical }, openGraph: { title, description, url: canonical, type: "website", images: [{ url: `${WEBSITE_HOST_URL}/igcmeta.png` }] }, twitter: { title, description, card: "summary_large_image", images: [`${WEBSITE_HOST_URL}/igcmeta.png`] } };
 }
-export default async function page(props) {
-  const params = await props.params;
-  const id = params.id;
-  const selectedJob = jobs.find(
-      (job) => job.id === parseInt(id)
-    );
-  return (
-    <main className="flex flex-col">
-        <div className="relative overflow-hidden md:h-[300px]">
-            <Image
-                src={CareersImage}
-                className="w-full object-cover object-center"
-                alt="Hero Section Image"
-                quality={100}
-            />
-            <div className="absolute inset-0 bg-gradient-to-tr from-primaryopacitypage to-transparent"></div>
-            <div className="absolute top-5 right-0 transform -translate-y-1/2 text-primary z-10 p-4">
-            <h3 className="uppercase md:text-3xl lg:text-4xl font-extrabold">Careers</h3>
-            </div>
-        </div>
-        <div className='relative flex flex-col pb-10'>
-            <div className="absolute inset-0" style={{ background: 'linear-gradient(to top left, rgba(57, 75, 144, 0.15), rgba(0, 0, 0, 0))' }}></div>
-            <Breadcrumb title={selectedJob.title} />
-            <SectionHeader text={selectedJob.title} />
-            <div className='flex flex-col p-5  md:px-10 lg:px-20'>
-                <JobDetailsHeader selectedJob={selectedJob}/>
-                <SolutionsContent  sections={selectedJob.content} className={'w-full'}/>
-            </div>
-        </div>
-    </main>
-  )
+
+const jumpSections = [
+  ["role-job-summary", "Role overview"], ["role-key-responsibilities", "Responsibilities"],
+  ["role-qualifications", "Qualifications"], ["role-technical-skills", "Skills"],
+  ["role-what-we-offer", "What we offer"], ["role-how-to-apply", "Application instructions"],
+];
+
+export default async function CareerRole({ params }) {
+  const { id } = await params;
+  const job = findJob(id);
+  if (!job) notFound();
+  const { current, previous } = groupJobListings(jobs);
+  const archived = previous.some(item => item.id === job.id);
+  const listing = [...current, ...previous].find(item => item.id === job.id);
+  const sections = buildRoleSections(job.content);
+  const availableJumps = jumpSections.filter(([target]) => sections.some(section => section.id === target));
+  const others = [...current, ...previous].filter(item => item.id !== job.id);
+
+  return <main className="igc-home career-role-page" id="main-content">
+    <section className="role-hero home-container" aria-labelledby="role-title"><nav className="role-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/careers">Careers</Link><span aria-hidden="true">/</span><span aria-current="page">{job.title}</span></nav><div className="role-opening"><div><p className="role-listing-type">{archived ? "Previous opportunity" : listing.deadline ? "Career opportunity" : "Role details"}</p><h1 id="role-title">{job.title}</h1></div><dl className="role-facts"><div><dt>Location</dt><dd>{job.location}</dd></div><div><dt>Application deadline</dt><dd>{listing.deadline ? <time dateTime={listing.deadline}>{job.applicationDeadline}</time> : job.applicationDeadline || "Contact the hiring team"}</dd></div></dl></div>{archived ? <div className="role-deadline-notice"><div><h2>Application deadline passed</h2><p>This listing is retained for reference. The role description and application instructions below are from the original opportunity.</p></div><Link href="/careers#career-opportunities" className="home-text-link">View careers<ArrowUpRight size={18} aria-hidden="true" /></Link></div> : <div className="role-open-actions"><a href="#role-how-to-apply" className="home-button">Read application instructions<ArrowDown size={18} aria-hidden="true" /></a><Link href="/careers" className="home-text-link">All opportunities<ArrowUpRight size={18} aria-hidden="true" /></Link></div>}</section>
+
+    <div className="role-reading-layout home-container"><aside className="role-sidebar"><nav aria-label="In this role"><p>In this role</p>{availableJumps.map(([target,label]) => <a href={`#${target}`} key={target}>{label}<ArrowDown size={15} aria-hidden="true" /></a>)}</nav><div className="role-sidebar-contact"><p>Questions about this listing?</p><a href={`mailto:hiring@infogainconsulting.com?subject=${encodeURIComponent(`Enquiry about ${job.title}`)}`}>Contact the hiring team<ArrowUpRight size={16} aria-hidden="true" /></a></div></aside><RoleContent sections={sections} archived={archived} /></div>
+
+    <section className="role-other-opportunities" aria-labelledby="other-roles-title"><div className="home-container"><div className="role-other-heading"><h2 id="other-roles-title">Other listed roles</h2><Link href="/careers" className="home-text-link">All opportunities<ArrowUpRight size={18} aria-hidden="true" /></Link></div><div className="role-other-grid">{others.map(item => <Link href={`/careers/${item.id}`} key={item.id}><span>{previous.some(past => past.id === item.id) ? "Previous opportunity" : "Role details"}</span><h3>{item.title}</h3><p>{item.location}</p><ArrowUpRight size={23} aria-hidden="true" /></Link>)}</div></div></section>
+  </main>;
 }
