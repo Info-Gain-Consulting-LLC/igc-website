@@ -1,0 +1,20 @@
+.solution-clients { padding-block: 36px 44px; border-top: 1px solid #dfe5f0; }
+.igc-home .solution-clients h2 { font-size: 24px; line-height: 1.4; letter-spacing: -.025em; margin-bottom: 28px; }
+.solution-client-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 32px; list-style: none; padding: 0; margin: 0; }
+.solution-client-list-legal { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.solution-client-list li { min-width: 0; text-align: center; }
+.solution-client-logo { display: grid; place-items: center; min-height: 92px; margin-bottom: 12px; }
+.solution-client-logo img { width: 168px; height: 76px; max-width: 100%; object-fit: contain; }
+.solution-client-logo img.solution-client-compact { width: 76px; }
+.solution-client-dark img { background: var(--home-ink); padding: 8px; border-radius: 2px; }
+.solution-client-wordmark { max-width: 22ch; font-size: 16px; font-weight: 500; line-height: 1.5; color: var(--home-ink); text-wrap: balance; }
+.igc-home .solution-client-list p { margin: 0; color: #526079; font-size: 13px; line-height: 1.6; text-wrap: balance; overflow-wrap: anywhere; }
+@media (max-width: 900px) {
+  .solution-client-list-legal { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .solution-clients { padding-block: 28px 32px; }
+  .igc-home .solution-clients h2 { font-size: 21px; margin-bottom: 22px; }
+  .solution-client-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; }
+  .solution-client-wordmark { font-size: 14px; }
+}
