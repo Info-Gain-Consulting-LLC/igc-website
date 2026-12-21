@@ -9,7 +9,7 @@ import "../home.css";
 import "./solutions.css";
 
 const title = "Our solutions | Info Gain Consulting";
-const description = "Explore IGC’s solutions for case management, procurement, grants, legal operations, cargo forwarding, ICT, business processes and data analytics.";
+const description = "Explore IGC’s consulting, Software SaaS and AI-enabled digital transformation services, including business processes, ICT infrastructure, enterprise platforms and operational analytics.";
 
 const implementations = {
   casemanagementsolution: {
