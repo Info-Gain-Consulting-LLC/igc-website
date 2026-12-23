@@ -8,7 +8,7 @@ import JamesM from "../../../public/Images/jamesm.jpg";
 // Names, roles and portraits retained from the original About Us page.
 export const team = [
   { name: "Shadrack Kioko", role: "Country Manager", image: Shadrack },
-  { name: "James Kuria", role: "Project Coordinator", image: JamesK },
+  { name: "James Kuria", role: "Project Manager", image: JamesK },
   { name: "Noel Kipyegon", role: "Functional and Technical Consultant", image: Noel },
   { name: "Winnie Kinuthia", role: "Technical Consultant", image: Winnie },
   { name: "Flocy Misik", role: "Technical Consultant", image: Flocy },
